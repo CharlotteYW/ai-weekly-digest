@@ -1,0 +1,50 @@
+# How candidates are ranked and selected. See DESIGN.md §4.
+
+# Content published in the last N days is collected each run.
+window_days: 7
+
+# Mentions are kept this many weeks for cross-week accumulation.
+history_weeks: 12
+
+signal:
+  # Weight of one mention from a source of each category.
+  category_weights:
+    lab: 1.0
+    industry: 1.0
+    media: 0.8
+    adoption: 1.0
+  # Each week of age multiplies a mention's weight by this factor.
+  decay_per_week: 0.7
+  # Bonus per extra distinct category (2 categories → ×1.5, 3 → ×2.0 ...).
+  diversity_bonus: 0.5
+  # signal = 1 - exp(-raw / scale): ~2 strong independent mentions ≈ 0.6.
+  scale: 2.0
+
+# final = signal·w_signal + importance/10·w_importance + interest/10·w_interest
+weights:
+  signal: 0.45
+  importance: 0.45
+  interest: 0.10
+
+selection:
+  # How many top-ranked candidates are verified and read by the strong model.
+  deep_read: 20
+  # Candidates below this final score are not even considered.
+  min_final_score: 0.35
+  max_must_read: 3
+  max_worth_knowing: 5
+  max_frameworks: 3
+
+models:
+  # Cheap model: extraction, merging, rating, release summaries.
+  fast: claude-haiku-5-5
+  # Strong model: final selection and write-up.
+  strong: claude-sonnet-5-5
+
+limits:
+  # Characters of each article sent to the model.
+  article_chars: 8000
+  release_chars: 12000
+  evidence_chars: 4000
+  # Max articles fetched from one html_index page per run.
+  html_index_max_items: 30

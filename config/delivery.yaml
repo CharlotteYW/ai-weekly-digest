@@ -1,0 +1,19 @@
+# When and how the digest is delivered.
+#
+# Credentials and addresses are NOT stored here (this repo is public). Set them as
+# GitHub Actions secrets — see README:
+#   smtp:   SMTP_USER, SMTP_PASSWORD, EMAIL_TO   (optional: SMTP_HOST, SMTP_PORT, EMAIL_FROM)
+#   resend: RESEND_API_KEY, EMAIL_FROM, EMAIL_TO
+#
+# After changing timezone/weekday/time, run `python -m digest cron` and copy the
+# printed lines into .github/workflows/weekly.yml.
+
+method: resend            # smtp | resend | none
+
+timezone: America/Los_Angeles
+weekday: friday
+time: "18:45"
+# GitHub's scheduler can be late; a run is accepted up to this many hours after `time`.
+window_hours: 3
+
+subject_prefix: "AI Weekly Digest"

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body style="margin:0;padding:0;background:#f6f6f4;">
+<div style="max-width:640px;margin:0 auto;padding:24px 20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif;color:#1f1f1f;line-height:1.6;font-size:15px;background:#ffffff;">
+  <div style="font-size:12px;color:#777;letter-spacing:.04em;text-transform:uppercase;">AI Weekly Digest · {{ d.period_start }} ~ {{ d.period_end }}</div>
+
+  <p style="margin:14px 0 22px;padding:12px 14px;background:#f3f1ea;border-radius:6px;">
+    <strong>📌 {{ L.headline }}:</strong> {{ d.headline or L.empty }}
+  </p>
+
+{% macro links(i) %}
+    <div style="margin-top:8px;font-size:13px;color:#555;">
+      <div>🔗 {{ L.original }}: <a href="{{ i.url }}" style="color:#1a4fbf;">{{ i.host }}</a></div>
+      {% if i.discussed_in %}
+      <div style="margin-top:2px;">💬 {{ L.discussed_in }}:
+        {% for s in i.discussed_in %}<a href="{{ s.url }}" style="color:#1a4fbf;" title="{{ s.title }}">{{ s.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+{% endmacro %}
+
+  {% if must %}
+  <h2 style="font-size:18px;margin:26px 0 10px;">🔥 {{ L.must_read }}</h2>
+  {% for i in must %}
+  <div style="margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid #eee;">
+    <div style="font-size:16px;font-weight:600;"><a href="{{ i.url }}" style="color:#1f1f1f;text-decoration:none;">{{ i.title }}</a></div>
+    <div style="font-size:12px;color:#777;margin:2px 0 6px;">[{{ L.types.get(i.type, i.type) }}]{% for t in i.tags %} · {{ t }}{% endfor %}</div>
+    <div>{{ i.summary }}</div>
+    {% if i.why %}<div style="margin-top:6px;color:#444;"><em>{{ L.why }}:</em> {{ i.why }}</div>{% endif %}
+    {{ links(i) }}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if worth %}
+  <h2 style="font-size:18px;margin:26px 0 10px;">📋 {{ L.worth_knowing }}</h2>
+  {% for i in worth %}
+  <div style="margin:0 0 16px;">
+    <div><strong>{{ i.title }}</strong> <span style="font-size:12px;color:#777;">[{{ L.types.get(i.type, i.type) }}]</span></div>
+    <div>{{ i.summary }}</div>
+    {{ links(i) }}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if d.frameworks %}
+  <h2 style="font-size:18px;margin:26px 0 10px;">🔧 {{ L.frameworks }}</h2>
+  {% for f in d.frameworks %}
+  <div style="margin:0 0 12px;">
+    <strong>{{ f.name }}</strong> <span style="color:#777;font-size:13px;">{{ f.versions | join(', ') }}</span>
+    · <a href="{{ f.url }}" style="color:#1a4fbf;font-size:13px;">{{ L.release_notes }}</a>
+    <ul style="padding-left:18px;margin:4px 0 0;">{% for b in f.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  <div style="margin-top:30px;font-size:12px;color:#999;">{{ L.footer }}</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+# AI Weekly Digest · {{ d.period_start }} ~ {{ d.period_end }}
+
+📌 **{{ L.headline }}:** {{ d.headline or L.empty }}
+{% if must %}
+
+## 🔥 {{ L.must_read }}
+{% for i in must %}
+
+### [{{ i.title }}]({{ i.url }})
+`{{ L.types.get(i.type, i.type) }}`{% for t in i.tags %} `{{ t }}`{% endfor %}
+
+
+{{ i.summary }}
+{% if i.why %}
+
+*{{ L.why }}:* {{ i.why }}
+{% endif %}
+
+🔗 {{ L.original }}: <{{ i.url }}>{% if i.discussed_in %}
+
+💬 {{ L.discussed_in }}: {% for s in i.discussed_in %}[{{ s.name }}]({{ s.url }}){% if not loop.last %} · {% endif %}{% endfor %}{% endif %}
+
+{% endfor %}
+{% endif %}
+{% if worth %}
+
+## 📋 {{ L.worth_knowing }}
+
+{% for i in worth %}
+- **{{ i.title }}** `{{ L.types.get(i.type, i.type) }}`: {{ i.summary }}
+  - 🔗 {{ L.original }}: <{{ i.url }}>
+{% if i.discussed_in %}
+  - 💬 {{ L.discussed_in }}: {% for s in i.discussed_in %}[{{ s.name }}]({{ s.url }}){% if not loop.last %} · {% endif %}{% endfor %}
+
+{% endif %}
+{% endfor %}
+{% endif %}
+{% if d.frameworks %}
+
+## 🔧 {{ L.frameworks }}
+
+{% for f in d.frameworks %}
+- **{{ f.name }}** ({{ f.versions | join(', ') }}) · [{{ L.release_notes }}]({{ f.url }})
+{% for b in f.bullets %}
+  - {{ b }}
+{% endfor %}
+{% endfor %}
+{% endif %}
+
+---
+
+<details>
+<summary>All candidates ({{ d.candidates | length }}) and run statistics</summary>
+
+| Decision | Final | Signal | Imp. | Int. | Sources | Type | Name | Link / reason |
+|---|---|---|---|---|---|---|---|---|
+{% for c in d.candidates %}
+| {{ c.decision }} | {{ '%.2f' % c.final }} | {{ '%.2f' % c.signal }} | {{ '%.0f' % c.importance }} | {{ '%.0f' % c.interest }} | {{ c.sources | length }} | {{ c.type }} | {{ c.name | replace('|', '/') }} | {% if c.evidence and c.evidence.ok %}[link]({{ c.evidence.url | clean_url }}){% endif %} {{ c.reason | replace('|', '/') | replace('\n', ' ') }} |
+{% endfor %}
+
+**Stats**
+
+```
+{% for k, v in d.stats.items() %}
+{{ k }}: {{ v }}
+{% endfor %}
+```
+</details>

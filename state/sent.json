@@ -1,0 +1,51 @@
+{
+ "s_3f622c237dd6": {
+  "date": "2026-11-26",
+  "keys": [
+   "name:gpt-6",
+   "url:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "url:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+  ],
+  "name": "GPT-6",
+  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+ },
+ "s_56a55361a2f3": {
+  "date": "2026-11-26",
+  "keys": [
+   "arxiv:2611.21541",
+   "name:sciresearch-eval",
+   "url:https://arxiv.org/abs/2611.21541",
+   "url:https://btwestyo.github.io/sciresearch-eval"
+  ],
+  "name": "SciResearch-Eval",
+  "url": "https://arxiv.org/abs/2611.21541"
+ },
+ "s_9565b0768855": {
+  "date": "2026-11-26",
+  "keys": [
+   "name:dory",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/dory"
+  ],
+  "name": "Dory",
+  "url": "https://huggingface.co/docs/transformers/main/en/model_doc/dory"
+ },
+ "s_a033e6271fd0": {
+  "date": "2026-11-26",
+  "keys": [
+   "name:glm-5.4",
+   "url:https://z.ai/blog/glm-5.4"
+  ],
+  "name": "GLM-5.4",
+  "url": "https://z.ai/blog/glm-5.4"
+ },
+ "s_d9b9e3287f69": {
+  "date": "2026-11-26",
+  "keys": [
+   "name:inkling 2 mini",
+   "url:https://thinkingmachines.ai/news/inkling-2-mini",
+   "url:https://thinkingmachines.ai/news/inkling-2-mini/"
+  ],
+  "name": "Inkling 2 Mini",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ }
+}

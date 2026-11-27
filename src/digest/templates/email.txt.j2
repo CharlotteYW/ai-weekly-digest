@@ -1,0 +1,42 @@
+AI Weekly Digest | {{ d.period_start }} ~ {{ d.period_end }}
+
+📌 {{ L.headline }}: {{ d.headline or L.empty }}
+{% macro links(i) %}
+  {{ L.original }}: {{ i.url }}
+{% for s in i.discussed_in %}
+  {{ L.discussed_in }}: {{ s.name }} - {{ s.url }}
+{% endfor %}
+{% endmacro %}
+{% if must %}
+
+🔥 {{ L.must_read }}
+{% for i in must %}
+
+* {{ i.title }} [{{ L.types.get(i.type, i.type) }}]
+  {{ i.summary }}
+{% if i.why %}
+  {{ L.why }}: {{ i.why }}
+{% endif %}
+{{ links(i) }}
+{%- endfor %}
+{% endif %}
+{% if worth %}
+
+📋 {{ L.worth_knowing }}
+{% for i in worth %}
+
+* {{ i.title }} [{{ L.types.get(i.type, i.type) }}]
+  {{ i.summary }}
+{{ links(i) }}
+{%- endfor %}
+{% endif %}
+{% if d.frameworks %}
+
+🔧 {{ L.frameworks }}
+{% for f in d.frameworks %}
+* {{ f.name }} ({{ f.versions | join(', ') }}) {{ f.url }}
+{% for b in f.bullets %}
+  - {{ b }}
+{% endfor %}
+{% endfor %}
+{% endif %}

@@ -1,0 +1,181 @@
+# Sources that produce candidates. Every item they publish in the time window is
+# read, and the concrete things it discusses (papers, models, methods, tools,
+# courses) become candidate stories.
+#
+# category: lab | industry | media | adoption
+#   Used for cross-source diversity: a story discussed by several *categories*
+#   scores higher than one repeated by several sources of the same category.
+#
+# type:
+#   rss              url: an RSS/Atom feed
+#   html_index       url: a listing page; links matching `include` are new posts.
+#                    Each new post is fetched to read its date and content.
+#   github_releases  repo: owner/name; releases in the window
+#
+# Optional filters:
+#   title_exclude: [regex, ...]   drop items whose title matches
+#   keywords: [regex, ...]        keep only items whose title/summary matches one
+#   exclude_if_only_categories: [name, ...]   (rss) drop items whose categories
+#                                 are ALL in this list
+#
+# A source whose feed only holds its newest N items may cut off part of the week;
+# runs and check-sources print a WARNING when that seems to happen.
+#
+# Check that every enabled source works with:  python -m digest check-sources
+
+sources:
+  # ---------------------------------------------------------------- labs
+  - id: anthropic-news
+    name: Anthropic News
+    category: lab
+    type: html_index
+    url: https://www.anthropic.com/news
+    include:
+      - '^https://www\.anthropic\.com/(news|research|engineering)/[^/?#]+$'
+      - '^https://www\.anthropic\.com/claude-[^/?#]+$'
+
+  - id: anthropic-engineering
+    name: Anthropic Engineering
+    category: lab
+    type: html_index
+    url: https://www.anthropic.com/engineering
+    include:
+      - '^https://www\.anthropic\.com/(research|engineering)/[^/?#]+$'
+
+  - id: openai
+    name: OpenAI News
+    category: lab
+    type: rss
+    url: https://openai.com/news/rss.xml
+    # Drop posts that are ONLY corporate / policy / marketing. Anything that also
+    # carries Research, Product, Engineering, Publication, API, Safety... is kept
+    # (model launches are often tagged Product).
+    exclude_if_only_categories:
+      - Company
+      - Global Affairs
+      - Story
+      - Startup
+      - OpenAI Academy
+      - Guides
+      - Demos
+      - Security
+
+  - id: deepmind
+    name: Google DeepMind Blog
+    category: lab
+    type: rss
+    url: https://deepmind.google/blog/rss.xml
+
+  # ---------------------------------------------------------------- industry
+  - id: google-research
+    name: Google Research Blog
+    category: industry
+    type: rss
+    url: https://research.google/blog/rss/
+
+  - id: meta-engineering
+    name: Engineering at Meta
+    category: industry
+    type: rss
+    url: https://engineering.fb.com/feed/
+
+  - id: meta-ai
+    name: Meta AI Blog
+    category: industry
+    type: html_index
+    url: https://ai.meta.com/blog/
+    include:
+      - '^https://ai\.meta\.com/blog/[^/?#]+/?$'
+
+  - id: netflix
+    name: Netflix Tech Blog
+    category: industry
+    type: rss
+    url: https://netflixtechblog.com/feed
+
+  - id: pinterest
+    name: Pinterest Engineering
+    category: industry
+    type: rss
+    url: https://medium.com/feed/pinterest-engineering
+
+  - id: stripe
+    name: Stripe Blog (ML / risk posts)
+    category: industry
+    type: rss
+    url: https://stripe.com/blog/feed.rss
+    keywords:
+      - '\bmachine learning\b'
+      - '\bML\b'
+      - '\bmodels?\b'
+      - '\bfraud\b'
+      - '\bRadar\b'
+      - '\brisk\b'
+      - '\bfoundation model\b'
+      - '\btransformers?\b'
+      - '\bembeddings?\b'
+      - '\bLLMs?\b'
+
+  # No reliable machine-readable feed was found for these two (Uber's blog is
+  # rendered client-side, LinkedIn disallows crawlers). Enable if you find one.
+  - id: uber
+    name: Uber Engineering
+    category: industry
+    type: rss
+    url: https://www.uber.com/blog/engineering/rss/
+    enabled: false
+
+  - id: linkedin
+    name: LinkedIn Engineering
+    category: industry
+    type: rss
+    url: https://www.linkedin.com/blog/engineering/feed
+    enabled: false
+
+  # ---------------------------------------------------------------- media
+  - id: latent-space
+    name: Latent Space
+    category: media
+    type: rss
+    url: https://www.latent.space/feed
+    # AINews is a very long daily auto-generated roundup published in the same
+    # feed. Remove this filter to include it.
+    title_exclude:
+      - '^\[AINews\]'
+
+  - id: import-ai
+    name: Import AI
+    category: media
+    type: rss
+    url: https://importai.substack.com/feed
+
+  - id: simon-willison
+    name: Simon Willison
+    category: media
+    type: rss
+    url: https://simonwillison.net/atom/everything/
+
+  - id: interconnects
+    name: Interconnects
+    category: media
+    type: rss
+    url: https://www.interconnects.ai/feed
+
+  # ---------------------------------------------------------------- adoption
+  - id: vllm
+    name: vLLM releases
+    category: adoption
+    type: github_releases
+    repo: vllm-project/vllm
+
+  - id: transformers
+    name: HF Transformers releases
+    category: adoption
+    type: github_releases
+    repo: huggingface/transformers
+
+  - id: pytorch
+    name: PyTorch releases
+    category: adoption
+    type: github_releases
+    repo: pytorch/pytorch

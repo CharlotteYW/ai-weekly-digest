@@ -1,0 +1,17 @@
+# Example personal profile: copy to config/profile.yaml in your own instance.
+
+description: >
+  Machine learning engineer working on recommender systems and agentic AI, with
+  past experience in fraud detection. Wants to keep track of industry trends
+  that are useful for ML system design, without being the last to hear about
+  methods the industry is already discussing.
+
+interests:
+  - recommender systems, ranking and retrieval (generative recommendation, semantic IDs, scaling)
+  - agentic AI (tool use, MCP, agent frameworks, evals, context engineering)
+  - fraud detection and trust & safety (graph methods, foundation models on transactions)
+  - LLM training and inference efficiency
+  - ML system design at scale
+
+# Chinese text, technical terms kept in English.
+language: zh

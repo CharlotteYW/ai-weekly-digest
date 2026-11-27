@@ -1,0 +1,1326 @@
+{
+ "s_0008b4b08fb7": {
+  "description": "A web standards test suite where Ladybird gained about 75,650 passes after coding agents filled in missing functionality.",
+  "first_seen": "2026-11-23",
+  "id": "s_0008b4b08fb7",
+  "keys": [
+   "name:web-platform-tests",
+   "url:https://web-platform-tests.org"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Ladybird's first alpha release",
+    "article_url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "A web standards test suite where Ladybird gained about 75,650 passes after coding agents filled in missing functionality.",
+    "is_primary": false,
+    "name": "web-platform-tests",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://web-platform-tests.org/"
+   }
+  ],
+  "name": "web-platform-tests",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://web-platform-tests.org/"
+  ]
+ },
+ "s_04d54696abc6": {
+  "description": "A Swiss AI Initiative multimodal model that adds EMU3.5 image and WavTokenizer audio tokenizers to the Apertus language model, with text-only output.",
+  "first_seen": "2026-11-21",
+  "id": "s_04d54696abc6",
+  "keys": [
+   "name:apertus 1.5",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/apertus1p5"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "A Swiss AI Initiative multimodal model that adds EMU3.5 image and WavTokenizer audio tokenizers to the Apertus language model, with text-only output.",
+    "is_primary": false,
+    "name": "Apertus 1.5",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/apertus1p5"
+   }
+  ],
+  "name": "Apertus 1.5",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/docs/transformers/main/en/model_doc/apertus1p5"
+  ]
+ },
+ "s_0e2ddc3a696a": {
+  "description": "An AI-assisted Rust server for running ASGI and WSGI Python applications in development and production.",
+  "first_seen": "2026-11-21",
+  "id": "s_0e2ddc3a696a",
+  "keys": [
+   "gh:muruhq/muru",
+   "name:muru"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "Muru",
+    "article_url": "https://simonwillison.net/2026/Nov/21/muru/",
+    "category": "media",
+    "date": "2026-11-21",
+    "description": "An AI-assisted Rust server for running ASGI and WSGI Python applications in development and production.",
+    "is_primary": false,
+    "name": "Muru",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/muruhq/muru"
+   }
+  ],
+  "name": "Muru",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/muruhq/muru"
+  ]
+ },
+ "s_19e9cc481e1b": {
+  "description": "Clay's coding agent, rebuilt from a tool loop onto the Pi harness and running the Clay CLI in a cloud sandbox.",
+  "first_seen": "2026-11-26",
+  "id": "s_19e9cc481e1b",
+  "keys": [
+   "name:sculptor"
+  ],
+  "last_seen": "2026-11-26",
+  "mentions": [
+   {
+    "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "article_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "Clay's coding agent, rebuilt from a tool loop onto the Pi harness and running the Clay CLI in a cloud sandbox.",
+    "is_primary": false,
+    "name": "Sculptor",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Sculptor",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_1c98338e0809": {
+  "description": "An open-source programming language and proof assistant that checks formal proofs, used for AI-generated verification.",
+  "first_seen": "2026-11-20",
+  "id": "s_1c98338e0809",
+  "keys": [
+   "name:lean",
+   "url:https://lean-lang.org"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+    "article_url": "https://latent.space/p/formal-verification/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "An open-source programming language and proof assistant that checks formal proofs, used for AI-generated verification.",
+    "is_primary": false,
+    "name": "Lean",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://lean-lang.org/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Lean",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://lean-lang.org/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_262228643174": {
+  "description": "Anthropic model released a year ago that made Claude Code reliably useful for the author's daily coding.",
+  "first_seen": "2026-11-24",
+  "id": "s_262228643174",
+  "keys": [
+   "name:claude opus 4.5",
+   "url:https://anthropic.com/news/claude-opus-4-5"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Three LLM inflection points in twelve months",
+    "article_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "Anthropic model released a year ago that made Claude Code reliably useful for the author's daily coding.",
+    "is_primary": false,
+    "name": "Claude Opus 4.5",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   }
+  ],
+  "name": "Claude Opus 4.5",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://www.anthropic.com/news/claude-opus-4-5"
+  ]
+ },
+ "s_3f622c237dd6": {
+  "description": "OpenAI's GPT-6 model family, shown designing protein structures and sequences through reasoning and code.",
+  "first_seen": "2026-11-24",
+  "id": "s_3f622c237dd6",
+  "keys": [
+   "name:gpt-6",
+   "url:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "article_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "category": "lab",
+    "date": "2026-11-24",
+    "description": "OpenAI's GPT-6 model family, shown designing protein structures and sequences through reasoning and code.",
+    "is_primary": true,
+    "name": "GPT-6",
+    "source_id": "openai",
+    "type": "model",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+   }
+  ],
+  "name": "GPT-6",
+  "primary_urls": [
+   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+  ],
+  "type": "model",
+  "urls": [
+   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+  ]
+ },
+ "s_3fb6cd0e515c": {
+  "description": "A claimed proof of the Riemann Hypothesis and Generalized Riemann Hypothesis developed by Levent Alpöge working with Claude.",
+  "first_seen": "2026-11-20",
+  "id": "s_3fb6cd0e515c",
+  "keys": [
+   "name:proof of the riemann hypothesis alpo.ge remark",
+   "url:https://alpo.ge/remark.pdf"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "Quoting Levent Alpöge",
+    "article_url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "A claimed proof of the Riemann Hypothesis and Generalized Riemann Hypothesis developed by Levent Alpöge working with Claude.",
+    "is_primary": false,
+    "name": "Proof of the Riemann Hypothesis (alpo.ge remark)",
+    "source_id": "simon-willison",
+    "type": "paper",
+    "url": "https://alpo.ge/remark.pdf"
+   }
+  ],
+  "name": "Proof of the Riemann Hypothesis (alpo.ge remark)",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://alpo.ge/remark.pdf"
+  ]
+ },
+ "s_41cad5252a34": {
+  "description": "A new open-source web browser with its own HTML, CSS, layout, and JavaScript implementation, released as a first alpha.",
+  "first_seen": "2026-11-23",
+  "id": "s_41cad5252a34",
+  "keys": [
+   "name:ladybird",
+   "url:https://ladybird.org/posts/alpha"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Ladybird's first alpha release",
+    "article_url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "A new open-source web browser with its own HTML, CSS, layout, and JavaScript implementation, released as a first alpha.",
+    "is_primary": false,
+    "name": "Ladybird",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://ladybird.org/posts/alpha/"
+   }
+  ],
+  "name": "Ladybird",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://ladybird.org/posts/alpha/"
+  ]
+ },
+ "s_47300e9391b9": {
+  "description": "A 7.2B-total, 0.6B-active hybrid multilingual base model from Translated that combines recurrent layers, sliding-window attention and fine-grained mixture of experts.",
+  "first_seen": "2026-11-21",
+  "id": "s_47300e9391b9",
+  "keys": [
+   "arxiv:2611.16956",
+   "name:lara mini",
+   "url:https://huggingface.co/papers/2611.16956"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "A 7.2B-total, 0.6B-active hybrid multilingual base model from Translated that combines recurrent layers, sliding-window attention and fine-grained mixture of experts.",
+    "is_primary": false,
+    "name": "Lara Mini",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/papers/2611.16956"
+   }
+  ],
+  "name": "Lara Mini",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/papers/2611.16956"
+  ]
+ },
+ "s_47c2cc190ff6": {
+  "description": "Anthropic model reported at a 50% solve rate on small verification tasks using about 40% fewer tokens than Opus 5.",
+  "first_seen": "2026-11-20",
+  "id": "s_47c2cc190ff6",
+  "keys": [
+   "name:claude opus 5.5",
+   "url:https://anthropic.com/research/formal-verification"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+    "article_url": "https://latent.space/p/formal-verification/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "Anthropic model reported at a 50% solve rate on small verification tasks using about 40% fewer tokens than Opus 5.",
+    "is_primary": false,
+    "name": "Claude Opus 5.5",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://www.anthropic.com/research/formal-verification?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   },
+   {
+    "article_title": "Three LLM inflection points in twelve months",
+    "article_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "Anthropic model that the author found understood how to make games fun and handled 3D modeling well.",
+    "is_primary": false,
+    "name": "Claude Opus 5.5",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Claude Opus 5.5",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://www.anthropic.com/research/formal-verification?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_556d91cdd557": {
+  "description": "Harmonic's automated theorem prover that uses Lean to check AI-written proofs.",
+  "first_seen": "2026-11-20",
+  "id": "s_556d91cdd557",
+  "keys": [
+   "name:aristotle",
+   "url:https://harmonic.fun/aristotle"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+    "article_url": "https://latent.space/p/formal-verification/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "Harmonic's automated theorem prover that uses Lean to check AI-written proofs.",
+    "is_primary": false,
+    "name": "Aristotle",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.harmonic.fun/aristotle/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Aristotle",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.harmonic.fun/aristotle/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_56a55361a2f3": {
+  "description": "An interactive benchmark evaluating AI agents' calibrated uncertainty in agent-designed thermal-property experiments with a flawed simulator.",
+  "first_seen": "2026-11-23",
+  "id": "s_56a55361a2f3",
+  "keys": [
+   "arxiv:2611.21541",
+   "name:sciresearch-eval",
+   "url:https://btwestyo.github.io/sciresearch-eval"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+    "article_url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "An interactive benchmark evaluating AI agents' calibrated uncertainty in agent-designed thermal-property experiments with a flawed simulator.",
+    "is_primary": false,
+    "name": "SciResearch-Eval",
+    "source_id": "import-ai",
+    "type": "tool",
+    "url": "https://btwestyo.github.io/sciresearch-eval/"
+   }
+  ],
+  "name": "SciResearch-Eval",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://btwestyo.github.io/sciresearch-eval/"
+  ]
+ },
+ "s_59b5cf7c15ae": {
+  "description": "Anthropic model in the 'Fable class' that is proactive and capable at solving complex problems with tools.",
+  "first_seen": "2026-11-24",
+  "id": "s_59b5cf7c15ae",
+  "keys": [
+   "name:claude fable 5",
+   "url:https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Three LLM inflection points in twelve months",
+    "article_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "Anthropic model in the 'Fable class' that is proactive and capable at solving complex problems with tools.",
+    "is_primary": false,
+    "name": "Claude Fable 5",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/"
+   }
+  ],
+  "name": "Claude Fable 5",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/"
+  ]
+ },
+ "s_5d2604d1d451": {
+  "description": "TypeSafe's classifier that Clay has run the numbers on for scoring its 40 million companies against an ideal customer profile.",
+  "first_seen": "2026-11-26",
+  "id": "s_5d2604d1d451",
+  "keys": [
+   "name:jev"
+  ],
+  "last_seen": "2026-11-26",
+  "mentions": [
+   {
+    "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "article_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "TypeSafe's classifier that Clay has run the numbers on for scoring its 40 million companies against an ideal customer profile.",
+    "is_primary": false,
+    "name": "Jev",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Jev",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_5f98515e45a9": {
+  "description": "A metric for how well a language model predicts text, discussed as a way to measure progress in AI models.",
+  "first_seen": "2026-11-22",
+  "id": "s_5f98515e45a9",
+  "keys": [
+   "name:perplexity"
+  ],
+  "last_seen": "2026-11-22",
+  "mentions": [
+   {
+    "article_title": "Perplexity and Intelligence",
+    "article_url": "https://openai.com/index/perplexity-and-intelligence",
+    "category": "lab",
+    "date": "2026-11-22",
+    "description": "A metric for how well a language model predicts text, discussed as a way to measure progress in AI models.",
+    "is_primary": false,
+    "name": "perplexity",
+    "source_id": "openai",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "perplexity",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_64790c034e1a": {
+  "description": "A Hunyuan vision-language model that pairs the HYV4 mixture-of-experts text backbone with a dynamic-resolution vision encoder using multimodal RoPE.",
+  "first_seen": "2026-11-21",
+  "id": "s_64790c034e1a",
+  "keys": [
+   "name:hy4-vl",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/hy_v4_vl"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "A Hunyuan vision-language model that pairs the HYV4 mixture-of-experts text backbone with a dynamic-resolution vision encoder using multimodal RoPE.",
+    "is_primary": false,
+    "name": "HY4-VL",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/hy_v4_vl"
+   }
+  ],
+  "name": "HY4-VL",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/docs/transformers/main/en/model_doc/hy_v4_vl"
+  ]
+ },
+ "s_64d8cae002d9": {
+  "description": "A cost-aware kernel optimization benchmark for Huawei Ascend NPUs with the AscendForge evaluation environment.",
+  "first_seen": "2026-11-23",
+  "id": "s_64d8cae002d9",
+  "keys": [
+   "arxiv:2611.17621",
+   "gh:slai-aitp/ascendgym",
+   "name:ascendgym"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+    "article_url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "A cost-aware kernel optimization benchmark for Huawei Ascend NPUs with the AscendForge evaluation environment.",
+    "is_primary": false,
+    "name": "AscendGYM",
+    "source_id": "import-ai",
+    "type": "tool",
+    "url": "https://github.com/SLAI-AITP/AscendGYM"
+   }
+  ],
+  "name": "AscendGYM",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/SLAI-AITP/AscendGYM"
+  ]
+ },
+ "s_64e4928074ef": {
+  "description": "An approach to automated research discussed in the talk as part of how experiments get chosen and run.",
+  "first_seen": "2026-11-25",
+  "id": "s_64e4928074ef",
+  "keys": [
+   "name:autoresearch"
+  ],
+  "last_seen": "2026-11-25",
+  "mentions": [
+   {
+    "article_title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+    "article_url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+    "category": "media",
+    "date": "2026-11-25",
+    "description": "An approach to automated research discussed in the talk as part of how experiments get chosen and run.",
+    "is_primary": false,
+    "name": "Autoresearch",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Autoresearch",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_66cfeaa75cd5": {
+  "description": "The idea that many tasks are far easier to verify than to solve, which the article argues makes live-system migrations hard to trust.",
+  "first_seen": "2026-11-25",
+  "id": "s_66cfeaa75cd5",
+  "keys": [
+   "name:generator-verifier gap"
+  ],
+  "last_seen": "2026-11-25",
+  "mentions": [
+   {
+    "article_title": "Migrating our Messages API to Rust",
+    "article_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "category": "lab",
+    "date": "2026-11-25",
+    "description": "The idea that many tasks are far easier to verify than to solve, which the article argues makes live-system migrations hard to trust.",
+    "is_primary": false,
+    "name": "generator-verifier gap",
+    "source_id": "anthropic-engineering",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "generator-verifier gap",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_68a3f28374c3": {
+  "description": "A model used by historian Mark Humphries to autonomously identify the creator of an 1808 sketchbook held at Yale's Beinecke Library.",
+  "first_seen": "2026-11-24",
+  "id": "s_68a3f28374c3",
+  "keys": [
+   "name:gpt-6.2 astra"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "GPT 6.2 Astra Solves a Historical Mystery",
+    "article_url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "A model used by historian Mark Humphries to autonomously identify the creator of an 1808 sketchbook held at Yale's Beinecke Library.",
+    "is_primary": false,
+    "name": "GPT-6.2 Astra",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GPT-6.2 Astra",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_6a69b4f7accc": {
+  "description": "A map of the world's open-source code, starting with C, introduced as the first tool from &Truth.",
+  "first_seen": "2026-11-20",
+  "id": "s_6a69b4f7accc",
+  "keys": [
+   "name:and atlas"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+    "article_url": "https://latent.space/p/formal-verification/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "A map of the world's open-source code, starting with C, introduced as the first tool from &Truth.",
+    "is_primary": false,
+    "name": "&Atlas",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "&Atlas",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_6d71114cd97f": {
+  "description": "An SQLite tool that copies database snapshots over SSH using page hashes without needing a full local copy.",
+  "first_seen": "2026-11-26",
+  "id": "s_6d71114cd97f",
+  "keys": [
+   "name:sqlite3_rsync",
+   "url:https://sqlite.org/rsync.html"
+  ],
+  "last_seen": "2026-11-26",
+  "mentions": [
+   {
+    "article_title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+    "article_url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "An SQLite tool that copies database snapshots over SSH using page hashes without needing a full local copy.",
+    "is_primary": false,
+    "name": "sqlite3_rsync",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://www.sqlite.org/rsync.html"
+   }
+  ],
+  "name": "sqlite3_rsync",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.sqlite.org/rsync.html"
+  ]
+ },
+ "s_74ff83828414": {
+  "description": "Observability tool Clay brought in to see what was happening during high-scale agent runs.",
+  "first_seen": "2026-11-26",
+  "id": "s_74ff83828414",
+  "keys": [
+   "name:langsmith"
+  ],
+  "last_seen": "2026-11-26",
+  "mentions": [
+   {
+    "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "article_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "Observability tool Clay brought in to see what was happening during high-scale agent runs.",
+    "is_primary": false,
+    "name": "LangSmith",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "LangSmith",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_7829da1fb40f": {
+  "description": "An initial Datasette charting plugin that suggests and builds charts aggregated across entire query results via SQL.",
+  "first_seen": "2026-11-23",
+  "id": "s_7829da1fb40f",
+  "keys": [
+   "gh:datasette/datasette-charts",
+   "name:datasette-charts",
+   "url:https://simonwillison.net/2026/Nov/23/datasette-charts",
+   "url:https://simonwillison.net/2026/Nov/24/datasette-charts"
+  ],
+  "last_seen": "2026-11-25",
+  "mentions": [
+   {
+    "article_title": "datasette-charts 0.3a0",
+    "article_url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+    "category": "media",
+    "date": "2026-11-25",
+    "description": "A Datasette plugin for rendering charts with annotations such as lines, shaded areas, and labels.",
+    "is_primary": false,
+    "name": "datasette-charts",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-charts"
+   },
+   {
+    "article_title": "datasette-charts 0.2a0",
+    "article_url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "A Datasette charting plugin that gained integration with Datasette Agent so chat can create charts.",
+    "is_primary": true,
+    "name": "datasette-charts",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/"
+   },
+   {
+    "article_title": "datasette-charts 0.1a0",
+    "article_url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "An initial Datasette charting plugin that suggests and builds charts aggregated across entire query results via SQL.",
+    "is_primary": true,
+    "name": "datasette-charts",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/"
+   }
+  ],
+  "name": "datasette-charts",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Nov/23/datasette-charts/",
+   "https://simonwillison.net/2026/Nov/24/datasette-charts/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-charts",
+   "https://simonwillison.net/2026/Nov/23/datasette-charts/",
+   "https://simonwillison.net/2026/Nov/24/datasette-charts/"
+  ]
+ },
+ "s_80889157a34a": {
+  "description": "Google's agent platform on which the Mass Spec Skills run.",
+  "first_seen": "2026-11-24",
+  "id": "s_80889157a34a",
+  "keys": [
+   "name:google antigravity"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "article_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "category": "lab",
+    "date": "2026-11-24",
+    "description": "Google's agent platform on which the Mass Spec Skills run.",
+    "is_primary": false,
+    "name": "Google Antigravity",
+    "source_id": "deepmind",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Google Antigravity",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_8f229dd3d288": {
+  "description": "Axiom Math's AI system that generates Lean proofs.",
+  "first_seen": "2026-11-20",
+  "id": "s_8f229dd3d288",
+  "keys": [
+   "name:axiomprover"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+    "article_url": "https://latent.space/p/formal-verification/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "Axiom Math's AI system that generates Lean proofs.",
+    "is_primary": false,
+    "name": "AxiomProver",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "AxiomProver",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_9565b0768855": {
+  "description": "A looped latent-recurrent NVIDIA language model with a normalized-GPT architecture whose loop count can be changed at inference time.",
+  "first_seen": "2026-11-21",
+  "id": "s_9565b0768855",
+  "keys": [
+   "name:dory",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/dory"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "A looped latent-recurrent NVIDIA language model with a normalized-GPT architecture whose loop count can be changed at inference time.",
+    "is_primary": false,
+    "name": "Dory",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/dory"
+   }
+  ],
+  "name": "Dory",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/docs/transformers/main/en/model_doc/dory"
+  ]
+ },
+ "s_a033e6271fd0": {
+  "description": "Z.ai's model that is their first to use a looped transformer architecture, not yet released as open weights.",
+  "first_seen": "2026-11-23",
+  "id": "s_a033e6271fd0",
+  "keys": [
+   "name:glm-5.4",
+   "url:https://z.ai/blog/glm-5.4"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "article_url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "Z.ai's model that is their first to use a looped transformer architecture, not yet released as open weights.",
+    "is_primary": false,
+    "name": "GLM-5.4",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://z.ai/blog/glm-5.4"
+   }
+  ],
+  "name": "GLM-5.4",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://z.ai/blog/glm-5.4"
+  ]
+ },
+ "s_a0b51f25e1b6": {
+  "description": "The job queue Clay uses to keep its agent jobs running.",
+  "first_seen": "2026-11-26",
+  "id": "s_a0b51f25e1b6",
+  "keys": [
+   "name:bullmq"
+  ],
+  "last_seen": "2026-11-26",
+  "mentions": [
+   {
+    "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "article_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "The job queue Clay uses to keep its agent jobs running.",
+    "is_primary": false,
+    "name": "BullMQ",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "BullMQ",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_a96ec80cd3a3": {
+  "description": "Axiom Math's toolkit for exploring, validating, and manipulating Lean proofs.",
+  "first_seen": "2026-11-20",
+  "id": "s_a96ec80cd3a3",
+  "keys": [
+   "name:axle",
+   "url:https://api.axle.axiommath.ai"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+    "article_url": "https://latent.space/p/formal-verification/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "Axiom Math's toolkit for exploring, validating, and manipulating Lean proofs.",
+    "is_primary": false,
+    "name": "AXLE",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://api.axle.axiommath.ai/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "AXLE",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://api.axle.axiommath.ai/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_ac52a9a37699": {
+  "description": "A Meta FAIR multilingual speech recognition model suite covering more than 1,600 languages, with CTC and audio language model heads.",
+  "first_seen": "2026-11-21",
+  "id": "s_ac52a9a37699",
+  "keys": [
+   "arxiv:2511.09690",
+   "name:omnilingual asr",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/omniasr"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "A Meta FAIR multilingual speech recognition model suite covering more than 1,600 languages, with CTC and audio language model heads.",
+    "is_primary": false,
+    "name": "Omnilingual ASR",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/omniasr"
+   }
+  ],
+  "name": "Omnilingual ASR",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/docs/transformers/main/en/model_doc/omniasr"
+  ]
+ },
+ "s_b152d9b8be1b": {
+  "description": "A single-codebook audio codec that encodes 24 kHz mono audio into discrete tokens at 40 or 75 tokens per second.",
+  "first_seen": "2026-11-21",
+  "id": "s_b152d9b8be1b",
+  "keys": [
+   "arxiv:2408.16532",
+   "name:wavtokenizer",
+   "url:https://huggingface.co/papers/2408.16532"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "A single-codebook audio codec that encodes 24 kHz mono audio into discrete tokens at 40 or 75 tokens per second.",
+    "is_primary": false,
+    "name": "WavTokenizer",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/papers/2408.16532"
+   }
+  ],
+  "name": "WavTokenizer",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/papers/2408.16532"
+  ]
+ },
+ "s_b18ac5985053": {
+  "description": "An architecture that runs a group of weight-shared layers for multiple iterations to deepen the network without adding parameters.",
+  "first_seen": "2026-11-23",
+  "id": "s_b18ac5985053",
+  "keys": [
+   "name:loop transformer"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "article_url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "An architecture that runs a group of weight-shared layers for multiple iterations to deepen the network without adding parameters.",
+    "is_primary": false,
+    "name": "Loop Transformer",
+    "source_id": "simon-willison",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Loop Transformer",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_b9dc9fedfd93": {
+  "description": "Anthropic model announced as too dangerous to release due to its cybersecurity exploitation capabilities.",
+  "first_seen": "2026-11-24",
+  "id": "s_b9dc9fedfd93",
+  "keys": [
+   "name:claude mythos",
+   "url:https://simonwillison.net/2026/Apr/7/project-glasswing"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Three LLM inflection points in twelve months",
+    "article_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "Anthropic model announced as too dangerous to release due to its cybersecurity exploitation capabilities.",
+    "is_primary": false,
+    "name": "Claude Mythos",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://simonwillison.net/2026/Apr/7/project-glasswing/"
+   }
+  ],
+  "name": "Claude Mythos",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://simonwillison.net/2026/Apr/7/project-glasswing/"
+  ]
+ },
+ "s_c11484358c31": {
+  "description": "Google Gemini model the author found capable of generating credible 3D animations with Three.js.",
+  "first_seen": "2026-11-24",
+  "id": "s_c11484358c31",
+  "keys": [
+   "name:gemini 4 neon",
+   "url:https://static.simonwillison.net/static/2026/gemini-4-neon-yonkers/index.html"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Three LLM inflection points in twelve months",
+    "article_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "Google Gemini model the author found capable of generating credible 3D animations with Three.js.",
+    "is_primary": false,
+    "name": "Gemini 4 Neon",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://static.simonwillison.net/static/2026/gemini-4-neon-yonkers/index.html"
+   }
+  ],
+  "name": "Gemini 4 Neon",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://static.simonwillison.net/static/2026/gemini-4-neon-yonkers/index.html"
+  ]
+ },
+ "s_c1f0f1190c38": {
+  "description": "A set of skills for Google Antigravity that helps scientists interpret tandem mass spectra and identify molecules.",
+  "first_seen": "2026-11-24",
+  "id": "s_c1f0f1190c38",
+  "keys": [
+   "name:mass spec skills",
+   "url:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "article_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "category": "lab",
+    "date": "2026-11-24",
+    "description": "A set of skills for Google Antigravity that helps scientists interpret tandem mass spectra and identify molecules.",
+    "is_primary": true,
+    "name": "Mass Spec Skills",
+    "source_id": "deepmind",
+    "type": "tool",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+   }
+  ],
+  "name": "Mass Spec Skills",
+  "primary_urls": [
+   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+  ]
+ },
+ "s_c3015ee160d1": {
+  "description": "LG AI Research's EXAONE 3.0, 3.5 and Deep language model family, which uses the Llama architecture with EXAONE-specific configuration.",
+  "first_seen": "2026-11-21",
+  "id": "s_c3015ee160d1",
+  "keys": [
+   "name:exaone",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/exaone"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "LG AI Research's EXAONE 3.0, 3.5 and Deep language model family, which uses the Llama architecture with EXAONE-specific configuration.",
+    "is_primary": false,
+    "name": "EXAONE",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/exaone"
+   }
+  ],
+  "name": "EXAONE",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/docs/transformers/main/en/model_doc/exaone"
+  ]
+ },
+ "s_c452c5863a9f": {
+  "description": "OpenAI coding model released in November 2025 that became reliably useful in the Codex agent.",
+  "first_seen": "2026-11-24",
+  "id": "s_c452c5863a9f",
+  "keys": [
+   "name:gpt-5.1-codex-max"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Three LLM inflection points in twelve months",
+    "article_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "OpenAI coding model released in November 2025 that became reliably useful in the Codex agent.",
+    "is_primary": false,
+    "name": "GPT-5.1-Codex-Max",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GPT-5.1-Codex-Max",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_d9b9e3287f69": {
+  "description": "A 24-layer multimodal Thinking Machines Lab model with looped middle layers and mixture-of-experts routing that accepts text and image inputs.",
+  "first_seen": "2026-11-21",
+  "id": "s_d9b9e3287f69",
+  "keys": [
+   "name:inkling 2 mini",
+   "url:https://thinkingmachines.ai/news/inkling-2-mini"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "A 24-layer multimodal Thinking Machines Lab model with looped middle layers and mixture-of-experts routing that accepts text and image inputs.",
+    "is_primary": false,
+    "name": "Inkling 2 Mini",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+   }
+  ],
+  "name": "Inkling 2 Mini",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://thinkingmachines.ai/news/inkling-2-mini/"
+  ]
+ },
+ "s_e74f3b922ab4": {
+  "description": "Capability extraction through model distillation, which OpenAI counters with layered training, safeguards, detection, and enforcement.",
+  "first_seen": "2026-11-20",
+  "id": "s_e74f3b922ab4",
+  "keys": [
+   "name:adversarial distillation"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "Combatting adversarial distillation",
+    "article_url": "https://openai.com/index/combatting-adversarial-distillation",
+    "category": "lab",
+    "date": "2026-11-20",
+    "description": "Capability extraction through model distillation, which OpenAI counters with layered training, safeguards, detection, and enforcement.",
+    "is_primary": false,
+    "name": "adversarial distillation",
+    "source_id": "openai",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "adversarial distillation",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_f720f8e4fe48": {
+  "description": "An SMT solver used for specification analysis and test generation, co-created by Clark Barrett and used at Amazon.",
+  "first_seen": "2026-11-20",
+  "id": "s_f720f8e4fe48",
+  "keys": [
+   "name:cvc5",
+   "url:https://cvc5.github.io"
+  ],
+  "last_seen": "2026-11-20",
+  "mentions": [
+   {
+    "article_title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+    "article_url": "https://latent.space/p/formal-verification/",
+    "category": "media",
+    "date": "2026-11-20",
+    "description": "An SMT solver used for specification analysis and test generation, co-created by Clark Barrett and used at Amazon.",
+    "is_primary": false,
+    "name": "cvc5",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://cvc5.github.io/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "cvc5",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://cvc5.github.io/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_f805707b13fa": {
+  "description": "OpenAI's coding agent, used with Astra to search public Kepler and TESS data for exoplanets.",
+  "first_seen": "2026-11-24",
+  "id": "s_f805707b13fa",
+  "keys": [
+   "name:codex"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Searching for distant planets with Astra",
+    "article_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "category": "lab",
+    "date": "2026-11-24",
+    "description": "OpenAI's coding agent, used with Astra to search public Kepler and TESS data for exoplanets.",
+    "is_primary": false,
+    "name": "Codex",
+    "source_id": "openai",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Codex",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_feb48e4729fc": {
+  "description": "Anthropic's agentic coding tool, which became a reliable daily driver with Opus 4.5.",
+  "first_seen": "2026-11-24",
+  "id": "s_feb48e4729fc",
+  "keys": [
+   "name:claude code"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Three LLM inflection points in twelve months",
+    "article_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "category": "media",
+    "date": "2026-11-24",
+    "description": "Anthropic's agentic coding tool, which became a reliable daily driver with Opus 4.5.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Claude Code",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ }
+}
