@@ -147,7 +147,7 @@ sources:
     name: Import AI
     category: media
     type: rss
-    url: https://importai.substack.com/feed
+    url: https://jack-clark.net/feed/
 
   - id: simon-willison
     name: Simon Willison
