@@ -59,6 +59,36 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/apertus1p5"
   ]
  },
+ "s_0b8f5ebce4f1": {
+  "description": "The architecture of Sarvam AI's 30B mixture-of-experts model, using grouped-query attention with QK normalization and 128 routed experts.",
+  "first_seen": "2026-11-21",
+  "id": "s_0b8f5ebce4f1",
+  "keys": [
+   "name:sarvammoe",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/sarvam_moe"
+  ],
+  "last_seen": "2026-11-21",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "category": "adoption",
+    "date": "2026-11-21",
+    "description": "The architecture of Sarvam AI's 30B mixture-of-experts model, using grouped-query attention with QK normalization and 128 routed experts.",
+    "is_primary": false,
+    "name": "SarvamMoE",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/sarvam_moe"
+   }
+  ],
+  "name": "SarvamMoE",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/docs/transformers/main/en/model_doc/sarvam_moe"
+  ]
+ },
  "s_0e2ddc3a696a": {
   "description": "An AI-assisted Rust server for running ASGI and WSGI Python applications in development and production.",
   "first_seen": "2026-11-21",
@@ -146,6 +176,96 @@
    "https://lean-lang.org/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_1e6f510e3134": {
+  "description": "The article describes two amateur astronomers using the Astra model to search public Kepler and TESS data for potential exoplanets.",
+  "first_seen": "2026-11-24",
+  "id": "s_1e6f510e3134",
+  "keys": [
+   "name:astra",
+   "url:https://openai.com/index/searching-for-distant-planets-with-astra"
+  ],
+  "last_seen": "2026-11-24",
+  "mentions": [
+   {
+    "article_title": "Searching for distant planets with Astra",
+    "article_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "category": "lab",
+    "date": "2026-11-24",
+    "description": "The article describes two amateur astronomers using the Astra model to search public Kepler and TESS data for potential exoplanets.",
+    "is_primary": false,
+    "name": "Astra",
+    "source_id": "openai",
+    "type": "model",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+   }
+  ],
+  "name": "Astra",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://openai.com/index/searching-for-distant-planets-with-astra"
+  ]
+ },
+ "s_1e8708742690": {
+  "description": "A demo page built with Claude that shows all the ways an HTML select box can be styled, along with a favored CSS approach using appearance: none.",
+  "first_seen": "2026-11-22",
+  "id": "s_1e8708742690",
+  "keys": [
+   "name:select styling specimens",
+   "url:https://tools.simonwillison.net/select-styling"
+  ],
+  "last_seen": "2026-11-22",
+  "mentions": [
+   {
+    "article_title": "Select Styling Specimens",
+    "article_url": "https://simonwillison.net/2026/Nov/22/select-styling/",
+    "category": "media",
+    "date": "2026-11-22",
+    "description": "A demo page built with Claude that shows all the ways an HTML select box can be styled, along with a favored CSS approach using appearance: none.",
+    "is_primary": false,
+    "name": "Select Styling Specimens",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://tools.simonwillison.net/select-styling"
+   }
+  ],
+  "name": "Select Styling Specimens",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://tools.simonwillison.net/select-styling"
+  ]
+ },
+ "s_208a7baf840c": {
+  "description": "An external text shaping library that Ladybird uses for rendering text.",
+  "first_seen": "2026-11-23",
+  "id": "s_208a7baf840c",
+  "keys": [
+   "gh:harfbuzz/harfbuzz",
+   "name:harfbuzz"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Ladybird's first alpha release",
+    "article_url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "An external text shaping library that Ladybird uses for rendering text.",
+    "is_primary": false,
+    "name": "HarfBuzz",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/harfbuzz/harfbuzz"
+   }
+  ],
+  "name": "HarfBuzz",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/harfbuzz/harfbuzz"
+  ]
+ },
  "s_262228643174": {
   "description": "Anthropic model released a year ago that made Claude Code reliably useful for the author's daily coding.",
   "first_seen": "2026-11-24",
@@ -175,6 +295,33 @@
   "urls": [
    "https://www.anthropic.com/news/claude-opus-4-5"
   ]
+ },
+ "s_31a8f3fe77dc": {
+  "description": "Python compiled to WebAssembly, which the author ran successfully inside Ladybird through a REPL tool.",
+  "first_seen": "2026-11-23",
+  "id": "s_31a8f3fe77dc",
+  "keys": [
+   "name:pyodide"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Ladybird's first alpha release",
+    "article_url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "Python compiled to WebAssembly, which the author ran successfully inside Ladybird through a REPL tool.",
+    "is_primary": false,
+    "name": "Pyodide",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Pyodide",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_3f622c237dd6": {
   "description": "OpenAI's GPT-6 model family, shown designing protein structures and sequences through reasoning and code.",
@@ -268,6 +415,36 @@
    "https://ladybird.org/posts/alpha/"
   ]
  },
+ "s_461c778713a7": {
+  "description": "An external 2D graphics library that Ladybird uses for rendering.",
+  "first_seen": "2026-11-23",
+  "id": "s_461c778713a7",
+  "keys": [
+   "name:skia",
+   "url:https://skia.org"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Ladybird's first alpha release",
+    "article_url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "An external 2D graphics library that Ladybird uses for rendering.",
+    "is_primary": false,
+    "name": "Skia",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://skia.org/"
+   }
+  ],
+  "name": "Skia",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://skia.org/"
+  ]
+ },
  "s_47300e9391b9": {
   "description": "A 7.2B-total, 0.6B-active hybrid multilingual base model from Translated that combines recurrent layers, sliding-window attention and fine-grained mixture of experts.",
   "first_seen": "2026-11-21",
@@ -275,6 +452,7 @@
   "keys": [
    "arxiv:2611.16956",
    "name:lara mini",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/lara_mini",
    "url:https://huggingface.co/papers/2611.16956"
   ],
   "last_seen": "2026-11-21",
@@ -372,7 +550,7 @@
   ]
  },
  "s_56a55361a2f3": {
-  "description": "An interactive benchmark evaluating AI agents' calibrated uncertainty in agent-designed thermal-property experiments with a flawed simulator.",
+  "description": "SciResearch-Eval is an interactive benchmark that tests whether AI agents can design experiments and report calibrated uncertainty intervals using a flawed heat-conduction simulator.",
   "first_seen": "2026-11-23",
   "id": "s_56a55361a2f3",
   "keys": [
@@ -393,12 +571,25 @@
     "source_id": "import-ai",
     "type": "tool",
     "url": "https://btwestyo.github.io/sciresearch-eval/"
+   },
+   {
+    "article_title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
+    "article_url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "SciResearch-Eval is an interactive benchmark that tests whether AI agents can design experiments and report calibrated uncertainty intervals using a flawed heat-conduction simulator.",
+    "is_primary": false,
+    "name": "SciResearch-Eval",
+    "source_id": "import-ai",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.21541"
    }
   ],
   "name": "SciResearch-Eval",
   "primary_urls": [],
   "type": "tool",
   "urls": [
+   "https://arxiv.org/abs/2611.21541",
    "https://btwestyo.github.io/sciresearch-eval/"
   ]
  },
@@ -433,11 +624,13 @@
   ]
  },
  "s_5d2604d1d451": {
-  "description": "TypeSafe's classifier that Clay has run the numbers on for scoring its 40 million companies against an ideal customer profile.",
+  "description": "Jev is a classifier that Clay has costed for scoring all 40 million companies in its database against an ideal customer profile.",
   "first_seen": "2026-11-26",
   "id": "s_5d2604d1d451",
   "keys": [
-   "name:jev"
+   "name:jev",
+   "name:typesafe jev",
+   "url:https://thenewstack.io/typesafe-jev-system-one"
   ],
   "last_seen": "2026-11-26",
   "mentions": [
@@ -452,12 +645,26 @@
     "source_id": "latent-space",
     "type": "model",
     "url": null
+   },
+   {
+    "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "article_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "Jev is a classifier that Clay has costed for scoring all 40 million companies in its database against an ideal customer profile.",
+    "is_primary": false,
+    "name": "TypeSafe Jev",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://thenewstack.io/typesafe-jev-system-one/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "Jev",
   "primary_urls": [],
   "type": "model",
-  "urls": []
+  "urls": [
+   "https://thenewstack.io/typesafe-jev-system-one/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
  },
  "s_5f98515e45a9": {
   "description": "A metric for how well a language model predicts text, discussed as a way to measure progress in AI models.",
@@ -533,6 +740,18 @@
     "category": "media",
     "date": "2026-11-23",
     "description": "A cost-aware kernel optimization benchmark for Huawei Ascend NPUs with the AscendForge evaluation environment.",
+    "is_primary": false,
+    "name": "AscendGYM",
+    "source_id": "import-ai",
+    "type": "tool",
+    "url": "https://github.com/SLAI-AITP/AscendGYM"
+   },
+   {
+    "article_title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
+    "article_url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "AscendGYM is a cost-aware kernel optimization benchmark and evaluation environment for Huawei Ascend NPUs.",
     "is_primary": false,
     "name": "AscendGYM",
     "source_id": "import-ai",
@@ -720,9 +939,10 @@
    "gh:datasette/datasette-charts",
    "name:datasette-charts",
    "url:https://simonwillison.net/2026/Nov/23/datasette-charts",
-   "url:https://simonwillison.net/2026/Nov/24/datasette-charts"
+   "url:https://simonwillison.net/2026/Nov/24/datasette-charts",
+   "url:https://simonwillison.net/2026/Nov/25/datasette-charts"
   ],
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-27",
   "mentions": [
    {
     "article_title": "datasette-charts 0.3a0",
@@ -759,6 +979,18 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/"
+   },
+   {
+    "article_title": "datasette-charts 0.4a0",
+    "article_url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "category": "media",
+    "date": "2026-11-27",
+    "description": "datasette-charts is a Datasette plugin for charts, and version 0.4a0 makes its plugin hook for defining new chart types more ergonomic.",
+    "is_primary": false,
+    "name": "datasette-charts",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-charts/releases/tag/0.4a0"
    }
   ],
   "name": "datasette-charts",
@@ -769,9 +1001,37 @@
   "type": "tool",
   "urls": [
    "https://github.com/datasette/datasette-charts",
+   "https://github.com/datasette/datasette-charts/releases/tag/0.4a0",
    "https://simonwillison.net/2026/Nov/23/datasette-charts/",
    "https://simonwillison.net/2026/Nov/24/datasette-charts/"
   ]
+ },
+ "s_7f5598204421": {
+  "description": "Pi harness is the agent harness on which Clay rebuilt its Sculptor product as a coding agent.",
+  "first_seen": "2026-11-26",
+  "id": "s_7f5598204421",
+  "keys": [
+   "name:pi harness"
+  ],
+  "last_seen": "2026-11-26",
+  "mentions": [
+   {
+    "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "article_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "Pi harness is the agent harness on which Clay rebuilt its Sculptor product as a coding agent.",
+    "is_primary": false,
+    "name": "Pi harness",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Pi harness",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_80889157a34a": {
   "description": "Google's agent platform on which the Mass Spec Skills run.",
@@ -855,6 +1115,36 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/dory"
+  ]
+ },
+ "s_9e25ba8d28fb": {
+  "description": "A JavaScript charting library vendored by datasette-charts to render its visualizations.",
+  "first_seen": "2026-11-23",
+  "id": "s_9e25ba8d28fb",
+  "keys": [
+   "name:observable plot",
+   "url:https://observablehq.github.io/plot"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "datasette-charts 0.1a0",
+    "article_url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "A JavaScript charting library vendored by datasette-charts to render its visualizations.",
+    "is_primary": false,
+    "name": "Observable Plot",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://observablehq.github.io/plot/"
+   }
+  ],
+  "name": "Observable Plot",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://observablehq.github.io/plot/"
   ]
  },
  "s_a033e6271fd0": {
@@ -1033,6 +1323,33 @@
   "type": "method",
   "urls": []
  },
+ "s_b88354344401": {
+  "description": "A WebAssembly compiler backend that Ladybird adopted to replace its C++ WebAssembly engine, yielding a 7x JetStream 3 gain.",
+  "first_seen": "2026-11-23",
+  "id": "s_b88354344401",
+  "keys": [
+   "name:cranelift"
+  ],
+  "last_seen": "2026-11-23",
+  "mentions": [
+   {
+    "article_title": "Ladybird's first alpha release",
+    "article_url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "A WebAssembly compiler backend that Ladybird adopted to replace its C++ WebAssembly engine, yielding a 7x JetStream 3 gain.",
+    "is_primary": false,
+    "name": "Cranelift",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Cranelift",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_b9dc9fedfd93": {
   "description": "Anthropic model announced as too dangerous to release due to its cybersecurity exploitation capabilities.",
   "first_seen": "2026-11-24",
@@ -1188,9 +1505,10 @@
   "id": "s_d9b9e3287f69",
   "keys": [
    "name:inkling 2 mini",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/inkling2_loop",
    "url:https://thinkingmachines.ai/news/inkling-2-mini"
   ],
-  "last_seen": "2026-11-21",
+  "last_seen": "2026-11-23",
   "mentions": [
    {
     "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
@@ -1201,6 +1519,18 @@
     "is_primary": false,
     "name": "Inkling 2 Mini",
     "source_id": "transformers",
+    "type": "model",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+   },
+   {
+    "article_title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "article_url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "category": "media",
+    "date": "2026-11-23",
+    "description": "A Thinking Machines Lab model that runs its middle layers three times per token as a looped transformer.",
+    "is_primary": false,
+    "name": "Inkling 2 Mini",
+    "source_id": "simon-willison",
     "type": "model",
     "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
    }
@@ -1297,13 +1627,13 @@
   "urls": []
  },
  "s_feb48e4729fc": {
-  "description": "Anthropic's agentic coding tool, which became a reliable daily driver with Opus 4.5.",
+  "description": "Claude Code is the coding agent that Clay customers point at Clay and that changed what Clay chose to build.",
   "first_seen": "2026-11-24",
   "id": "s_feb48e4729fc",
   "keys": [
    "name:claude code"
   ],
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-11-26",
   "mentions": [
    {
     "article_title": "Three LLM inflection points in twelve months",
@@ -1314,6 +1644,30 @@
     "is_primary": false,
     "name": "Claude Code",
     "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "article_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "category": "media",
+    "date": "2026-11-26",
+    "description": "Claude Code is the coding agent that Clay customers point at Clay and that changed what Clay chose to build.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+    "article_url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+    "category": "media",
+    "date": "2026-11-25",
+    "description": "The talk discusses Claude Code, the coding agent that the speaker has worked on and written about.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "latent-space",
     "type": "tool",
     "url": null
    }
