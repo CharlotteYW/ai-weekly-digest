@@ -9,6 +9,9 @@ on:
     # replace these lines with its output.
     - cron: "45 2 * * 6"
     - cron: "45 1 * * 6"
+    # Backups in case GitHub drops a scheduled run; extra runs skip if already sent.
+    - cron: "23 4 * * 6"
+    - cron: "23 5 * * 6"
   workflow_dispatch:
     inputs:
       mode:

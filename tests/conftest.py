@@ -68,12 +68,21 @@ def make_client(routes) -> tuple[httpx.Client, Router]:
     return httpx.Client(transport=httpx.MockTransport(router), follow_redirects=True), router
 
 
+# Fixed settings for tests, so they don't depend on how you configure your own
+# instance in config/ (language, delivery method, schedule, thresholds).
+TEST_DEFAULTS = {
+    "profile.yaml": {"description": "An ML engineer.", "interests": ["LLMs"], "language": "en"},
+    "scoring.yaml": {},  # built-in defaults
+    "delivery.yaml": {"method": "none", "timezone": "America/Los_Angeles", "weekday": "friday",
+                      "time": "18:45", "window_hours": 3},
+}
+
+
 def write_config(tmp_path: Path, sources: list[dict], **overrides) -> Path:
-    base = Path(__file__).resolve().parents[1] / "config"
     d = tmp_path / "config"
     d.mkdir(exist_ok=True)
-    for name in ("profile.yaml", "scoring.yaml", "delivery.yaml"):
-        data = yaml.safe_load((base / name).read_text())
+    for name, defaults in TEST_DEFAULTS.items():
+        data = dict(defaults)
         data.update(overrides.get(name, {}))
         (d / name).write_text(yaml.safe_dump(data))
     (d / "sources.yaml").write_text(yaml.safe_dump({"sources": sources}))
