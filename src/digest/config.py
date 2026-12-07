@@ -101,7 +101,7 @@ class Delivery(BaseModel):
     timezone: str = "UTC"
     weekday: str = "friday"
     time: str = "18:45"
-    window_hours: float = 3
+    window_hours: float = 24
     subject_prefix: str = "AI Weekly Digest"
 
     @field_validator("weekday")

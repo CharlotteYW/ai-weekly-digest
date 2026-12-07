@@ -172,3 +172,19 @@ def test_unverifiable_candidates_do_not_use_reading_slots(tmp_path):
     decisions = {c.name: c.decision for c in result.digest.candidates}
     assert decisions["Ghost Tool"] == "unverified"
     assert result.digest.stats["verified"] == 1  # walked past the ghost to the next candidate
+
+
+def test_late_retries_in_the_same_week_do_not_send_twice(tmp_path):
+    from datetime import timedelta
+
+    cfg = load_config(write_config(tmp_path, SOURCES, **{"delivery.yaml": {"window_hours": 24}}))
+
+    def go(now):
+        client, _ = make_client(ROUTES)
+        return run(cfg, llm=fake_llm(), client=client, now_utc=now, state_dir=tmp_path / "s",
+                   digests_dir=tmp_path / "d", preview_dir=tmp_path / "p", respect_schedule=True)
+
+    first = go(NOW + timedelta(hours=9))  # GitHub started it 9 hours late (Saturday morning)
+    assert first.status == "built" and first.archive_path.name == "2026-11-27.md"
+    again = go(NOW + timedelta(hours=12))
+    assert again.status == "skipped"

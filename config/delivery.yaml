@@ -14,6 +14,6 @@ timezone: America/Los_Angeles
 weekday: friday
 time: "18:45"
 # GitHub's scheduler can be late; a run is accepted up to this many hours after `time`.
-window_hours: 4
+window_hours: 24
 
 subject_prefix: "AI Weekly Digest"

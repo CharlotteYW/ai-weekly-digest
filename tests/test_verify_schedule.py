@@ -55,3 +55,15 @@ def test_schedule_pst_and_pdt():
 def test_cron_utc_timezone():
     d = Delivery(timezone="UTC", weekday="monday", time="08:00")
     assert cron_lines(d, 2026) == ["0 8 * * 1"]
+
+
+def test_late_scheduled_runs_are_accepted_and_named_after_the_scheduled_day():
+    from digest.schedule import digest_date
+
+    d = Delivery(timezone="America/Los_Angeles", weekday="friday", time="18:45", window_hours=24)
+    late = datetime(2026, 12, 5, 14, 30, tzinfo=timezone.utc)  # Sat 06:30 PST, ~12h late
+    assert is_due(d, late)
+    assert digest_date(d, late, scheduled=True).isoformat() == "2026-12-04"  # the Friday
+    assert digest_date(d, late).isoformat() == "2026-12-05"                 # manual run: today
+    assert is_due(d, datetime(2026, 12, 5, 20, 0, tzinfo=timezone.utc))      # Sat 12:00 PST, 17h late
+    assert not is_due(d, datetime(2026, 12, 6, 3, 0, tzinfo=timezone.utc))  # Sat 19:00 PST, >24h late

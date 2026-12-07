@@ -2,16 +2,9 @@ name: Weekly digest
 
 on:
   schedule:
-    # GitHub cron is UTC-only. These two lines cover Friday 18:45 in
-    # America/Los_Angeles in both standard and daylight time; the program
-    # itself checks the local time in config/delivery.yaml and exits if it is
-    # not due. After changing delivery.yaml, run `python -m digest cron` and
-    # replace these lines with its output.
+    # Once a week: Friday 18:45 Pacific (Saturday 02:45 UTC).
+    # GitHub cron is UTC-only: in daylight time (Mar-Nov) this is 19:45 PDT.
     - cron: "45 2 * * 6"
-    - cron: "45 1 * * 6"
-    # Backups in case GitHub drops a scheduled run; extra runs skip if already sent.
-    - cron: "23 4 * * 6"
-    - cron: "23 5 * * 6"
   workflow_dispatch:
     inputs:
       mode:
@@ -68,7 +61,6 @@ jobs:
         if: github.event_name == 'schedule' || inputs.mode == 'run'
         run: |
           ARGS=""
-          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="--respect-schedule"; fi
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           python -m digest run $ARGS
 

@@ -53,7 +53,7 @@ def run(
     if respect_schedule and not is_due(cfg_d, now_utc):
         return RunResult("skipped", f"not due yet ({cfg_d.weekday} {cfg_d.time} {cfg_d.timezone})")
 
-    day = digest_date(cfg_d, now_utc)
+    day = digest_date(cfg_d, now_utc, scheduled=respect_schedule)
     archive_path = digests_dir / f"{day.isoformat()}.md"
     if archive_path.exists() and not force and not dry_run:
         return RunResult("skipped", f"{archive_path} already exists (use --force to rebuild)")

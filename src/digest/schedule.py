@@ -27,8 +27,15 @@ def is_due(cfg: Delivery, now_utc: datetime) -> bool:
     return now_utc.astimezone(target.tzinfo) - target <= timedelta(hours=cfg.window_hours)
 
 
-def digest_date(cfg: Delivery, now_utc: datetime) -> date:
-    """The local date the digest is named after."""
+def digest_date(cfg: Delivery, now_utc: datetime, scheduled: bool = False) -> date:
+    """The local date the digest is named after.
+
+    Scheduled runs are named after the scheduled day (e.g. the Friday), even when
+    GitHub starts them hours late, so every retry for the same week finds the same
+    archive file and skips instead of sending twice. Manual runs use today's date.
+    """
+    if scheduled:
+        return target_datetime(cfg, now_utc).date()
     return now_utc.astimezone(ZoneInfo(cfg.timezone)).date()
 
 
