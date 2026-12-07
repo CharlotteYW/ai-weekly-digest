@@ -1,4 +1,23 @@
 {
+ "s_305fbff5bb2a": {
+  "date": "2026-12-06",
+  "keys": [
+   "name:qwen4",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/qwen4"
+  ],
+  "name": "Qwen4",
+  "url": "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4"
+ },
+ "s_3b2672862519": {
+  "date": "2026-12-06",
+  "keys": [
+   "arxiv:2512.24601",
+   "name:recursive language models",
+   "url:https://arxiv.org/abs/2512.24601"
+  ],
+  "name": "Recursive Language Models",
+  "url": "https://arxiv.org/abs/2512.24601"
+ },
  "s_3f622c237dd6": {
   "date": "2026-11-26",
   "keys": [
@@ -8,6 +27,17 @@
   ],
   "name": "GPT-6",
   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+ },
+ "s_551d611435b3": {
+  "date": "2026-12-06",
+  "keys": [
+   "name:amazon ergo",
+   "name:ergo",
+   "url:https://aboutamazon.com/amazon-ergo",
+   "url:https://huggingface.co/Amazon-FMR/Ergo"
+  ],
+  "name": "Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo"
  },
  "s_56a55361a2f3": {
   "date": "2026-11-26",
@@ -20,6 +50,25 @@
   "name": "SciResearch-Eval",
   "url": "https://arxiv.org/abs/2611.21541"
  },
+ "s_72100b1acae2": {
+  "date": "2026-12-06",
+  "keys": [
+   "arxiv:2610.02140",
+   "name:finetuning with sampling",
+   "url:https://arxiv.org/abs/2610.02140"
+  ],
+  "name": "Finetuning with Sampling",
+  "url": "https://arxiv.org/abs/2610.02140"
+ },
+ "s_7d6c01c0d037": {
+  "date": "2026-12-06",
+  "keys": [
+   "name:intelligence index v5",
+   "url:https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5"
+  ],
+  "name": "Intelligence Index v5",
+  "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5"
+ },
  "s_9565b0768855": {
   "date": "2026-11-26",
   "keys": [
@@ -29,6 +78,16 @@
   "name": "Dory",
   "url": "https://huggingface.co/docs/transformers/main/en/model_doc/dory"
  },
+ "s_9e17775ac460": {
+  "date": "2026-12-06",
+  "keys": [
+   "name:meta long memory search modeling",
+   "url:https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search",
+   "url:https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+  ],
+  "name": "Meta Long Memory Search Modeling",
+  "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+ },
  "s_a033e6271fd0": {
   "date": "2026-11-26",
   "keys": [
@@ -37,6 +96,16 @@
   ],
   "name": "GLM-5.4",
   "url": "https://z.ai/blog/glm-5.4"
+ },
+ "s_d1f1d833bd69": {
+  "date": "2026-12-06",
+  "keys": [
+   "name:commitment tuning",
+   "url:https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+   "url:https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+  ],
+  "name": "Commitment tuning",
+  "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
  },
  "s_d9b9e3287f69": {
   "date": "2026-11-26",

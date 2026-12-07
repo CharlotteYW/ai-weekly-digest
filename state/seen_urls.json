@@ -45,6 +45,8 @@
   "https://www.anthropic.com/news/features",
   "https://www.anthropic.com/news/genesis-mission-commitment",
   "https://www.anthropic.com/news/ipo-close",
+  "https://www.anthropic.com/news/joint-statement-cryptography",
+  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
   "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
   "https://www.anthropic.com/news/partnerships",
   "https://www.anthropic.com/news/policy",
@@ -55,7 +57,8 @@
   "https://www.anthropic.com/news/safeguards",
   "https://www.anthropic.com/news/security",
   "https://www.anthropic.com/news/singapore-office-opening",
-  "https://www.anthropic.com/research/early-progress-drug-development"
+  "https://www.anthropic.com/research/early-progress-drug-development",
+  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
  ],
  "meta-ai": [
   "https://ai.meta.com/blog/alta-daily-fashion-app-segment-anything",
