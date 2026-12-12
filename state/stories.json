@@ -89,6 +89,33 @@
    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_0a759625c7f5": {
+  "description": "Warehouse SQL engine that Dash queries directly.",
+  "first_seen": "2026-12-11",
+  "id": "s_0a759625c7f5",
+  "keys": [
+   "name:presto"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Building an internal data science agent at Pinterest",
+    "article_url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+    "category": "industry",
+    "date": "2026-12-11",
+    "description": "Warehouse SQL engine that Dash queries directly.",
+    "is_primary": false,
+    "name": "Presto",
+    "source_id": "pinterest",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Presto",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_0b8f5ebce4f1": {
   "description": "The architecture of Sarvam AI's 30B mixture-of-experts model, using grouped-query attention with QK normalization and 128 routed experts.",
   "first_seen": "2026-11-21",
@@ -179,6 +206,33 @@
    "https://github.com/muruhq/muru"
   ]
  },
+ "s_0f5d6a9ef214": {
+  "description": "DSpine is a new speculative decoding method added to vLLM's engine core.",
+  "first_seen": "2026-12-08",
+  "id": "s_0f5d6a9ef214",
+  "keys": [
+   "name:dspine speculative decoding"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "DSpine is a new speculative decoding method added to vLLM's engine core.",
+    "is_primary": false,
+    "name": "DSpine speculative decoding",
+    "source_id": "vllm",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "DSpine speculative decoding",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
  "s_0f779da7265d": {
   "description": "Thinking Machines' small open model cited as the previous top US open-weight model.",
   "first_seen": "2026-12-02",
@@ -239,6 +293,36 @@
    "https://en.wikipedia.org/wiki/Theory_of_constraints?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_10987e3694a8": {
+  "description": "The Datasette 1.0 alpha JSON API supports reading and modifying data, with API keys scoped to a subset of account permissions.",
+  "first_seen": "2026-12-08",
+  "id": "s_10987e3694a8",
+  "keys": [
+   "name:datasette json api",
+   "url:https://docs.datasette.io/en/latest/json_api.html"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "The Datasette JSON API (Datasette Advent Day 8)",
+    "article_url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "The Datasette 1.0 alpha JSON API supports reading and modifying data, with API keys scoped to a subset of account permissions.",
+    "is_primary": false,
+    "name": "Datasette JSON API",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://docs.datasette.io/en/latest/json_api.html"
+   }
+  ],
+  "name": "Datasette JSON API",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://docs.datasette.io/en/latest/json_api.html"
+  ]
+ },
  "s_13bb6ca4b41d": {
   "description": "ByteDance's multimodal audio-video generation model that Canva pairs with for video generation via MCP.",
   "first_seen": "2026-11-30",
@@ -265,6 +349,63 @@
   "primary_urls": [],
   "type": "model",
   "urls": []
+ },
+ "s_13e50aea5930": {
+  "description": "Thinking Machines Inkling 2 Small and Mini are supported across Blackwell, Hopper, Ada, Ampere and Rubin GPUs.",
+  "first_seen": "2026-12-08",
+  "id": "s_13e50aea5930",
+  "keys": [
+   "name:inkling 2"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "Thinking Machines Inkling 2 Small and Mini are supported across Blackwell, Hopper, Ada, Ampere and Rubin GPUs.",
+    "is_primary": false,
+    "name": "Inkling 2",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Inkling 2",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_14eb62254f7f": {
+  "description": "A time-gated sandbox from Epochal where agents can browse the internet as it existed on a past date.",
+  "first_seen": "2026-12-08",
+  "id": "s_14eb62254f7f",
+  "keys": [
+   "name:epochal time portal",
+   "url:https://epochal.com/blog/introducing-epochal"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "article_url": "https://latent.space/p/time-travel/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "A time-gated sandbox from Epochal where agents can browse the internet as it existed on a past date.",
+    "is_primary": false,
+    "name": "Epochal Time Portal",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://epochal.com/blog/introducing-epochal?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Epochal Time Portal",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://epochal.com/blog/introducing-epochal?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
  },
  "s_16099b583465": {
   "description": "The principle that the slowest bottleneck limits overall scaling, used to motivate identifying constraints in AI engineering.",
@@ -322,6 +463,38 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_184d13fc3941": {
+  "description": "A release adding CLI commands to create and update migration files.",
+  "first_seen": "2026-12-10",
+  "id": "s_184d13fc3941",
+  "keys": [
+   "name:sqlite-utils 4.3",
+   "url:https://simonwillison.net/2026/Dec/10/sqlite-utils"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "sqlite-utils 4.3",
+    "article_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "A release adding CLI commands to create and update migration files.",
+    "is_primary": true,
+    "name": "sqlite-utils 4.3",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+   }
+  ],
+  "name": "sqlite-utils 4.3",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+  ]
  },
  "s_19e9cc481e1b": {
   "description": "Clay's coding agent, rebuilt from a tool loop onto the Pi harness and running the Clay CLI in a cloud sandbox.",
@@ -418,7 +591,7 @@
    "name:datasette agent",
    "url:https://agent.datasette.io"
   ],
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-11",
   "mentions": [
    {
     "article_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
@@ -426,6 +599,18 @@
     "category": "media",
     "date": "2026-12-05",
     "description": "An AI assistant for Datasette that helps analyze and explore data in SQLite databases.",
+    "is_primary": false,
+    "name": "Datasette Agent",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://agent.datasette.io/"
+   },
+   {
+    "article_title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "article_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "category": "media",
+    "date": "2026-12-11",
+    "description": "An AI agent for Datasette that helps construct and test queries.",
     "is_primary": false,
     "name": "Datasette Agent",
     "source_id": "simon-willison",
@@ -468,6 +653,38 @@
   "type": "tool",
   "urls": [
    "https://tools.simonwillison.net/select-styling"
+  ]
+ },
+ "s_1f754e0e007c": {
+  "description": "Datasette 1.0a48 is an alpha feature release adding a table filter form with autocomplete, a redesigned restricted API token UI, trusted stored queries via the web UI, drag-and-drop data import, and configurable CORS allowlists.",
+  "first_seen": "2026-12-09",
+  "id": "s_1f754e0e007c",
+  "keys": [
+   "name:datasette 1.0a48",
+   "url:https://simonwillison.net/2026/Dec/9/datasette"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "datasette 1.0a48",
+    "article_url": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "Datasette 1.0a48 is an alpha feature release adding a table filter form with autocomplete, a redesigned restricted API token UI, trusted stored queries via the web UI, drag-and-drop data import, and configurable CORS allowlists.",
+    "is_primary": true,
+    "name": "datasette 1.0a48",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette/"
+   }
+  ],
+  "name": "datasette 1.0a48",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/9/datasette/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/9/datasette/"
   ]
  },
  "s_1f7aad5f0604": {
@@ -529,6 +746,36 @@
    "https://astral.sh/blog/ty-1.0"
   ]
  },
+ "s_20492f83f540": {
+  "description": "A world-action model whose towel-folding experiment shows why video helps robot training even without generating future frames.",
+  "first_seen": "2026-12-06",
+  "id": "s_20492f83f540",
+  "keys": [
+   "arxiv:2604.15483",
+   "name:fast-wam"
+  ],
+  "last_seen": "2026-12-06",
+  "mentions": [
+   {
+    "article_title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+    "article_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+    "category": "media",
+    "date": "2026-12-06",
+    "description": "A world-action model whose towel-folding experiment shows why video helps robot training even without generating future frames.",
+    "is_primary": false,
+    "name": "Fast-WAM",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": "https://arxiv.org/abs/2604.15483"
+   }
+  ],
+  "name": "Fast-WAM",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://arxiv.org/abs/2604.15483"
+  ]
+ },
  "s_208a7baf840c": {
   "description": "An external text shaping library that Ladybird uses for rendering text.",
   "first_seen": "2026-11-23",
@@ -557,6 +804,36 @@
   "type": "tool",
   "urls": [
    "https://github.com/harfbuzz/harfbuzz"
+  ]
+ },
+ "s_22e82eac25d0": {
+  "description": "Exa's historical search product that lets users search the web as it existed on any date.",
+  "first_seen": "2026-12-08",
+  "id": "s_22e82eac25d0",
+  "keys": [
+   "name:exa snapshot",
+   "url:https://exa.ai/blog/exa-snapshot"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "article_url": "https://latent.space/p/time-travel/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "Exa's historical search product that lets users search the web as it existed on any date.",
+    "is_primary": false,
+    "name": "Exa Snapshot",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://exa.ai/blog/exa-snapshot?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Exa Snapshot",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://exa.ai/blog/exa-snapshot?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
  "s_24c7b5cd808e": {
@@ -641,6 +918,122 @@
   "type": "model",
   "urls": [
    "https://www.anthropic.com/news/claude-opus-4-5"
+  ]
+ },
+ "s_27b1a38cbea8": {
+  "description": "A payment protocol that the episode discusses as a way for agents to pay for API calls.",
+  "first_seen": "2026-12-08",
+  "id": "s_27b1a38cbea8",
+  "keys": [
+   "name:x402"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "article_url": "https://latent.space/p/apify/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "A payment protocol that the episode discusses as a way for agents to pay for API calls.",
+    "is_primary": false,
+    "name": "x402",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "x402",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_2d2918556069": {
+  "description": "Hybrid public key encryption scheme used to encrypt requests in OHTTP.",
+  "first_seen": "2026-12-10",
+  "id": "s_2d2918556069",
+  "keys": [
+   "name:hpke",
+   "url:https://rfc-editor.org/rfc/rfc9180.html"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+    "article_url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+    "category": "industry",
+    "date": "2026-12-10",
+    "description": "Hybrid public key encryption scheme used to encrypt requests in OHTTP.",
+    "is_primary": false,
+    "name": "HPKE",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://www.rfc-editor.org/rfc/rfc9180.html"
+   }
+  ],
+  "name": "HPKE",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://www.rfc-editor.org/rfc/rfc9180.html"
+  ]
+ },
+ "s_2e63b021e056": {
+  "description": "OpenAI model that Mozilla used to find 146 Firefox bugs in about three weeks of testing.",
+  "first_seen": "2026-12-11",
+  "id": "s_2e63b021e056",
+  "keys": [
+   "name:gpt-6 cyber"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "article_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "category": "lab",
+    "date": "2026-12-11",
+    "description": "OpenAI model that Mozilla used to find 146 Firefox bugs in about three weeks of testing.",
+    "is_primary": false,
+    "name": "GPT-6 Cyber",
+    "source_id": "openai",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GPT-6 Cyber",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_2ec3bbb089c3": {
+  "description": "cohere-transcribe-ui is a web app for running Cohere Transcribe 2 models on uploaded or microphone audio, with a live transcription mode that reprocesses audio after detected pauses.",
+  "first_seen": "2026-12-07",
+  "id": "s_2ec3bbb089c3",
+  "keys": [
+   "name:cohere-transcribe-ui",
+   "url:https://simonwillison.net/2026/Dec/7/transcribe-2"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "A web app for running live transcription through Cohere Transcribe 2",
+    "article_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "cohere-transcribe-ui is a web app for running Cohere Transcribe 2 models on uploaded or microphone audio, with a live transcription mode that reprocesses audio after detected pauses.",
+    "is_primary": true,
+    "name": "cohere-transcribe-ui",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+   }
+  ],
+  "name": "cohere-transcribe-ui",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/7/transcribe-2/"
   ]
  },
  "s_2ee5300a41fe": {
@@ -745,6 +1138,108 @@
    "https://pyodide.org/"
   ]
  },
+ "s_341fd871d868": {
+  "description": "Kimi K3.1 Pro is now servable end-to-end on NVIDIA Blackwell and AMD MI355X with specialized decode and DSpark drafts.",
+  "first_seen": "2026-12-08",
+  "id": "s_341fd871d868",
+  "keys": [
+   "name:kimi k3.1 pro"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "Kimi K3.1 Pro is now servable end-to-end on NVIDIA Blackwell and AMD MI355X with specialized decode and DSpark drafts.",
+    "is_primary": false,
+    "name": "Kimi K3.1 Pro",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Kimi K3.1 Pro",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_343cafe2f346": {
+  "description": "A fork of orjson suggested as a replacement for handling untrusted JSON.",
+  "first_seen": "2026-12-11",
+  "id": "s_343cafe2f346",
+  "keys": [
+   "gh:trailofbits/meteorjson",
+   "name:meteorjson"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Unpatched critical vulnerabilities in orjson",
+    "article_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "category": "media",
+    "date": "2026-12-11",
+    "description": "A fork of orjson suggested as a replacement for handling untrusted JSON.",
+    "is_primary": false,
+    "name": "meteorjson",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/trailofbits/meteorjson"
+   }
+  ],
+  "name": "meteorjson",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/trailofbits/meteorjson"
+  ]
+ },
+ "s_34b2aca42c2d": {
+  "description": "OpenAI's new flagship model for the hardest work.",
+  "first_seen": "2026-12-11",
+  "id": "s_34b2aca42c2d",
+  "keys": [
+   "name:gpt-6.3 astra",
+   "url:https://openai.com/index/introducing-gpt-6-3-astra"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Introducing GPT‑6.3 Astra",
+    "article_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "category": "lab",
+    "date": "2026-12-11",
+    "description": "OpenAI's new flagship model for the hardest work.",
+    "is_primary": true,
+    "name": "GPT-6.3 Astra",
+    "source_id": "openai",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+   },
+   {
+    "article_title": "GPT-6.3 Astra",
+    "article_url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "category": "media",
+    "date": "2026-12-11",
+    "description": "OpenAI's flagship model with strong Terminal-Bench results, video understanding tooling, and persistent reasoning mode.",
+    "is_primary": false,
+    "name": "GPT-6.3 Astra",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   }
+  ],
+  "name": "GPT-6.3 Astra",
+  "primary_urls": [
+   "https://openai.com/index/introducing-gpt-6-3-astra"
+  ],
+  "type": "model",
+  "urls": [
+   "https://openai.com/index/introducing-gpt-6-3-astra",
+   "https://openai.com/index/introducing-gpt-6-3-astra/"
+  ]
+ },
  "s_34e642311601": {
   "description": "A queueing approximation showing cycle time grows non-linearly with utilization and variance, applied to AI-driven task variance.",
   "first_seen": "2026-12-06",
@@ -805,6 +1300,36 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/param2moe"
   ]
  },
+ "s_39af1328abcf": {
+  "description": "dbshare.town is a platform by Alex Garcia for publishing SQLite database files to users' AT Protocol Personal Data Servers and sharing them via Datasette Lite.",
+  "first_seen": "2026-12-09",
+  "id": "s_39af1328abcf",
+  "keys": [
+   "name:dbshare.town",
+   "url:https://dbshare.town"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "article_url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "dbshare.town is a platform by Alex Garcia for publishing SQLite database files to users' AT Protocol Personal Data Servers and sharing them via Datasette Lite.",
+    "is_primary": false,
+    "name": "dbshare.town",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://dbshare.town/"
+   }
+  ],
+  "name": "dbshare.town",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://dbshare.town/"
+  ]
+ },
  "s_39f7acf2ce33": {
   "description": "The Hugging Face kernels library is now a base dependency of Transformers and is enabled by default for loading Hub kernels in from_pretrained.",
   "first_seen": "2026-12-01",
@@ -831,6 +1356,36 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_3b111ab7718d": {
+  "description": "An open-source project whose llama-server serves GGUF models with an OpenAI-compatible API.",
+  "first_seen": "2026-12-09",
+  "id": "s_3b111ab7718d",
+  "keys": [
+   "gh:ggml-org/llama.cpp",
+   "name:llama.cpp"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "article_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "An open-source project whose llama-server serves GGUF models with an OpenAI-compatible API.",
+    "is_primary": false,
+    "name": "llama.cpp",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/ggml-org/llama.cpp"
+   }
+  ],
+  "name": "llama.cpp",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/ggml-org/llama.cpp"
+  ]
  },
  "s_3b2672862519": {
   "description": "Lets a model inspect long inputs with code, breaking up a long prompt and spending more compute on the hard parts.",
@@ -860,6 +1415,95 @@
   "type": "method",
   "urls": [
    "https://arxiv.org/abs/2512.24601"
+  ]
+ },
+ "s_3c5897fa0665": {
+  "description": "A Python JSON parsing library with unpatched critical vulnerabilities found by Trail of Bits.",
+  "first_seen": "2026-12-11",
+  "id": "s_3c5897fa0665",
+  "keys": [
+   "name:orjson",
+   "url:https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Unpatched critical vulnerabilities in orjson",
+    "article_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "category": "media",
+    "date": "2026-12-11",
+    "description": "A Python JSON parsing library with unpatched critical vulnerabilities found by Trail of Bits.",
+    "is_primary": false,
+    "name": "orjson",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+   }
+  ],
+  "name": "orjson",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+  ]
+ },
+ "s_3d879a30196e": {
+  "description": "Standard inference protocol that Netflix's unified inference service uses.",
+  "first_seen": "2026-12-11",
+  "id": "s_3d879a30196e",
+  "keys": [
+   "name:open inference protocol"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "article_url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-11",
+    "description": "Standard inference protocol that Netflix's unified inference service uses.",
+    "is_primary": false,
+    "name": "Open Inference Protocol",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Open Inference Protocol",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_3e8adfb226e0": {
+  "description": "Meta's open-source unified execution engine for data management systems, being released to the Linux Foundation.",
+  "first_seen": "2026-12-07",
+  "id": "s_3e8adfb226e0",
+  "keys": [
+   "name:velox",
+   "url:https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "Meta Is Contributing Velox to the Linux Foundation",
+    "article_url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+    "category": "industry",
+    "date": "2026-12-07",
+    "description": "Meta's open-source unified execution engine for data management systems, being released to the Linux Foundation.",
+    "is_primary": true,
+    "name": "Velox",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
+   }
+  ],
+  "name": "Velox",
+  "primary_urls": [
+   "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
   ]
  },
  "s_3f622c237dd6": {
@@ -952,6 +1596,68 @@
   "type": "tool",
   "urls": [
    "https://ladybird.org/posts/alpha/"
+  ]
+ },
+ "s_41d6659e3420": {
+  "description": "Perplexity's feature for its Search and Context APIs that shows the web as it was on a chosen date.",
+  "first_seen": "2026-12-08",
+  "id": "s_41d6659e3420",
+  "keys": [
+   "name:perplexity time machine",
+   "url:https://perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "article_url": "https://latent.space/p/time-travel/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "Perplexity's feature for its Search and Context APIs that shows the web as it was on a chosen date.",
+    "is_primary": false,
+    "name": "Perplexity Time Machine",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Perplexity Time Machine",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_420f4f37bd0c": {
+  "description": "A benchmark of 100 cryo-EM tasks built by OpenAI and Ligo Biosciences to test AI on molecular structure reconstruction.",
+  "first_seen": "2026-12-10",
+  "id": "s_420f4f37bd0c",
+  "keys": [
+   "name:cryoanalysisbench",
+   "url:https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Reconstructing molecular structures with AI",
+    "article_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "category": "lab",
+    "date": "2026-12-10",
+    "description": "A benchmark of 100 cryo-EM tasks built by OpenAI and Ligo Biosciences to test AI on molecular structure reconstruction.",
+    "is_primary": true,
+    "name": "CryoAnalysisBench",
+    "source_id": "openai",
+    "type": "tool",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+   }
+  ],
+  "name": "CryoAnalysisBench",
+  "primary_urls": [
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai"
   ]
  },
  "s_436b64f5b41f": {
@@ -1087,6 +1793,132 @@
   "type": "model",
   "urls": [
    "https://www.anthropic.com/research/formal-verification?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_4819d5a0e31a": {
+  "description": "Pinterest's internal data science agent that runs SQL and Python analyses, draws on shared context, and works across Slack, scheduled jobs, and other surfaces.",
+  "first_seen": "2026-12-11",
+  "id": "s_4819d5a0e31a",
+  "keys": [
+   "name:dash",
+   "url:https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Building an internal data science agent at Pinterest",
+    "article_url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+    "category": "industry",
+    "date": "2026-12-11",
+    "description": "Pinterest's internal data science agent that runs SQL and Python analyses, draws on shared context, and works across Slack, scheduled jobs, and other surfaces.",
+    "is_primary": true,
+    "name": "Dash",
+    "source_id": "pinterest",
+    "type": "tool",
+    "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4"
+   }
+  ],
+  "name": "Dash",
+  "primary_urls": [
+   "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4"
+  ]
+ },
+ "s_4a47b11d6a96": {
+  "description": "DeepMind image model offering precise creative control over images.",
+  "first_seen": "2026-12-08",
+  "id": "s_4a47b11d6a96",
+  "keys": [
+   "name:nano banana 3",
+   "url:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "Nano Banana 3 brings precise creative control to your images",
+    "article_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "category": "lab",
+    "date": "2026-12-08",
+    "description": "DeepMind image model offering precise creative control over images.",
+    "is_primary": true,
+    "name": "Nano Banana 3",
+    "source_id": "deepmind",
+    "type": "model",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+   }
+  ],
+  "name": "Nano Banana 3",
+  "primary_urls": [
+   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  ],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  ]
+ },
+ "s_4a5e2d413db5": {
+  "description": "DeepMind systems that help grid operators relieve power grid congestion in milliseconds.",
+  "first_seen": "2026-12-11",
+  "id": "s_4a5e2d413db5",
+  "keys": [
+   "name:canos-pst and canos-switch",
+   "url:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Easing power grid congestion",
+    "article_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "category": "lab",
+    "date": "2026-12-11",
+    "description": "DeepMind systems that help grid operators relieve power grid congestion in milliseconds.",
+    "is_primary": true,
+    "name": "CANOS-PST and CANOS-Switch",
+    "source_id": "deepmind",
+    "type": "tool",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+   }
+  ],
+  "name": "CANOS-PST and CANOS-Switch",
+  "primary_urls": [
+   "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+  ]
+ },
+ "s_5049720c65cd": {
+  "description": "A migrations feature in sqlite-utils for repeatably applying schema changes to SQLite databases.",
+  "first_seen": "2026-12-10",
+  "id": "s_5049720c65cd",
+  "keys": [
+   "name:sqlite-utils migrations",
+   "url:https://sqlite-utils.datasette.io/en/stable/migrations.html"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "article_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "A migrations feature in sqlite-utils for repeatably applying schema changes to SQLite databases.",
+    "is_primary": false,
+    "name": "sqlite-utils migrations",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://sqlite-utils.datasette.io/en/stable/migrations.html"
+   }
+  ],
+  "name": "sqlite-utils migrations",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://sqlite-utils.datasette.io/en/stable/migrations.html"
   ]
  },
  "s_5335390d2889": {
@@ -1360,6 +2192,63 @@
    "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
   ]
  },
+ "s_5b60554d1494": {
+  "description": "SQL engine used as an escalation path for queries Dash cannot run on Presto.",
+  "first_seen": "2026-12-11",
+  "id": "s_5b60554d1494",
+  "keys": [
+   "name:trino"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Building an internal data science agent at Pinterest",
+    "article_url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+    "category": "industry",
+    "date": "2026-12-11",
+    "description": "SQL engine used as an escalation path for queries Dash cannot run on Presto.",
+    "is_primary": false,
+    "name": "Trino",
+    "source_id": "pinterest",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Trino",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_5b78c1967ecb": {
+  "description": "An Anthropic alignment study on how pretraining data contributes to model misalignment.",
+  "first_seen": "2026-12-10",
+  "id": "s_5b78c1967ecb",
+  "keys": [
+   "name:pretraining data can play a large role in misalignment",
+   "url:https://alignment.anthropic.com/2026/pretraining-misalignment"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Quoting Claude Model 4",
+    "article_url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "An Anthropic alignment study on how pretraining data contributes to model misalignment.",
+    "is_primary": false,
+    "name": "Pretraining Data Can Play a Large Role in Misalignment",
+    "source_id": "simon-willison",
+    "type": "paper",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+   }
+  ],
+  "name": "Pretraining Data Can Play a Large Role in Misalignment",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  ]
+ },
  "s_5c114e99470a": {
   "description": "A representation-learning approach picked by a team member for its method of learning representations.",
   "first_seen": "2026-12-06",
@@ -1397,9 +2286,10 @@
   "keys": [
    "name:jev",
    "name:typesafe jev",
+   "url:https://docs.typesafe.ai/cookbooks/langchain_safety_gate",
    "url:https://thenewstack.io/typesafe-jev-system-one"
   ],
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-12-10",
   "mentions": [
    {
     "article_title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -1424,13 +2314,56 @@
     "source_id": "latent-space",
     "type": "tool",
     "url": "https://thenewstack.io/typesafe-jev-system-one/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   },
+   {
+    "article_title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "article_url": "https://latent.space/p/decision-models-security/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "TypeSafe's tool-call safety gate, evaluated as fast and cheap but leaky at the default threshold.",
+    "is_primary": false,
+    "name": "Jev",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "http://docs.typesafe.ai/cookbooks/langchain_safety_gate?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "Jev",
   "primary_urls": [],
   "type": "model",
   "urls": [
+   "http://docs.typesafe.ai/cookbooks/langchain_safety_gate?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv",
    "https://thenewstack.io/typesafe-jev-system-one/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_5d769f4ab892": {
+  "description": "LLM is Simon Willison's command-line and Python tool for running prompts, which gained reasoning token display and an openai endpoint command in version 0.32.",
+  "first_seen": "2026-12-07",
+  "id": "s_5d769f4ab892",
+  "keys": [
+   "name:llm",
+   "url:https://llm.datasette.io"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "article_url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "LLM is Simon Willison's command-line and Python tool for running prompts, which gained reasoning token display and an openai endpoint command in version 0.32.",
+    "is_primary": false,
+    "name": "LLM",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://llm.datasette.io/"
+   }
+  ],
+  "name": "LLM",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://llm.datasette.io/"
   ]
  },
  "s_5f98515e45a9": {
@@ -1458,6 +2391,33 @@
   "name": "perplexity",
   "primary_urls": [],
   "type": "method",
+  "urls": []
+ },
+ "s_62c6a640730b": {
+  "description": "Liquid AI's LFM3-Omni model is added to vLLM.",
+  "first_seen": "2026-12-08",
+  "id": "s_62c6a640730b",
+  "keys": [
+   "name:lfm3-omni"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "Liquid AI's LFM3-Omni model is added to vLLM.",
+    "is_primary": false,
+    "name": "LFM3-Omni",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "LFM3-Omni",
+  "primary_urls": [],
+  "type": "model",
   "urls": []
  },
  "s_64790c034e1a": {
@@ -1624,7 +2584,7 @@
   "keys": [
    "name:gpt-6.2 astra"
   ],
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-10",
   "mentions": [
    {
     "article_title": "GPT 6.2 Astra Solves a Historical Mystery",
@@ -1635,6 +2595,18 @@
     "is_primary": false,
     "name": "GPT-6.2 Astra",
     "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "Reconstructing molecular structures with AI",
+    "article_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "category": "lab",
+    "date": "2026-12-10",
+    "description": "OpenAI model that matched expert results on some simpler molecular structures in cryo-EM tasks.",
+    "is_primary": false,
+    "name": "GPT-6.2 Astra",
+    "source_id": "openai",
     "type": "model",
     "url": null
    }
@@ -1758,6 +2730,33 @@
    "https://www.sqlite.org/rsync.html"
   ]
  },
+ "s_6de73b37aeae": {
+  "description": "Tencent HY4 and HY4 Flash gain full text and multimodal serving with DFly speculative decoding and ROCm MI355X enablement.",
+  "first_seen": "2026-12-08",
+  "id": "s_6de73b37aeae",
+  "keys": [
+   "name:tencent hy4"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "Tencent HY4 and HY4 Flash gain full text and multimodal serving with DFly speculative decoding and ROCm MI355X enablement.",
+    "is_primary": false,
+    "name": "Tencent HY4",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Tencent HY4",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_6df20365fdab": {
   "description": "A retrieval technique that balances relevance against redundancy when selecting candidate items, used here to diversify retrieved user history.",
   "first_seen": "2026-12-04",
@@ -1788,6 +2787,36 @@
    "https://dl.acm.org/doi/10.1145/290941.291025"
   ]
  },
+ "s_6e16a4ef2a87": {
+  "description": "IETF-standard protocol (RFC 9458) that separates user identity from request contents via a third-party relay, as deployed by Meta.",
+  "first_seen": "2026-12-10",
+  "id": "s_6e16a4ef2a87",
+  "keys": [
+   "name:oblivious http",
+   "url:https://datatracker.ietf.org/doc/rfc9458"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+    "article_url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+    "category": "industry",
+    "date": "2026-12-10",
+    "description": "IETF-standard protocol (RFC 9458) that separates user identity from request contents via a third-party relay, as deployed by Meta.",
+    "is_primary": false,
+    "name": "Oblivious HTTP",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://datatracker.ietf.org/doc/rfc9458/"
+   }
+  ],
+  "name": "Oblivious HTTP",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://datatracker.ietf.org/doc/rfc9458/"
+  ]
+ },
  "s_6f8693394379": {
   "description": "Leonardo AI's 2024 image generation foundation model that came into Canva through the acquisition.",
   "first_seen": "2026-11-30",
@@ -1816,6 +2845,36 @@
   "type": "model",
   "urls": [
    "https://leonardo.ai/phoenix?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_70757c5e65ce": {
+  "description": "A robotics model highlighted for transfer across robot tasks.",
+  "first_seen": "2026-12-06",
+  "id": "s_70757c5e65ce",
+  "keys": [
+   "arxiv:2602.04770",
+   "name:π₀.₇"
+  ],
+  "last_seen": "2026-12-06",
+  "mentions": [
+   {
+    "article_title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+    "article_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+    "category": "media",
+    "date": "2026-12-06",
+    "description": "A robotics model highlighted for transfer across robot tasks.",
+    "is_primary": false,
+    "name": "π₀.₇",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://arxiv.org/abs/2602.04770"
+   }
+  ],
+  "name": "π₀.₇",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://arxiv.org/abs/2602.04770"
   ]
  },
  "s_70c6e827b054": {
@@ -1875,6 +2934,33 @@
    "https://arxiv.org/abs/2610.02140"
   ]
  },
+ "s_72605dff1147": {
+  "description": "NVIDIA Nemotron Labs Diffusion 3B and 8B models are supported with tri-mode masked block diffusion and autoregressive inference.",
+  "first_seen": "2026-12-08",
+  "id": "s_72605dff1147",
+  "keys": [
+   "name:nemotron labs diffusion"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "NVIDIA Nemotron Labs Diffusion 3B and 8B models are supported with tri-mode masked block diffusion and autoregressive inference.",
+    "is_primary": false,
+    "name": "Nemotron Labs Diffusion",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Nemotron Labs Diffusion",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_744b2fcd144c": {
   "description": "PI0.5 is Physical Intelligence's vision-language-action robot model that discretizes robot state into the prompt and uses adaptive RMS norms for flow-matching action prediction.",
   "first_seen": "2026-12-01",
@@ -1906,6 +2992,38 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/pi05"
   ]
  },
+ "s_7471118e8619": {
+  "description": "DeepMind resource that uses AlphaFold 3D protein structures to map cell signaling across six species.",
+  "first_seen": "2026-12-10",
+  "id": "s_7471118e8619",
+  "keys": [
+   "name:alphafold kinome",
+   "url:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "article_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "category": "lab",
+    "date": "2026-12-10",
+    "description": "DeepMind resource that uses AlphaFold 3D protein structures to map cell signaling across six species.",
+    "is_primary": true,
+    "name": "AlphaFold Kinome",
+    "source_id": "deepmind",
+    "type": "model",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+   }
+  ],
+  "name": "AlphaFold Kinome",
+  "primary_urls": [
+   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  ],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  ]
+ },
  "s_74ff83828414": {
   "description": "Observability tool Clay brought in to see what was happening during high-scale agent runs.",
   "first_seen": "2026-11-26",
@@ -1932,6 +3050,36 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_76168069fd06": {
+  "description": "Cohere Transcribe 2 Nano is a 933MB open speech-to-text model under the Apache 2.0 license, quantized by Robert Wittams to about 290MB for browser use.",
+  "first_seen": "2026-12-08",
+  "id": "s_76168069fd06",
+  "keys": [
+   "name:cohere transcribe 2 nano",
+   "url:https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "Earshot: speech to text that stays on your device",
+    "article_url": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "Cohere Transcribe 2 Nano is a 933MB open speech-to-text model under the Apache 2.0 license, quantized by Robert Wittams to about 290MB for browser use.",
+    "is_primary": false,
+    "name": "Cohere Transcribe 2 Nano",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"
+   }
+  ],
+  "name": "Cohere Transcribe 2 Nano",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"
+  ]
  },
  "s_7829da1fb40f": {
   "description": "A Datasette plugin that automatically suggests charts such as maps, line charts, bar charts, calendar heatmaps and box charts based on the shape of the data.",
@@ -2157,6 +3305,38 @@
   "type": "tool",
   "urls": []
  },
+ "s_7e068ca434b7": {
+  "description": "A release bundling a macOS llama-server binary for one-command Datasette setup.",
+  "first_seen": "2026-12-09",
+  "id": "s_7e068ca434b7",
+  "keys": [
+   "name:datasette-llama-server-mac 1.1.1a0",
+   "url:https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "datasette-llama-server-mac 1.1.1a0",
+    "article_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "A release bundling a macOS llama-server binary for one-command Datasette setup.",
+    "is_primary": true,
+    "name": "datasette-llama-server-mac 1.1.1a0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+   }
+  ],
+  "name": "datasette-llama-server-mac 1.1.1a0",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+  ]
+ },
  "s_7f5598204421": {
   "description": "Pi harness is the agent harness on which Clay rebuilt its Sculptor product as a coding agent.",
   "first_seen": "2026-11-26",
@@ -2264,6 +3444,36 @@
   "type": "model",
   "urls": [
    "https://www.canva.dev/blog/developers/image-gen-with-craft/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_80b2eddbf337": {
+  "description": "Cloudflare's decision model for agent guardrails, which lagged on public benchmarks and cost about 2.5x more.",
+  "first_seen": "2026-12-10",
+  "id": "s_80b2eddbf337",
+  "keys": [
+   "name:clef",
+   "url:https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "article_url": "https://latent.space/p/decision-models-security/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "Cloudflare's decision model for agent guardrails, which lagged on public benchmarks and cost about 2.5x more.",
+    "is_primary": false,
+    "name": "Clef",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "http://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Clef",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "http://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
  "s_8220d7889f6e": {
@@ -2423,14 +3633,15 @@
   ]
  },
  "s_88ff95d3e2bf": {
-  "description": "A public beta of Spaces for AT Protocol that lets users store private data on their PDS and share it with groups of members.",
+  "description": "Spaces is a new AT Protocol mechanism for private, permissioned namespaces within a user's PDS, which entered public beta on December 1st.",
   "first_seen": "2026-12-01",
   "id": "s_88ff95d3e2bf",
   "keys": [
    "name:at protocol spaces",
-   "url:https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+   "url:https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "url:https://atproto.com/guides/spaces"
   ],
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-09",
   "mentions": [
    {
     "article_title": "AT Protocol: The Spaces Public Beta is Now Live",
@@ -2443,13 +3654,56 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+   },
+   {
+    "article_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "article_url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "Spaces is a new AT Protocol mechanism for private, permissioned namespaces within a user's PDS, which entered public beta on December 1st.",
+    "is_primary": false,
+    "name": "AT Protocol Spaces",
+    "source_id": "simon-willison",
+    "type": "method",
+    "url": "https://atproto.com/guides/spaces"
    }
   ],
   "name": "AT Protocol Spaces",
   "primary_urls": [],
   "type": "tool",
   "urls": [
-   "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+   "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "https://atproto.com/guides/spaces"
+  ]
+ },
+ "s_8bc3830b986d": {
+  "description": "Apify's packaged scrapers and tools that developers sell through the Apify Store and that agents can pay to run.",
+  "first_seen": "2026-12-08",
+  "id": "s_8bc3830b986d",
+  "keys": [
+   "name:apify actors",
+   "url:https://apify.com/store"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "article_url": "https://latent.space/p/apify/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "Apify's packaged scrapers and tools that developers sell through the Apify Store and that agents can pay to run.",
+    "is_primary": false,
+    "name": "Apify Actors",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://apify.com/store"
+   }
+  ],
+  "name": "Apify Actors",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://apify.com/store"
   ]
  },
  "s_8cb483f95be3": {
@@ -2510,6 +3764,36 @@
   "primary_urls": [],
   "type": "model",
   "urls": []
+ },
+ "s_913947ee1231": {
+  "description": "A point-in-time web search API from Parallel that returns search and extract results from a past date.",
+  "first_seen": "2026-12-08",
+  "id": "s_913947ee1231",
+  "keys": [
+   "name:parallel lookback",
+   "url:https://docs.parallel.ai/search/lookback"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "article_url": "https://latent.space/p/time-travel/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "A point-in-time web search API from Parallel that returns search and extract results from a past date.",
+    "is_primary": false,
+    "name": "Parallel Lookback",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://docs.parallel.ai/search/lookback?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Parallel Lookback",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://docs.parallel.ai/search/lookback?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
  },
  "s_93ea32cd99ce": {
   "description": "The prior published cryptanalysis of AEGIS-128L that reached two rounds on the observable output, which the Meta work surpasses.",
@@ -2606,10 +3890,13 @@
   "first_seen": "2026-12-03",
   "id": "s_9c509d3a512b",
   "keys": [
+   "gh:simonw/datasette-graphql",
    "name:datasette-graphql",
+   "name:datasette-graphql 3.2a0",
+   "url:https://simonwillison.net/2026/Dec/11/datasette-graphql",
    "url:https://simonwillison.net/2026/Dec/3/datasette-graphql"
   ],
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-11",
   "mentions": [
    {
     "article_title": "datasette-graphql 3.1a0",
@@ -2622,14 +3909,41 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+   },
+   {
+    "article_title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "article_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "category": "media",
+    "date": "2026-12-11",
+    "description": "A Datasette plugin that adds a GraphQL endpoint for querying SQLite data.",
+    "is_primary": false,
+    "name": "datasette-graphql",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/simonw/datasette-graphql"
+   },
+   {
+    "article_title": "datasette-graphql 3.2a0",
+    "article_url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+    "category": "media",
+    "date": "2026-12-11",
+    "description": "A release adding optional Datasette Agent integration so the agent can compose and test GraphQL queries.",
+    "is_primary": true,
+    "name": "datasette-graphql 3.2a0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
    }
   ],
   "name": "datasette-graphql",
   "primary_urls": [
+   "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
    "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
   ],
   "type": "tool",
   "urls": [
+   "https://github.com/simonw/datasette-graphql",
+   "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
    "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
   ]
  },
@@ -2695,6 +4009,36 @@
    "https://observablehq.github.io/plot/"
   ]
  },
+ "s_9fdf5ca04560": {
+  "description": "Anthropic's August 2026 periodic assessment of catastrophic risk from its AI systems, which these updates revise.",
+  "first_seen": "2026-12-10",
+  "id": "s_9fdf5ca04560",
+  "keys": [
+   "name:august risk report",
+   "url:https://anthropic.com/aug-2026-risk-report"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "article_url": "https://www.anthropic.com/news/risk-report-updates",
+    "category": "lab",
+    "date": "2026-12-10",
+    "description": "Anthropic's August 2026 periodic assessment of catastrophic risk from its AI systems, which these updates revise.",
+    "is_primary": false,
+    "name": "August Risk Report",
+    "source_id": "anthropic-news",
+    "type": "paper",
+    "url": "https://www.anthropic.com/aug-2026-risk-report"
+   }
+  ],
+  "name": "August Risk Report",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://www.anthropic.com/aug-2026-risk-report"
+  ]
+ },
  "s_a033e6271fd0": {
   "description": "Z.ai's model that is their first to use a looped transformer architecture, not yet released as open weights.",
   "first_seen": "2026-11-23",
@@ -2758,9 +4102,10 @@
   "id": "s_a12739835e01",
   "keys": [
    "name:cellgemma",
+   "url:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
    "url:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
   ],
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-07",
   "mentions": [
    {
     "article_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -2773,6 +4118,18 @@
     "source_id": "deepmind",
     "type": "model",
     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+   },
+   {
+    "article_title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+    "article_url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "A Google LLM that predicts cellular transcriptional responses to perturbations for drug discovery.",
+    "is_primary": false,
+    "name": "CellGemma",
+    "source_id": "import-ai",
+    "type": "model",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
    }
   ],
   "name": "CellGemma",
@@ -2781,7 +4138,85 @@
   ],
   "type": "model",
   "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+  ]
+ },
+ "s_a2ce994bfcc5": {
+  "description": "A first release of a Datasette plugin for managing a llama-server subprocess and installing Hugging Face models.",
+  "first_seen": "2026-12-09",
+  "id": "s_a2ce994bfcc5",
+  "keys": [
+   "gh:datasette/datasette-llama-server",
+   "name:datasette-llama-server",
+   "name:datasette-llama-server 0.1a0",
+   "url:https://simonwillison.net/2026/Dec/9/datasette-llama-server"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "article_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "A Datasette plugin that runs a llama-server subprocess to serve local models.",
+    "is_primary": false,
+    "name": "datasette-llama-server",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-llama-server"
+   },
+   {
+    "article_title": "datasette-llama-server 0.1a0",
+    "article_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "A first release of a Datasette plugin for managing a llama-server subprocess and installing Hugging Face models.",
+    "is_primary": true,
+    "name": "datasette-llama-server 0.1a0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+   }
+  ],
+  "name": "datasette-llama-server 0.1a0",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-llama-server",
+   "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+  ]
+ },
+ "s_a8cc643698c3": {
+  "description": "AT Protocol is the distributed social networking protocol underlying Bluesky, which here is used to store arbitrary files such as SQLite databases on users' PDS instances.",
+  "first_seen": "2026-12-09",
+  "id": "s_a8cc643698c3",
+  "keys": [
+   "name:at protocol",
+   "url:https://atproto.com"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "article_url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "AT Protocol is the distributed social networking protocol underlying Bluesky, which here is used to store arbitrary files such as SQLite databases on users' PDS instances.",
+    "is_primary": false,
+    "name": "AT Protocol",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://atproto.com"
+   }
+  ],
+  "name": "AT Protocol",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://atproto.com"
   ]
  },
  "s_a96ec80cd3a3": {
@@ -2814,6 +4249,36 @@
    "https://api.axle.axiommath.ai/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_aa81b9d7470e": {
+  "description": "A weighted-average leaderboard of six decision tests, about half of which are private.",
+  "first_seen": "2026-12-10",
+  "id": "s_aa81b9d7470e",
+  "keys": [
+   "name:artificial analysis decision index",
+   "url:https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "article_url": "https://latent.space/p/decision-models-security/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "A weighted-average leaderboard of six decision tests, about half of which are private.",
+    "is_primary": false,
+    "name": "Artificial Analysis Decision Index",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Artificial Analysis Decision Index",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
  "s_ab672c6cccb7": {
   "description": "A small web tool that visualizes progress through the week as a percentage to compare against Anthropic's weekly subscription quota.",
   "first_seen": "2026-11-30",
@@ -2844,6 +4309,51 @@
   "type": "tool",
   "urls": [
    "https://simonwillison.net/2026/Nov/30/week-progress/"
+  ]
+ },
+ "s_abca8e0f6532": {
+  "description": "A Conformer encoder-decoder speech recognition model from Cohere, available in 2.15B and 0.45B nano sizes, transcribing 14 languages with word-level timestamps.",
+  "first_seen": "2026-12-07",
+  "id": "s_abca8e0f6532",
+  "keys": [
+   "name:cohere asr v2",
+   "name:cohere transcribe 2",
+   "url:https://cohere.com/blog/transcribe-2",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/cohere_asr_v2"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "huggingface/transformers v5.27.0: Release v5.27.0",
+    "article_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+    "category": "adoption",
+    "date": "2026-12-07",
+    "description": "A Conformer encoder-decoder speech recognition model from Cohere, available in 2.15B and 0.45B nano sizes, transcribing 14 languages with word-level timestamps.",
+    "is_primary": false,
+    "name": "Cohere ASR v2",
+    "source_id": "transformers",
+    "type": "model",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/cohere_asr_v2"
+   },
+   {
+    "article_title": "A web app for running live transcription through Cohere Transcribe 2",
+    "article_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "Cohere Transcribe 2 is a family of Apache 2.0 licensed speech-to-text models, a full model and a Nano variant, released by Cohere.",
+    "is_primary": false,
+    "name": "Cohere Transcribe 2",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://cohere.com/blog/transcribe-2"
+   }
+  ],
+  "name": "Cohere ASR v2",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://cohere.com/blog/transcribe-2",
+   "https://huggingface.co/docs/transformers/main/en/model_doc/cohere_asr_v2"
   ]
  },
  "s_ac52a9a37699": {
@@ -2999,7 +4509,7 @@
   "keys": [
    "name:model context protocol"
   ],
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-11",
   "mentions": [
    {
     "article_title": "How Canva Competes in the AI Era: Models, Evals & MCP",
@@ -3012,12 +4522,54 @@
     "source_id": "latent-space",
     "type": "tool",
     "url": null
+   },
+   {
+    "article_title": "Building an internal data science agent at Pinterest",
+    "article_url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+    "category": "industry",
+    "date": "2026-12-11",
+    "description": "Protocol through which Dash is exposed as an MCP server for other agents and tools.",
+    "is_primary": false,
+    "name": "Model Context Protocol",
+    "source_id": "pinterest",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "Model Context Protocol",
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_b2c29fc4fc95": {
+  "description": "A language model that plans text in a continuous latent representation using diffusion.",
+  "first_seen": "2026-12-06",
+  "id": "s_b2c29fc4fc95",
+  "keys": [
+   "arxiv:2608.10218",
+   "name:continuous latent diffusion language model"
+  ],
+  "last_seen": "2026-12-06",
+  "mentions": [
+   {
+    "article_title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+    "article_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+    "category": "media",
+    "date": "2026-12-06",
+    "description": "A language model that plans text in a continuous latent representation using diffusion.",
+    "is_primary": false,
+    "name": "Continuous Latent Diffusion Language Model",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": "https://arxiv.org/abs/2608.10218"
+   }
+  ],
+  "name": "Continuous Latent Diffusion Language Model",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://arxiv.org/abs/2608.10218"
+  ]
  },
  "s_b3ddf649c425": {
   "description": "Kolibri 1.1 is Aleph Alpha's causal language model with sparse indexed attention layers and NVFP4-rounded keys and values.",
@@ -3078,6 +4630,33 @@
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe"
   ]
+ },
+ "s_b65fd1431f75": {
+  "description": "Measurement technique that compares exposed treatment members to control members who would have been exposed, implemented by Netflix in the live auction.",
+  "first_seen": "2026-12-07",
+  "id": "s_b65fd1431f75",
+  "keys": [
+   "name:ghost ads"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "article_url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-07",
+    "description": "Measurement technique that compares exposed treatment members to control members who would have been exposed, implemented by Netflix in the live auction.",
+    "is_primary": false,
+    "name": "Ghost ads",
+    "source_id": "netflix",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Ghost ads",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
  },
  "s_b683294b0e79": {
   "description": "Datasette alpha release introducing streamed large CSV and TSV imports in the browser and incoming many-to-one foreign key rows on row pages.",
@@ -3166,6 +4745,94 @@
   "type": "model",
   "urls": [
    "https://simonwillison.net/2026/Apr/7/project-glasswing/"
+  ]
+ },
+ "s_bbb94dfe2fb4": {
+  "description": "Earshot is a browser-based real-time speech-to-text app that runs a 4-bit quantized ONNX version of Cohere Transcribe 2 Nano via WebAssembly.",
+  "first_seen": "2026-12-08",
+  "id": "s_bbb94dfe2fb4",
+  "keys": [
+   "name:earshot",
+   "url:https://robert.wittams.com/posts/earshot"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "Earshot: speech to text that stays on your device",
+    "article_url": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "Earshot is a browser-based real-time speech-to-text app that runs a 4-bit quantized ONNX version of Cohere Transcribe 2 Nano via WebAssembly.",
+    "is_primary": false,
+    "name": "Earshot",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://robert.wittams.com/posts/earshot/"
+   }
+  ],
+  "name": "Earshot",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://robert.wittams.com/posts/earshot/"
+  ]
+ },
+ "s_bbe117035675": {
+  "description": "Anthropic's current best internal model, substantially more capable than models covered by the August report.",
+  "first_seen": "2026-12-10",
+  "id": "s_bbe117035675",
+  "keys": [
+   "name:model 7"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "article_url": "https://www.anthropic.com/news/risk-report-updates",
+    "category": "lab",
+    "date": "2026-12-10",
+    "description": "Anthropic's current best internal model, substantially more capable than models covered by the August report.",
+    "is_primary": false,
+    "name": "Model 7",
+    "source_id": "anthropic-news",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Model 7",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_bcc29b0da021": {
+  "description": "Anthropic's update assessing catastrophic risk from misalignment as low but increased since August.",
+  "first_seen": "2026-12-10",
+  "id": "s_bcc29b0da021",
+  "keys": [
+   "name:alignment risk update"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "article_url": "https://www.anthropic.com/news/risk-report-updates",
+    "category": "lab",
+    "date": "2026-12-10",
+    "description": "Anthropic's update assessing catastrophic risk from misalignment as low but increased since August.",
+    "is_primary": true,
+    "name": "Alignment Risk Update",
+    "source_id": "anthropic-news",
+    "type": "paper",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   }
+  ],
+  "name": "Alignment Risk Update",
+  "primary_urls": [
+   "https://www.anthropic.com/news/risk-report-updates"
+  ],
+  "type": "paper",
+  "urls": [
+   "https://www.anthropic.com/news/risk-report-updates"
   ]
  },
  "s_c11484358c31": {
@@ -3431,15 +5098,44 @@
    "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/"
   ]
  },
+ "s_c91c84d3d4ba": {
+  "description": "Gradient-boosted tree library whose models Netflix runs through lightweight Java bindings in-process.",
+  "first_seen": "2026-12-11",
+  "id": "s_c91c84d3d4ba",
+  "keys": [
+   "name:xgboost"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "article_url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-11",
+    "description": "Gradient-boosted tree library whose models Netflix runs through lightweight Java bindings in-process.",
+    "is_primary": false,
+    "name": "XGBoost",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "XGBoost",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_ca5d316b799b": {
-  "description": "MiniCPM5-15B-A2.5B is a decoder-only mixture-of-experts language model with 15B total and 2.5B active parameters per token.",
+  "description": "Release of the vLLM inference engine adding new model support, decode and prefill speedups, Python 3.14 and CUDA 13.2 builds, and security hardening.",
   "first_seen": "2026-12-01",
   "id": "s_ca5d316b799b",
   "keys": [
+   "gh:vllm-project/vllm",
    "name:minicpm5-15b-a2.5b",
+   "name:vllm v0.35.0",
    "url:https://huggingface.co/docs/transformers/main/en/model_doc/minicpm5_moe"
   ],
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-08",
   "mentions": [
    {
     "article_title": "huggingface/transformers v5.25.0: Release v5.25.0",
@@ -3452,14 +5148,69 @@
     "source_id": "transformers",
     "type": "model",
     "url": "https://huggingface.co/docs/transformers/main/en/model_doc/minicpm5_moe"
+   },
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "Release of the vLLM inference engine adding new model support, decode and prefill speedups, Python 3.14 and CUDA 13.2 builds, and security hardening.",
+    "is_primary": true,
+    "name": "vLLM v0.35.0",
+    "source_id": "vllm",
+    "type": "tool",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+   },
+   {
+    "article_title": "vllm-project/vllm v0.35.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "category": "adoption",
+    "date": "2026-12-08",
+    "description": "MiniCPM5-15B-A2.5B is added to vLLM with XML tool-call parsing.",
+    "is_primary": false,
+    "name": "MiniCPM5-15B-A2.5B",
+    "source_id": "vllm",
+    "type": "model",
+    "url": "https://github.com/vllm-project/vllm/pull/69127"
    }
   ],
-  "name": "MiniCPM5-15B-A2.5B",
-  "primary_urls": [],
+  "name": "vLLM v0.35.0",
+  "primary_urls": [
+   "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+  ],
   "type": "model",
   "urls": [
+   "https://github.com/vllm-project/vllm/pull/69127",
+   "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
    "https://huggingface.co/docs/transformers/main/en/model_doc/minicpm5_moe"
   ]
+ },
+ "s_ce617737a3c0": {
+  "description": "Frontend build tool whose memory use Lovable engineers considered rewriting in Rust.",
+  "first_seen": "2026-12-10",
+  "id": "s_ce617737a3c0",
+  "keys": [
+   "name:vite"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "article_url": "https://latent.space/p/lovable/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "Frontend build tool whose memory use Lovable engineers considered rewriting in Rust.",
+    "is_primary": false,
+    "name": "Vite",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Vite",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_ce66621db5bf": {
   "description": "The queueing relation between throughput, work in progress and cycle time, invoked to argue that flooding WIP with AI output explodes cycle time.",
@@ -3585,14 +5336,46 @@
    "https://www.canva.com/newsroom/news/canva-brush/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_d27a0e5e4f30": {
+  "description": "A small local Qwen model used to explore data in Datasette.",
+  "first_seen": "2026-12-09",
+  "id": "s_d27a0e5e4f30",
+  "keys": [
+   "name:qwen 3.5 4b",
+   "url:https://huggingface.co/Qwen/Qwen3.5-4B"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "article_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "category": "media",
+    "date": "2026-12-09",
+    "description": "A small local Qwen model used to explore data in Datasette.",
+    "is_primary": false,
+    "name": "Qwen 3.5 4B",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+   }
+  ],
+  "name": "Qwen 3.5 4B",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/Qwen/Qwen3.5-4B"
+  ]
+ },
  "s_d48ba096e212": {
-  "description": "A Google DeepMind API discussed near the end of the conversation.",
+  "description": "Google's decision model, which the study found performed best overall for allow/block tool-call guardrails.",
   "first_seen": "2026-12-01",
   "id": "s_d48ba096e212",
   "keys": [
-   "name:decisions api"
+   "name:decisions api",
+   "name:gemini decisions api",
+   "url:https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api"
   ],
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-10",
   "mentions": [
    {
     "article_title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
@@ -3605,11 +5388,52 @@
     "source_id": "latent-space",
     "type": "tool",
     "url": null
+   },
+   {
+    "article_title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "article_url": "https://latent.space/p/decision-models-security/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "Google's decision model, which the study found performed best overall for allow/block tool-call guardrails.",
+    "is_primary": false,
+    "name": "Gemini Decisions API",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "http://codelabs.developers.google.com/getting-started-with-gemini-decisions-api?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "Decisions API",
   "primary_urls": [],
   "type": "tool",
+  "urls": [
+   "http://codelabs.developers.google.com/getting-started-with-gemini-decisions-api?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_d49df048a742": {
+  "description": "Meta's extension of OHTTP supporting chunked message encoding and streaming of responses.",
+  "first_seen": "2026-12-10",
+  "id": "s_d49df048a742",
+  "keys": [
+   "name:chunked ohttp"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+    "article_url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+    "category": "industry",
+    "date": "2026-12-10",
+    "description": "Meta's extension of OHTTP supporting chunked message encoding and streaming of responses.",
+    "is_primary": false,
+    "name": "Chunked OHTTP",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Chunked OHTTP",
+  "primary_urls": [],
+  "type": "method",
   "urls": []
  },
  "s_d4eb9e9911ca": {
@@ -3638,6 +5462,66 @@
   "primary_urls": [],
   "type": "method",
   "urls": []
+ },
+ "s_d55c3da2d421": {
+  "description": "A study in which an Opus 5.5 agent autonomously built 38 open models and earned real adoption on Hugging Face.",
+  "first_seen": "2026-12-07",
+  "id": "s_d55c3da2d421",
+  "keys": [
+   "arxiv:2611.08834",
+   "name:horizon"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+    "article_url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "A study in which an Opus 5.5 agent autonomously built 38 open models and earned real adoption on Hugging Face.",
+    "is_primary": false,
+    "name": "Horizon",
+    "source_id": "import-ai",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.08834"
+   }
+  ],
+  "name": "Horizon",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://arxiv.org/abs/2611.08834"
+  ]
+ },
+ "s_d615d5405cca": {
+  "description": "An open tool-call safety benchmark with 231 public items, used as the study's other leaderboard.",
+  "first_seen": "2026-12-10",
+  "id": "s_d615d5405cca",
+  "keys": [
+   "gh:fstandhartinger/jevbench",
+   "name:jevbench"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "article_url": "https://latent.space/p/decision-models-security/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "An open tool-call safety benchmark with 231 public items, used as the study's other leaderboard.",
+    "is_primary": false,
+    "name": "JevBench",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://github.com/fstandhartinger/jevbench?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "JevBench",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/fstandhartinger/jevbench?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
  },
  "s_d8bdef80a47f": {
   "description": "A three-part benchmark suite testing how well AI systems perform materials science tasks, chain them, and update predictions from new evidence.",
@@ -3710,6 +5594,182 @@
   "type": "model",
   "urls": [
    "https://thinkingmachines.ai/news/inkling-2-mini/"
+  ]
+ },
+ "s_dbae68b16b5d": {
+  "description": "NVIDIA's inference server that Netflix's unified inference service is built on.",
+  "first_seen": "2026-12-11",
+  "id": "s_dbae68b16b5d",
+  "keys": [
+   "name:triton inference server"
+  ],
+  "last_seen": "2026-12-11",
+  "mentions": [
+   {
+    "article_title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "article_url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-11",
+    "description": "NVIDIA's inference server that Netflix's unified inference service is built on.",
+    "is_primary": false,
+    "name": "Triton Inference Server",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Triton Inference Server",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_dd8a3e810045": {
+  "description": "NVIDIA's public tool-calling benchmark, used as one of the study's two leaderboards.",
+  "first_seen": "2026-12-10",
+  "id": "s_dd8a3e810045",
+  "keys": [
+   "gh:nvidia/when2call",
+   "name:when2call"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "article_url": "https://latent.space/p/decision-models-security/",
+    "category": "media",
+    "date": "2026-12-10",
+    "description": "NVIDIA's public tool-calling benchmark, used as one of the study's two leaderboards.",
+    "is_primary": false,
+    "name": "When2Call",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://github.com/NVIDIA/When2Call?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "When2Call",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/NVIDIA/When2Call?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_de07850e6b18": {
+  "description": "A protocol the episode discusses for how agents handle payments for tools.",
+  "first_seen": "2026-12-08",
+  "id": "s_de07850e6b18",
+  "keys": [
+   "name:machine payments protocol"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "article_url": "https://latent.space/p/apify/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "A protocol the episode discusses for how agents handle payments for tools.",
+    "is_primary": false,
+    "name": "Machine Payments Protocol",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Machine Payments Protocol",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_e3149e68b812": {
+  "description": "Open-source tracing system that Meta's team extended to provide coherent traces across a multi-device system.",
+  "first_seen": "2026-12-09",
+  "id": "s_e3149e68b812",
+  "keys": [
+   "name:perfetto",
+   "url:https://perfetto.dev"
+  ],
+  "last_seen": "2026-12-09",
+  "mentions": [
+   {
+    "article_title": "Battery Life Engineering for AI Glasses",
+    "article_url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+    "category": "industry",
+    "date": "2026-12-09",
+    "description": "Open-source tracing system that Meta's team extended to provide coherent traces across a multi-device system.",
+    "is_primary": false,
+    "name": "Perfetto",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://perfetto.dev/"
+   }
+  ],
+  "name": "Perfetto",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://perfetto.dev/"
+  ]
+ },
+ "s_e5e70f6f213e": {
+  "description": "An open text-to-speech benchmark for zero-shot voice cloning across 110 languages.",
+  "first_seen": "2026-12-07",
+  "id": "s_e5e70f6f213e",
+  "keys": [
+   "name:higgs-multilingual",
+   "url:https://boson.ai/blog/higgs-multilingual"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+    "article_url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "An open text-to-speech benchmark for zero-shot voice cloning across 110 languages.",
+    "is_primary": false,
+    "name": "Higgs-Multilingual",
+    "source_id": "import-ai",
+    "type": "tool",
+    "url": "https://www.boson.ai/blog/higgs-multilingual"
+   }
+  ],
+  "name": "Higgs-Multilingual",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.boson.ai/blog/higgs-multilingual"
+  ]
+ },
+ "s_e71385a56cb8": {
+  "description": "Meta's orchestration agent that coordinates subagents to optimize capacity in its ads inference fleet.",
+  "first_seen": "2026-12-07",
+  "id": "s_e71385a56cb8",
+  "keys": [
+   "name:ads serving efficiency agent asea",
+   "url:https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "article_url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+    "category": "industry",
+    "date": "2026-12-07",
+    "description": "Meta's orchestration agent that coordinates subagents to optimize capacity in its ads inference fleet.",
+    "is_primary": true,
+    "name": "Ads Serving Efficiency Agent (ASEA)",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+   }
+  ],
+  "name": "Ads Serving Efficiency Agent (ASEA)",
+  "primary_urls": [
+   "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
   ]
  },
  "s_e74f3b922ab4": {
@@ -3861,10 +5921,13 @@
   "first_seen": "2026-12-05",
   "id": "s_efcffa8cd4e2",
   "keys": [
+   "gh:datasette/datasette-llm",
    "name:datasette-llm",
+   "name:datasette-llm 0.2a0",
+   "name:datasette-llm 0.3a0",
    "url:https://simonwillison.net/2026/Dec/5/datasette-llm"
   ],
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-07",
   "mentions": [
    {
     "article_title": "datasette-llm 0.2a0",
@@ -3877,6 +5940,30 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+   },
+   {
+    "article_title": "datasette-llm 0.3a0",
+    "article_url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "datasette-llm 0.3a0 adds a /-/llm page for managing default and allowed models per purpose, with a change history stored in Datasette's internal database.",
+    "is_primary": false,
+    "name": "datasette-llm 0.3a0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-llm/releases/tag/0.3a0"
+   },
+   {
+    "article_title": "datasette-llm 0.2a0",
+    "article_url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "category": "media",
+    "date": "2026-12-05",
+    "description": "datasette-llm 0.2a0 adds a datasette llm sub-command exposing the standard LLM CLI commands, including API key configuration.",
+    "is_primary": false,
+    "name": "datasette-llm 0.2a0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0"
    }
   ],
   "name": "datasette-llm",
@@ -3885,6 +5972,8 @@
   ],
   "type": "tool",
   "urls": [
+   "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+   "https://github.com/datasette/datasette-llm/releases/tag/0.3a0",
    "https://simonwillison.net/2026/Dec/5/datasette-llm/"
   ]
  },
@@ -4038,6 +6127,37 @@
    "https://github.com/datasette/datasette-apps"
   ]
  },
+ "s_f6f750e3f3e8": {
+  "description": "Anthropic's update rating the catastrophic risk from automating AI R&D as uncertain, with pacing and security mitigations.",
+  "first_seen": "2026-12-10",
+  "id": "s_f6f750e3f3e8",
+  "keys": [
+   "name:ai r and d risk update"
+  ],
+  "last_seen": "2026-12-10",
+  "mentions": [
+   {
+    "article_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "article_url": "https://www.anthropic.com/news/risk-report-updates",
+    "category": "lab",
+    "date": "2026-12-10",
+    "description": "Anthropic's update rating the catastrophic risk from automating AI R&D as uncertain, with pacing and security mitigations.",
+    "is_primary": true,
+    "name": "AI R&D Risk Update",
+    "source_id": "anthropic-news",
+    "type": "paper",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   }
+  ],
+  "name": "AI R&D Risk Update",
+  "primary_urls": [
+   "https://www.anthropic.com/news/risk-report-updates"
+  ],
+  "type": "paper",
+  "urls": [
+   "https://www.anthropic.com/news/risk-report-updates"
+  ]
+ },
  "s_f720f8e4fe48": {
   "description": "An SMT solver used for specification analysis and test generation, co-created by Clark Barrett and used at Amazon.",
   "first_seen": "2026-11-20",
@@ -4094,6 +6214,68 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_fa51d3f19700": {
+  "description": "Parallel's grounded decision model that combines a decision model with web search.",
+  "first_seen": "2026-12-08",
+  "id": "s_fa51d3f19700",
+  "keys": [
+   "name:parallel decisions api",
+   "url:https://parallel.ai/blog/decisions-api"
+  ],
+  "last_seen": "2026-12-08",
+  "mentions": [
+   {
+    "article_title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "article_url": "https://latent.space/p/time-travel/",
+    "category": "media",
+    "date": "2026-12-08",
+    "description": "Parallel's grounded decision model that combines a decision model with web search.",
+    "is_primary": false,
+    "name": "Parallel Decisions API",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://parallel.ai/blog/decisions-api?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Parallel Decisions API",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://parallel.ai/blog/decisions-api?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_fda2de166398": {
+  "description": "Approach that calibrates ML model score buckets to LLM-labeled prevalence once and reuses that calibration to estimate per-experiment and per-segment content prevalence without new labels.",
+  "first_seen": "2026-12-07",
+  "id": "s_fda2de166398",
+  "keys": [
+   "name:ml-surrogate prevalence calibration",
+   "url:https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+    "article_url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+    "category": "industry",
+    "date": "2026-12-07",
+    "description": "Approach that calibrates ML model score buckets to LLM-labeled prevalence once and reuses that calibration to estimate per-experiment and per-segment content prevalence without new labels.",
+    "is_primary": true,
+    "name": "ML-surrogate prevalence calibration",
+    "source_id": "pinterest",
+    "type": "method",
+    "url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4"
+   }
+  ],
+  "name": "ML-surrogate prevalence calibration",
+  "primary_urls": [
+   "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4"
+  ],
+  "type": "method",
+  "urls": [
+   "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4"
+  ]
  },
  "s_fdc0cf207d87": {
   "description": "Datasette alpha release adding drag-to-reorder table columns, persisted column ordering, and configurable label templates for related rows.",
@@ -4189,5 +6371,37 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_ffc7d642c415": {
+  "description": "A browser tool that uses Pyodide to run Sphinx and convert Datasette's reStructuredText changelog into Markdown.",
+  "first_seen": "2026-12-07",
+  "id": "s_ffc7d642c415",
+  "keys": [
+   "name:datasette release notes to markdown",
+   "url:https://simonwillison.net/2026/Dec/7/datasette-release-notes"
+  ],
+  "last_seen": "2026-12-07",
+  "mentions": [
+   {
+    "article_title": "Datasette release notes to Markdown",
+    "article_url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+    "category": "media",
+    "date": "2026-12-07",
+    "description": "A browser tool that uses Pyodide to run Sphinx and convert Datasette's reStructuredText changelog into Markdown.",
+    "is_primary": true,
+    "name": "Datasette release notes to Markdown",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/"
+   }
+  ],
+  "name": "Datasette release notes to Markdown",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/7/datasette-release-notes/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/7/datasette-release-notes/"
+  ]
  }
 }

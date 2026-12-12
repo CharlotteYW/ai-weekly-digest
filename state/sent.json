@@ -8,6 +8,16 @@
   "name": "Qwen4",
   "url": "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4"
  },
+ "s_34b2aca42c2d": {
+  "date": "2026-12-12",
+  "keys": [
+   "name:gpt-6.3 astra",
+   "url:https://openai.com/index/introducing-gpt-6-3-astra",
+   "url:https://openai.com/index/introducing-gpt-6-3-astra/"
+  ],
+  "name": "GPT-6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+ },
  "s_3b2672862519": {
   "date": "2026-12-06",
   "keys": [
@@ -49,6 +59,16 @@
   ],
   "name": "SciResearch-Eval",
   "url": "https://arxiv.org/abs/2611.21541"
+ },
+ "s_5b78c1967ecb": {
+  "date": "2026-12-12",
+  "keys": [
+   "name:pretraining data can play a large role in misalignment",
+   "url:https://alignment.anthropic.com/2026/pretraining-misalignment",
+   "url:https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  ],
+  "name": "Pretraining Data Can Play a Large Role in Misalignment",
+  "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
  },
  "s_72100b1acae2": {
   "date": "2026-12-06",
@@ -97,6 +117,18 @@
   "name": "GLM-5.4",
   "url": "https://z.ai/blog/glm-5.4"
  },
+ "s_ca5d316b799b": {
+  "date": "2026-12-12",
+  "keys": [
+   "gh:vllm-project/vllm",
+   "name:minicpm5-15b-a2.5b",
+   "name:vllm v0.35.0",
+   "url:https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/minicpm5_moe"
+  ],
+  "name": "vLLM v0.35.0",
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+ },
  "s_d1f1d833bd69": {
   "date": "2026-12-06",
   "keys": [
@@ -116,5 +148,15 @@
   ],
   "name": "Inkling 2 Mini",
   "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ "s_e71385a56cb8": {
+  "date": "2026-12-12",
+  "keys": [
+   "name:ads serving efficiency agent asea",
+   "url:https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta",
+   "url:https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+  ],
+  "name": "Ads Serving Efficiency Agent (ASEA)",
+  "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
  }
 }
