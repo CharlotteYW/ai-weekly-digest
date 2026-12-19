@@ -80,6 +80,16 @@
   "name": "Finetuning with Sampling",
   "url": "https://arxiv.org/abs/2610.02140"
  },
+ "s_74517031fb6b": {
+  "date": "2026-12-19",
+  "keys": [
+   "gh:anthropics/sandbox-runtime",
+   "name:anthropic sandbox-runtime",
+   "url:https://github.com/anthropics/sandbox-runtime"
+  ],
+  "name": "Anthropic sandbox-runtime",
+  "url": "https://github.com/anthropics/sandbox-runtime"
+ },
  "s_7d6c01c0d037": {
   "date": "2026-12-06",
   "keys": [
@@ -108,6 +118,16 @@
   "name": "Meta Long Memory Search Modeling",
   "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
  },
+ "s_9fc77cab2792": {
+  "date": "2026-12-19",
+  "keys": [
+   "gh:pytorch/pytorch",
+   "name:pytorch 2.16",
+   "url:https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+  ],
+  "name": "PyTorch 2.16",
+  "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+ },
  "s_a033e6271fd0": {
   "date": "2026-11-26",
   "keys": [
@@ -116,6 +136,28 @@
   ],
   "name": "GLM-5.4",
   "url": "https://z.ai/blog/glm-5.4"
+ },
+ "s_a39ea824ac6f": {
+  "date": "2026-12-19",
+  "keys": [
+   "name:gemini decision 2",
+   "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "url:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"
+  ],
+  "name": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+ },
+ "s_c11484358c31": {
+  "date": "2026-12-19",
+  "keys": [
+   "name:gemini 4",
+   "name:gemini 4 neon",
+   "url:https://deepmind.google/models/model-cards/gemini-4-neon",
+   "url:https://deepmind.google/models/model-cards/gemini-4-neon/",
+   "url:https://static.simonwillison.net/static/2026/gemini-4-neon-yonkers/index.html"
+  ],
+  "name": "Gemini 4 Neon",
+  "url": "https://deepmind.google/models/model-cards/gemini-4-neon/"
  },
  "s_ca5d316b799b": {
   "date": "2026-12-12",
@@ -129,6 +171,16 @@
   "name": "vLLM v0.35.0",
   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
  },
+ "s_cafdf066d9e4": {
+  "date": "2026-12-19",
+  "keys": [
+   "name:harbor",
+   "url:https://docs.harborframework.com",
+   "url:https://docs.harborframework.com/"
+  ],
+  "name": "Harbor",
+  "url": "https://docs.harborframework.com/"
+ },
  "s_d1f1d833bd69": {
   "date": "2026-12-06",
   "keys": [
@@ -138,6 +190,26 @@
   ],
   "name": "Commitment tuning",
   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+ },
+ "s_d48ba096e212": {
+  "date": "2026-12-19",
+  "keys": [
+   "name:decisions api",
+   "name:gemini decisions api",
+   "url:https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api"
+  ],
+  "name": "Decisions API",
+  "url": "https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api"
+ },
+ "s_d7877d5fe35f": {
+  "date": "2026-12-19",
+  "keys": [
+   "name:unity ontology",
+   "url:https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "url:https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+  ],
+  "name": "Unity Ontology",
+  "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
  },
  "s_d9b9e3287f69": {
   "date": "2026-11-26",

@@ -29,6 +29,36 @@
    "https://web-platform-tests.org/"
   ]
  },
+ "s_04d09ef1ff72": {
+  "description": "Databricks' autonomous enterprise agent that uses Unity Ontology to reason over business data.",
+  "first_seen": "2026-12-18",
+  "id": "s_04d09ef1ff72",
+  "keys": [
+   "name:genie",
+   "url:https://databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+    "article_url": "https://latent.space/p/databricks-unity-ontology/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Databricks' autonomous enterprise agent that uses Unity Ontology to reason over business data.",
+    "is_primary": false,
+    "name": "Genie",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Genie",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
  "s_04d54696abc6": {
   "description": "A Swiss AI Initiative multimodal model that adds EMU3.5 image and WavTokenizer audio tokenizers to the Apertus language model, with text-only output.",
   "first_seen": "2026-11-21",
@@ -57,6 +87,53 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/apertus1p5"
+  ]
+ },
+ "s_09cd4779f73b": {
+  "description": "A new Datasette Agent plugin that executes agent session code in a sandbox powered by Fly Sprites 2.0.",
+  "first_seen": "2026-12-15",
+  "id": "s_09cd4779f73b",
+  "keys": [
+   "gh:datasette/datasette-agent-sandbox-sprites",
+   "name:datasette-agent-sandbox-sprites",
+   "name:datasette-agent-sandbox-sprites 0.1a0",
+   "url:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "article_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "A Datasette Agent plugin that runs agent-generated code in a Fly Sprites sandbox.",
+    "is_primary": false,
+    "name": "datasette-agent-sandbox-sprites",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-agent-sandbox-sprites"
+   },
+   {
+    "article_title": "datasette-agent-sandbox-sprites 0.1a0",
+    "article_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "A new Datasette Agent plugin that executes agent session code in a sandbox powered by Fly Sprites 2.0.",
+    "is_primary": true,
+    "name": "datasette-agent-sandbox-sprites 0.1a0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+   }
+  ],
+  "name": "datasette-agent-sandbox-sprites 0.1a0",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-agent-sandbox-sprites",
+   "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
   ]
  },
  "s_0a3c3e3ac877": {
@@ -144,6 +221,67 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/sarvam_moe"
+  ]
+ },
+ "s_0c32349c3650": {
+  "description": "Google's fast and safe regular expression library designed to handle untrusted patterns without catastrophic backtracking.",
+  "first_seen": "2026-12-17",
+  "id": "s_0c32349c3650",
+  "keys": [
+   "gh:google/re2",
+   "name:re2"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "re2-pyodide v1.1.20261208",
+    "article_url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "Google's fast and safe regular expression library designed to handle untrusted patterns without catastrophic backtracking.",
+    "is_primary": false,
+    "name": "re2",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/google/re2"
+   }
+  ],
+  "name": "re2",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/google/re2"
+  ]
+ },
+ "s_0cd328b08331": {
+  "description": "A Google DeepMind model release aimed at more natural real-time conversation.",
+  "first_seen": "2026-12-16",
+  "id": "s_0cd328b08331",
+  "keys": [
+   "name:gemini live 1"
+  ],
+  "last_seen": "2026-12-16",
+  "mentions": [
+   {
+    "article_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "article_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "category": "lab",
+    "date": "2026-12-16",
+    "description": "A Google DeepMind model release aimed at more natural real-time conversation.",
+    "is_primary": true,
+    "name": "Gemini Live 1",
+    "source_id": "deepmind",
+    "type": "model",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+   }
+  ],
+  "name": "Gemini Live 1",
+  "primary_urls": [
+   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  ],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
   ]
  },
  "s_0dcec7c78bb1": {
@@ -239,9 +377,11 @@
   "id": "s_0f779da7265d",
   "keys": [
    "name:inkling 2 small",
+   "name:inkling-2-small",
+   "url:https://huggingface.co/thinkingmachines/Inkling-2-Small",
    "url:https://thinkingmachines.ai/news/inkling-2-small"
   ],
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-14",
   "mentions": [
    {
     "article_title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
@@ -254,13 +394,73 @@
     "source_id": "interconnects",
     "type": "model",
     "url": "https://thinkingmachines.ai/news/inkling-2-small"
+   },
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A multimodal 594B-A17B model from Thinking Machines released under Apache 2.0.",
+    "is_primary": false,
+    "name": "Inkling-2-Small",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
    }
   ],
   "name": "Inkling 2 Small",
   "primary_urls": [],
   "type": "model",
   "urls": [
+   "https://huggingface.co/thinkingmachines/Inkling-2-Small",
    "https://thinkingmachines.ai/news/inkling-2-small"
+  ]
+ },
+ "s_0fb28373cb81": {
+  "description": "A release adding before_swap callbacks to table.transform() and table.extract() for inspecting replacement tables before they take effect.",
+  "first_seen": "2026-12-14",
+  "id": "s_0fb28373cb81",
+  "keys": [
+   "name:sqlite-utils",
+   "name:sqlite-utils 4.4",
+   "url:https://simonwillison.net/2026/Dec/14/sqlite-utils",
+   "url:https://sqlite-utils.datasette.io/en/stable/python-api.html"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "sqlite-utils 4.4",
+    "article_url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A release adding before_swap callbacks to table.transform() and table.extract() for inspecting replacement tables before they take effect.",
+    "is_primary": true,
+    "name": "sqlite-utils 4.4",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+   },
+   {
+    "article_title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "article_url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A Python library and CLI for SQLite whose extract mechanism underpins the new Datasette extract columns feature.",
+    "is_primary": false,
+    "name": "sqlite-utils",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://sqlite-utils.datasette.io/en/stable/python-api.html"
+   }
+  ],
+  "name": "sqlite-utils 4.4",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "https://sqlite-utils.datasette.io/en/stable/python-api.html"
   ]
  },
  "s_102512a0a602": {
@@ -321,6 +521,38 @@
   "type": "tool",
   "urls": [
    "https://docs.datasette.io/en/latest/json_api.html"
+  ]
+ },
+ "s_12122be87b3d": {
+  "description": "ChatGPT's approach to generating interactive interfaces, built on a new response format, a server-side compiler, a client runtime, and platform-native renderers.",
+  "first_seen": "2026-12-18",
+  "id": "s_12122be87b3d",
+  "keys": [
+   "name:intelligent ui",
+   "url:https://openai.com/index/how-we-built-intelligent-ui"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "How we built Intelligent UI in ChatGPT",
+    "article_url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "category": "lab",
+    "date": "2026-12-18",
+    "description": "ChatGPT's approach to generating interactive interfaces, built on a new response format, a server-side compiler, a client runtime, and platform-native renderers.",
+    "is_primary": true,
+    "name": "Intelligent UI",
+    "source_id": "openai",
+    "type": "method",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui"
+   }
+  ],
+  "name": "Intelligent UI",
+  "primary_urls": [
+   "https://openai.com/index/how-we-built-intelligent-ui"
+  ],
+  "type": "method",
+  "urls": [
+   "https://openai.com/index/how-we-built-intelligent-ui"
   ]
  },
  "s_13bb6ca4b41d": {
@@ -405,6 +637,38 @@
   "type": "tool",
   "urls": [
    "https://epochal.com/blog/introducing-epochal?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_15b9a4e5c9c0": {
+  "description": "Meta's multistage pipeline that makes privacy requirements testable and checks them against code to find vulnerabilities.",
+  "first_seen": "2026-12-14",
+  "id": "s_15b9a4e5c9c0",
+  "keys": [
+   "name:ai-assisted privacy vulnerability discovery pipeline",
+   "url:https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "article_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+    "category": "industry",
+    "date": "2026-12-14",
+    "description": "Meta's multistage pipeline that makes privacy requirements testable and checks them against code to find vulnerabilities.",
+    "is_primary": true,
+    "name": "AI-Assisted Privacy Vulnerability Discovery Pipeline",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+   }
+  ],
+  "name": "AI-Assisted Privacy Vulnerability Discovery Pipeline",
+  "primary_urls": [
+   "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+  ],
+  "type": "method",
+  "urls": [
+   "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
   ]
  },
  "s_16099b583465": {
@@ -522,6 +786,63 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_1c25e227d14c": {
+  "description": "A table format where captured GenAI interaction records are stored for offline analysis.",
+  "first_seen": "2026-12-15",
+  "id": "s_1c25e227d14c",
+  "keys": [
+   "name:apache iceberg"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Netflix Sees Inside GenAI Requests",
+    "article_url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "A table format where captured GenAI interaction records are stored for offline analysis.",
+    "is_primary": false,
+    "name": "Apache Iceberg",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Apache Iceberg",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_1c75346e95bd": {
+  "description": "Fly.io's upgraded sandboxing product for running code in isolated environments.",
+  "first_seen": "2026-12-15",
+  "id": "s_1c75346e95bd",
+  "keys": [
+   "name:fly sprites 2.0",
+   "url:https://fly.io/blog/sprites-2"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "article_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "Fly.io's upgraded sandboxing product for running code in isolated environments.",
+    "is_primary": false,
+    "name": "Fly Sprites 2.0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://fly.io/blog/sprites-2/"
+   }
+  ],
+  "name": "Fly Sprites 2.0",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://fly.io/blog/sprites-2/"
+  ]
  },
  "s_1c98338e0809": {
   "description": "An open-source programming language and proof assistant that checks formal proofs, used for AI-generated verification.",
@@ -806,6 +1127,68 @@
    "https://github.com/harfbuzz/harfbuzz"
   ]
  },
+ "s_210947de083b": {
+  "description": "Named sets of policy boundaries that let an agent escalate a specific CLI command to run with elevated privileges.",
+  "first_seen": "2026-12-15",
+  "id": "s_210947de083b",
+  "keys": [
+   "name:zones"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Isolating, observing and controlling AI agents",
+    "article_url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "Named sets of policy boundaries that let an agent escalate a specific CLI command to run with elevated privileges.",
+    "is_primary": true,
+    "name": "Zones",
+    "source_id": "netflix",
+    "type": "method",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+   }
+  ],
+  "name": "Zones",
+  "primary_urls": [
+   "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+  ],
+  "type": "method",
+  "urls": [
+   "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+  ]
+ },
+ "s_2286905021a9": {
+  "description": "A bubblewrap- and seatbelt-based sandbox that runs agents inside a restricted network, filesystem, and process environment on the existing host.",
+  "first_seen": "2026-12-15",
+  "id": "s_2286905021a9",
+  "keys": [
+   "name:agent isolation wrapper"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Isolating, observing and controlling AI agents",
+    "article_url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "A bubblewrap- and seatbelt-based sandbox that runs agents inside a restricted network, filesystem, and process environment on the existing host.",
+    "is_primary": true,
+    "name": "Agent isolation wrapper",
+    "source_id": "netflix",
+    "type": "method",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+   }
+  ],
+  "name": "Agent isolation wrapper",
+  "primary_urls": [
+   "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+  ],
+  "type": "method",
+  "urls": [
+   "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+  ]
+ },
  "s_22e82eac25d0": {
   "description": "Exa's historical search product that lets users search the web as it existed on any date.",
   "first_seen": "2026-12-08",
@@ -977,6 +1360,36 @@
    "https://www.rfc-editor.org/rfc/rfc9180.html"
   ]
  },
+ "s_2e62939f74d8": {
+  "description": "CMU's speech synthesis engine used to generate the video's narration.",
+  "first_seen": "2026-12-13",
+  "id": "s_2e62939f74d8",
+  "keys": [
+   "gh:festvox/flite",
+   "name:flite"
+  ],
+  "last_seen": "2026-12-13",
+  "mentions": [
+   {
+    "article_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "article_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "category": "media",
+    "date": "2026-12-13",
+    "description": "CMU's speech synthesis engine used to generate the video's narration.",
+    "is_primary": false,
+    "name": "Flite",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/festvox/flite"
+   }
+  ],
+  "name": "Flite",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/festvox/flite"
+  ]
+ },
  "s_2e63b021e056": {
   "description": "OpenAI model that Mozilla used to find 146 Firefox bugs in about three weeks of testing.",
   "first_seen": "2026-12-11",
@@ -1036,6 +1449,36 @@
    "https://simonwillison.net/2026/Dec/7/transcribe-2/"
   ]
  },
+ "s_2ecbaf3267c2": {
+  "description": "A small activation classifier from Reflection that detects offensive cyber activations in the Beam 1.0 model.",
+  "first_seen": "2026-12-14",
+  "id": "s_2ecbaf3267c2",
+  "keys": [
+   "name:iris-cyber-probe",
+   "url:https://huggingface.co/reflection/Iris-Cyber-Probe"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A small activation classifier from Reflection that detects offensive cyber activations in the Beam 1.0 model.",
+    "is_primary": false,
+    "name": "Iris-Cyber-Probe",
+    "source_id": "interconnects",
+    "type": "tool",
+    "url": "https://huggingface.co/reflection/Iris-Cyber-Probe"
+   }
+  ],
+  "name": "Iris-Cyber-Probe",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://huggingface.co/reflection/Iris-Cyber-Probe"
+  ]
+ },
  "s_2ee5300a41fe": {
   "description": "A scheduling method from Theory of Constraints that paces work around the bottleneck, which the essay compares to software merge queues.",
   "first_seen": "2026-12-06",
@@ -1065,6 +1508,63 @@
   "urls": [
    "https://www.allaboutlean.com/drum-buffer-rope/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
+ },
+ "s_2f8c3d72d34f": {
+  "description": "OpenAI's project helping open-source maintainers patch critical projects using its Daybreak cyber models.",
+  "first_seen": "2026-12-17",
+  "id": "s_2f8c3d72d34f",
+  "keys": [
+   "name:patch the planet",
+   "url:https://patchtheplanet.org"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "OpenAI's project helping open-source maintainers patch critical projects using its Daybreak cyber models.",
+    "is_primary": false,
+    "name": "Patch the Planet",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://patchtheplanet.org/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Patch the Planet",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://patchtheplanet.org/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_30373993825f": {
+  "description": "Public PyTorch distributed collectives module with autograd support and per-collective NCCL configuration.",
+  "first_seen": "2026-12-17",
+  "id": "s_30373993825f",
+  "keys": [
+   "name:torch.distributed.functional_collectives"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "pytorch/pytorch v2.16.0: PyTorch 2.16.0 Release",
+    "article_url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "category": "adoption",
+    "date": "2026-12-17",
+    "description": "Public PyTorch distributed collectives module with autograd support and per-collective NCCL configuration.",
+    "is_primary": false,
+    "name": "torch.distributed.functional_collectives",
+    "source_id": "pytorch",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "torch.distributed.functional_collectives",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_305fbff5bb2a": {
   "description": "Qwen4 combines Gated DeltaNet and Qwen Sparse Attention with a dense SwiGLU feed-forward network, supporting text and image/video inputs in Transformers.",
@@ -1143,9 +1643,11 @@
   "first_seen": "2026-12-08",
   "id": "s_341fd871d868",
   "keys": [
-   "name:kimi k3.1 pro"
+   "name:kimi k3.1 pro",
+   "name:kimi-k3.1-pro",
+   "url:https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
   ],
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-14",
   "mentions": [
    {
     "article_title": "vllm-project/vllm v0.35.0",
@@ -1158,12 +1660,26 @@
     "source_id": "vllm",
     "type": "model",
     "url": null
+   },
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "An update to Moonshot's Kimi K3 with cyber-related data removed from post-training for the open-weight release.",
+    "is_primary": false,
+    "name": "Kimi-K3.1-Pro",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
    }
   ],
   "name": "Kimi K3.1 Pro",
   "primary_urls": [],
   "type": "model",
-  "urls": []
+  "urls": [
+   "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+  ]
  },
  "s_343cafe2f346": {
   "description": "A fork of orjson suggested as a replacement for handling untrusted JSON.",
@@ -1203,7 +1719,7 @@
    "name:gpt-6.3 astra",
    "url:https://openai.com/index/introducing-gpt-6-3-astra"
   ],
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-17",
   "mentions": [
    {
     "article_title": "Introducing GPT‑6.3 Astra",
@@ -1223,6 +1739,30 @@
     "category": "media",
     "date": "2026-12-11",
     "description": "OpenAI's flagship model with strong Terminal-Bench results, video understanding tooling, and persistent reasoning mode.",
+    "is_primary": false,
+    "name": "GPT-6.3 Astra",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "article_title": "UK mountains in the Grand Canyon",
+    "article_url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "Simon Willison used this model, with extensive prompting, to build the fits-in-grand-canyon demo tool.",
+    "is_primary": false,
+    "name": "GPT-6.3 Astra",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "article_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "category": "media",
+    "date": "2026-12-13",
+    "description": "OpenAI's new GPT-6.3 Astra model, shown here generating 2D animated video and 3D models through code.",
     "is_primary": false,
     "name": "GPT-6.3 Astra",
     "source_id": "simon-willison",
@@ -1298,6 +1838,36 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/param2moe"
+  ]
+ },
+ "s_39252df64799": {
+  "description": "The image generation model that the author believes Astra used to create its reference triptych images.",
+  "first_seen": "2026-12-13",
+  "id": "s_39252df64799",
+  "keys": [
+   "name:chatgpt images 2.6",
+   "url:https://openai.com/index/introducing-images-2-6"
+  ],
+  "last_seen": "2026-12-13",
+  "mentions": [
+   {
+    "article_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "article_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "category": "media",
+    "date": "2026-12-13",
+    "description": "The image generation model that the author believes Astra used to create its reference triptych images.",
+    "is_primary": false,
+    "name": "ChatGPT Images 2.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-images-2-6/"
+   }
+  ],
+  "name": "ChatGPT Images 2.6",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://openai.com/index/introducing-images-2-6/"
   ]
  },
  "s_39af1328abcf": {
@@ -1474,6 +2044,33 @@
   "type": "tool",
   "urls": []
  },
+ "s_3e09161b8742": {
+  "description": "Opt-in C++ implementation of FakeTensor that speeds up the tracing work behind torch.compile and torch.export.",
+  "first_seen": "2026-12-17",
+  "id": "s_3e09161b8742",
+  "keys": [
+   "name:c++ faketensor"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "pytorch/pytorch v2.16.0: PyTorch 2.16.0 Release",
+    "article_url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "category": "adoption",
+    "date": "2026-12-17",
+    "description": "Opt-in C++ implementation of FakeTensor that speeds up the tracing work behind torch.compile and torch.export.",
+    "is_primary": false,
+    "name": "C++ FakeTensor",
+    "source_id": "pytorch",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "C++ FakeTensor",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
  "s_3e8adfb226e0": {
   "description": "Meta's open-source unified execution engine for data management systems, being released to the Linux Foundation.",
   "first_seen": "2026-12-07",
@@ -1598,6 +2195,36 @@
    "https://ladybird.org/posts/alpha/"
   ]
  },
+ "s_41d18c977b12": {
+  "description": "A Datasette plugin that adds GitHub OAuth sign-in, which requires configuring a provider first.",
+  "first_seen": "2026-12-12",
+  "id": "s_41d18c977b12",
+  "keys": [
+   "gh:simonw/datasette-auth-github",
+   "name:datasette-auth-github"
+  ],
+  "last_seen": "2026-12-12",
+  "mentions": [
+   {
+    "article_title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "article_url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "category": "media",
+    "date": "2026-12-12",
+    "description": "A Datasette plugin that adds GitHub OAuth sign-in, which requires configuring a provider first.",
+    "is_primary": false,
+    "name": "datasette-auth-github",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/simonw/datasette-auth-github"
+   }
+  ],
+  "name": "datasette-auth-github",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/simonw/datasette-auth-github"
+  ]
+ },
  "s_41d6659e3420": {
   "description": "Perplexity's feature for its Search and Context APIs that shows the web as it was on a chosen date.",
   "first_seen": "2026-12-08",
@@ -1626,6 +2253,36 @@
   "type": "tool",
   "urls": [
    "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_41f93c9163b3": {
+  "description": "LangChain's open-source framework for internal coding agents, which later grew into Robin.",
+  "first_seen": "2026-12-17",
+  "id": "s_41f93c9163b3",
+  "keys": [
+   "name:open swe",
+   "url:https://langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "article_url": "https://latent.space/p/langchain-agents/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "LangChain's open-source framework for internal coding agents, which later grew into Robin.",
+    "is_primary": false,
+    "name": "Open SWE",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents"
+   }
+  ],
+  "name": "Open SWE",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents"
   ]
  },
  "s_420f4f37bd0c": {
@@ -1689,6 +2346,36 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/ovis2_5"
+  ]
+ },
+ "s_45bafea95760": {
+  "description": "A CLI tool for taking screenshots and interacting with web pages, now with a video command driven by YAML action sequences.",
+  "first_seen": "2026-12-13",
+  "id": "s_45bafea95760",
+  "keys": [
+   "name:shot-scraper",
+   "url:https://shot-scraper.datasette.io"
+  ],
+  "last_seen": "2026-12-13",
+  "mentions": [
+   {
+    "article_title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "article_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "category": "media",
+    "date": "2026-12-13",
+    "description": "A CLI tool for taking screenshots and interacting with web pages, now with a video command driven by YAML action sequences.",
+    "is_primary": false,
+    "name": "shot-scraper",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://shot-scraper.datasette.io/"
+   }
+  ],
+  "name": "shot-scraper",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://shot-scraper.datasette.io/"
   ]
  },
  "s_461c778713a7": {
@@ -1827,6 +2514,93 @@
    "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4"
   ]
  },
+ "s_481be7858b49": {
+  "description": "Meta's paper describing its service management platform for stream processing, cited as background for XStream.",
+  "first_seen": "2026-12-14",
+  "id": "s_481be7858b49",
+  "keys": [
+   "name:turbine",
+   "url:https://research.facebook.com/publications/turbine-facebooks-service-management-platform-for-stream-processing"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "article_url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "category": "industry",
+    "date": "2026-12-14",
+    "description": "Meta's paper describing its service management platform for stream processing, cited as background for XStream.",
+    "is_primary": false,
+    "name": "Turbine",
+    "source_id": "meta-engineering",
+    "type": "paper",
+    "url": "https://research.facebook.com/publications/turbine-facebooks-service-management-platform-for-stream-processing/"
+   }
+  ],
+  "name": "Turbine",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://research.facebook.com/publications/turbine-facebooks-service-management-platform-for-stream-processing/"
+  ]
+ },
+ "s_49cb23677092": {
+  "description": "A MoE model from Qwen with 20B n-gram embeddings that is fast in VRAM-constrained environments.",
+  "first_seen": "2026-12-14",
+  "id": "s_49cb23677092",
+  "keys": [
+   "name:qwen4-35b-a3b",
+   "url:https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A MoE model from Qwen with 20B n-gram embeddings that is fast in VRAM-constrained environments.",
+    "is_primary": false,
+    "name": "Qwen4-35B-A3B",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   }
+  ],
+  "name": "Qwen4-35B-A3B",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  ]
+ },
+ "s_4a32f453396c": {
+  "description": "Benchmark for terminal-based agents that evaluates whole-computer task completion.",
+  "first_seen": "2026-12-15",
+  "id": "s_4a32f453396c",
+  "keys": [
+   "name:terminal-bench"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "article_url": "https://latent.space/p/harbor/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "Benchmark for terminal-based agents that evaluates whole-computer task completion.",
+    "is_primary": false,
+    "name": "Terminal-Bench",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Terminal-Bench",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_4a47b11d6a96": {
   "description": "DeepMind image model offering precise creative control over images.",
   "first_seen": "2026-12-08",
@@ -1891,6 +2665,138 @@
    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
   ]
  },
+ "s_4b913d5b868a": {
+  "description": "PyTorch attention mechanism that gains support for out-of-tree accelerators in this release.",
+  "first_seen": "2026-12-17",
+  "id": "s_4b913d5b868a",
+  "keys": [
+   "name:flexattention"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "pytorch/pytorch v2.16.0: PyTorch 2.16.0 Release",
+    "article_url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "category": "adoption",
+    "date": "2026-12-17",
+    "description": "PyTorch attention mechanism that gains support for out-of-tree accelerators in this release.",
+    "is_primary": false,
+    "name": "FlexAttention",
+    "source_id": "pytorch",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "FlexAttention",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_4c6779f4ecaf": {
+  "description": "Release 0.1a0 of a Datasette plugin that searches Socrata open data portals for importable data URLs.",
+  "first_seen": "2026-12-18",
+  "id": "s_4c6779f4ecaf",
+  "keys": [
+   "name:datasette-open-data-search",
+   "url:https://simonwillison.net/2026/Dec/18/datasette-open-data-search"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "article_url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Datasette plugin that searches Socrata open data portals for data URLs and pre-populates imports.",
+    "is_primary": true,
+    "name": "datasette-open-data-search",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+   },
+   {
+    "article_title": "datasette-open-data-search 0.1a0",
+    "article_url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Release 0.1a0 of a Datasette plugin that searches Socrata open data portals for importable data URLs.",
+    "is_primary": true,
+    "name": "datasette-open-data-search",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+   }
+  ],
+  "name": "datasette-open-data-search",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+  ]
+ },
+ "s_4ce80d573b78": {
+  "description": "Ramp's internal coding agent, which accounted for roughly 75% of its merged pull requests.",
+  "first_seen": "2026-12-17",
+  "id": "s_4ce80d573b78",
+  "keys": [
+   "name:inspect"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "Ramp's internal coding agent, which accounted for roughly 75% of its merged pull requests.",
+    "is_primary": false,
+    "name": "Inspect",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Inspect",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_4e2a916e2f76": {
+  "description": "Minimal Datasette plugin that returns a root actor for every request to simplify local development and plugin testing.",
+  "first_seen": "2026-12-18",
+  "id": "s_4e2a916e2f76",
+  "keys": [
+   "name:datasette-unsafe-root-for-all",
+   "url:https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "datasette-unsafe-root-for-all 0.1a0",
+    "article_url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Minimal Datasette plugin that returns a root actor for every request to simplify local development and plugin testing.",
+    "is_primary": true,
+    "name": "datasette-unsafe-root-for-all",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+   }
+  ],
+  "name": "datasette-unsafe-root-for-all",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+  ]
+ },
  "s_5049720c65cd": {
   "description": "A migrations feature in sqlite-utils for repeatably applying schema changes to SQLite databases.",
   "first_seen": "2026-12-10",
@@ -1919,6 +2825,36 @@
   "type": "tool",
   "urls": [
    "https://sqlite-utils.datasette.io/en/stable/migrations.html"
+  ]
+ },
+ "s_5180b5317c79": {
+  "description": "OpenAI's approach to coding work that maximizes token usage through agent harnesses, discussed in a Latent Space interview.",
+  "first_seen": "2026-12-17",
+  "id": "s_5180b5317c79",
+  "keys": [
+   "name:harness engineering",
+   "url:https://latent.space/p/harness-eng"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "OpenAI's approach to coding work that maximizes token usage through agent harnesses, discussed in a Latent Space interview.",
+    "is_primary": false,
+    "name": "Harness Engineering",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": "https://latent.space/p/harness-eng/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Harness Engineering",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://latent.space/p/harness-eng/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
  "s_5335390d2889": {
@@ -1981,6 +2917,50 @@
   "type": "tool",
   "urls": [
    "https://posttrainbench.com/"
+  ]
+ },
+ "s_546264f034a1": {
+  "description": "Google DeepMind's model for frontier cyber defense.",
+  "first_seen": "2026-12-16",
+  "id": "s_546264f034a1",
+  "keys": [
+   "name:gemini titanium",
+   "url:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "Advancing frontier cyber defense with Gemini Titanium",
+    "article_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "category": "lab",
+    "date": "2026-12-16",
+    "description": "Google DeepMind's model for frontier cyber defense.",
+    "is_primary": true,
+    "name": "Gemini Titanium",
+    "source_id": "deepmind",
+    "type": "model",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+   },
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "Google's specialist cybersecurity model developed after its acquisition of Wiz.",
+    "is_primary": false,
+    "name": "Gemini Titanium",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Gemini Titanium",
+  "primary_urls": [
+   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+  ],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
   ]
  },
  "s_551d611435b3": {
@@ -2130,6 +3110,37 @@
   "urls": [
    "https://arxiv.org/abs/2611.21541",
    "https://btwestyo.github.io/sciresearch-eval/"
+  ]
+ },
+ "s_59a950d61c0d": {
+  "description": "Meta's fine-tuned GLiNER-based model that detects personal identifiers in text across 63 languages.",
+  "first_seen": "2026-12-17",
+  "id": "s_59a950d61c0d",
+  "keys": [
+   "name:priner"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "A Framework for Anonymizing Unstructured Data",
+    "article_url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "category": "industry",
+    "date": "2026-12-17",
+    "description": "Meta's fine-tuned GLiNER-based model that detects personal identifiers in text across 63 languages.",
+    "is_primary": true,
+    "name": "PriNER",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+   }
+  ],
+  "name": "PriNER",
+  "primary_urls": [
+   "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
   ]
  },
  "s_59b5cf7c15ae": {
@@ -2393,6 +3404,63 @@
   "type": "method",
   "urls": []
  },
+ "s_6059f7d7be1a": {
+  "description": "A ranking method that scores organizational knowledge by how often it is referenced and used, weighted by organizational hierarchy.",
+  "first_seen": "2026-12-18",
+  "id": "s_6059f7d7be1a",
+  "keys": [
+   "name:ontorank"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+    "article_url": "https://latent.space/p/databricks-unity-ontology/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "A ranking method that scores organizational knowledge by how often it is referenced and used, weighted by organizational hierarchy.",
+    "is_primary": false,
+    "name": "OntoRank",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "OntoRank",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_6092ac89fb04": {
+  "description": "A Linux sandboxing tool that creates isolated network, filesystem, and procfs namespaces for processes.",
+  "first_seen": "2026-12-15",
+  "id": "s_6092ac89fb04",
+  "keys": [
+   "gh:containers/bubblewrap",
+   "name:bubblewrap"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Isolating, observing and controlling AI agents",
+    "article_url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "A Linux sandboxing tool that creates isolated network, filesystem, and procfs namespaces for processes.",
+    "is_primary": false,
+    "name": "bubblewrap",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://github.com/containers/bubblewrap"
+   }
+  ],
+  "name": "bubblewrap",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/containers/bubblewrap"
+  ]
+ },
  "s_62c6a640730b": {
   "description": "Liquid AI's LFM3-Omni model is added to vLLM.",
   "first_seen": "2026-12-08",
@@ -2419,6 +3487,63 @@
   "primary_urls": [],
   "type": "model",
   "urls": []
+ },
+ "s_632ae5a7f966": {
+  "description": "A flag in Transformers and vLLM that stops cached model loads from counting as Hugging Face downloads.",
+  "first_seen": "2026-12-15",
+  "id": "s_632ae5a7f966",
+  "keys": [
+   "name:resolve_revision"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "A flag in Transformers and vLLM that stops cached model loads from counting as Hugging Face downloads.",
+    "is_primary": false,
+    "name": "resolve_revision",
+    "source_id": "interconnects",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "resolve_revision",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
+ "s_63f4a9c99bfa": {
+  "description": "A Datasette plugin for collaborative markdown documents that can embed filtered tables and custom widgets.",
+  "first_seen": "2026-12-17",
+  "id": "s_63f4a9c99bfa",
+  "keys": [
+   "gh:datasette/datasette-paper",
+   "name:datasette paper"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "article_url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "A Datasette plugin for collaborative markdown documents that can embed filtered tables and custom widgets.",
+    "is_primary": false,
+    "name": "Datasette Paper",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-paper"
+   }
+  ],
+  "name": "Datasette Paper",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-paper"
+  ]
  },
  "s_64790c034e1a": {
   "description": "A Hunyuan vision-language model that pairs the HYV4 mixture-of-experts text backbone with a dynamic-resolution vision encoder using multimodal RoPE.",
@@ -2520,6 +3645,36 @@
   "type": "method",
   "urls": []
  },
+ "s_6509bbc53623": {
+  "description": "The open-source storage engine used to keep pipeline state on local disk with periodic cloud backups.",
+  "first_seen": "2026-12-14",
+  "id": "s_6509bbc53623",
+  "keys": [
+   "name:rocksdb",
+   "url:https://rocksdb.org"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "article_url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "category": "industry",
+    "date": "2026-12-14",
+    "description": "The open-source storage engine used to keep pipeline state on local disk with periodic cloud backups.",
+    "is_primary": false,
+    "name": "RocksDB",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://rocksdb.org/"
+   }
+  ],
+  "name": "RocksDB",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://rocksdb.org/"
+  ]
+ },
  "s_66cfeaa75cd5": {
   "description": "The idea that many tasks are far easier to verify than to solve, which the article argues makes live-system migrations hard to trust.",
   "first_seen": "2026-11-25",
@@ -2545,6 +3700,65 @@
   "name": "generator-verifier gap",
   "primary_urls": [],
   "type": "method",
+  "urls": []
+ },
+ "s_66e84c7a8b6b": {
+  "description": "A Google Research tool for rapid AI prototyping that reduces bottlenecks in building specialized models.",
+  "first_seen": "2026-12-18",
+  "id": "s_66e84c7a8b6b",
+  "keys": [
+   "name:model specializer",
+   "url:https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "article_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "category": "industry",
+    "date": "2026-12-18",
+    "description": "A Google Research tool for rapid AI prototyping that reduces bottlenecks in building specialized models.",
+    "is_primary": true,
+    "name": "Model Specializer",
+    "source_id": "google-research",
+    "type": "tool",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+   }
+  ],
+  "name": "Model Specializer",
+  "primary_urls": [
+   "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+  ]
+ },
+ "s_678a8ffd2f2b": {
+  "description": "Benchmark evaluating agents by whether their code patches resolve GitHub issues.",
+  "first_seen": "2026-12-15",
+  "id": "s_678a8ffd2f2b",
+  "keys": [
+   "name:swe-bench"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "article_url": "https://latent.space/p/harbor/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "Benchmark evaluating agents by whether their code patches resolve GitHub issues.",
+    "is_primary": false,
+    "name": "SWE-bench",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "SWE-bench",
+  "primary_urls": [],
+  "type": "tool",
   "urls": []
  },
  "s_67a6f266af56": {
@@ -2576,6 +3790,33 @@
   "urls": [
    "https://arxiv.org/abs/2607.05147"
   ]
+ },
+ "s_684ce724be47": {
+  "description": "New PyTorch API that captures whole programs with DynamoTracer so serving can run without compilation.",
+  "first_seen": "2026-12-17",
+  "id": "s_684ce724be47",
+  "keys": [
+   "name:torch.compiler.precompile"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "pytorch/pytorch v2.16.0: PyTorch 2.16.0 Release",
+    "article_url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "category": "adoption",
+    "date": "2026-12-17",
+    "description": "New PyTorch API that captures whole programs with DynamoTracer so serving can run without compilation.",
+    "is_primary": false,
+    "name": "torch.compiler.precompile",
+    "source_id": "pytorch",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "torch.compiler.precompile",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_68a3f28374c3": {
   "description": "A model used by historian Mark Humphries to autonomously identify the creator of an 1808 sketchbook held at Yale's Beinecke Library.",
@@ -2615,6 +3856,38 @@
   "primary_urls": [],
   "type": "model",
   "urls": []
+ },
+ "s_696e69e71381": {
+  "description": "A Mac app that lets ChatGPT see and operate the user's screen in real time under typed or voice guidance.",
+  "first_seen": "2026-12-14",
+  "id": "s_696e69e71381",
+  "keys": [
+   "name:skydive",
+   "url:https://openai.com/index/meet-skydive"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "Meet Skydive",
+    "article_url": "https://openai.com/index/meet-skydive",
+    "category": "lab",
+    "date": "2026-12-14",
+    "description": "A Mac app that lets ChatGPT see and operate the user's screen in real time under typed or voice guidance.",
+    "is_primary": true,
+    "name": "Skydive",
+    "source_id": "openai",
+    "type": "tool",
+    "url": "https://openai.com/index/meet-skydive"
+   }
+  ],
+  "name": "Skydive",
+  "primary_urls": [
+   "https://openai.com/index/meet-skydive"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://openai.com/index/meet-skydive"
+  ]
  },
  "s_69dacd28ea27": {
   "description": "Google's AI-driven hardware diagnosis system that applies a graph foundation model to characterize and fix datacenter hardware failures.",
@@ -2698,6 +3971,83 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/weathernext2"
+  ]
+ },
+ "s_6c19ad7d147c": {
+  "description": "A release that moves the enrichments interface into a modal dialog and lets Datasette Agent pre-populate enrichment forms.",
+  "first_seen": "2026-12-16",
+  "id": "s_6c19ad7d147c",
+  "keys": [
+   "name:datasette enrichments",
+   "name:datasette-enrichments 0.7a0",
+   "url:https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+   "url:https://youtube.com/watch?v=WpLscCvXOCg"
+  ],
+  "last_seen": "2026-12-16",
+  "mentions": [
+   {
+    "article_title": "datasette-enrichments 0.7a0",
+    "article_url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "category": "media",
+    "date": "2026-12-16",
+    "description": "A release that moves the enrichments interface into a modal dialog and lets Datasette Agent pre-populate enrichment forms.",
+    "is_primary": true,
+    "name": "datasette-enrichments 0.7a0",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+   },
+   {
+    "article_title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "article_url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "category": "media",
+    "date": "2026-12-16",
+    "description": "A Datasette platform for row-by-row table transformations such as geocoding and regex extraction, now integrated with Datasette Agent.",
+    "is_primary": false,
+    "name": "Datasette Enrichments",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://www.youtube.com/watch?v=WpLscCvXOCg"
+   }
+  ],
+  "name": "datasette-enrichments 0.7a0",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "https://www.youtube.com/watch?v=WpLscCvXOCg"
+  ]
+ },
+ "s_6d104632fef2": {
+  "description": "A generalist named entity recognition model that PriNER is fine-tuned from.",
+  "first_seen": "2026-12-17",
+  "id": "s_6d104632fef2",
+  "keys": [
+   "arxiv:2311.08526",
+   "name:gliner"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "A Framework for Anonymizing Unstructured Data",
+    "article_url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "category": "industry",
+    "date": "2026-12-17",
+    "description": "A generalist named entity recognition model that PriNER is fine-tuned from.",
+    "is_primary": false,
+    "name": "GLiNER",
+    "source_id": "meta-engineering",
+    "type": "model",
+    "url": "https://arxiv.org/abs/2311.08526"
+   }
+  ],
+  "name": "GLiNER",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://arxiv.org/abs/2311.08526"
   ]
  },
  "s_6d71114cd97f": {
@@ -2817,6 +4167,33 @@
    "https://datatracker.ietf.org/doc/rfc9458/"
   ]
  },
+ "s_6e4d093056f4": {
+  "description": "One-sided transport backend added to PyTorch distributed for multi-peer endpoints.",
+  "first_seen": "2026-12-17",
+  "id": "s_6e4d093056f4",
+  "keys": [
+   "name:mooncake backend"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "pytorch/pytorch v2.16.0: PyTorch 2.16.0 Release",
+    "article_url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "category": "adoption",
+    "date": "2026-12-17",
+    "description": "One-sided transport backend added to PyTorch distributed for multi-peer endpoints.",
+    "is_primary": false,
+    "name": "Mooncake backend",
+    "source_id": "pytorch",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Mooncake backend",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_6f8693394379": {
   "description": "Leonardo AI's 2024 image generation foundation model that came into Canva through the acquisition.",
   "first_seen": "2026-11-30",
@@ -2846,6 +4223,33 @@
   "urls": [
    "https://leonardo.ai/phoenix?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
+ },
+ "s_6fdbdeb9cde8": {
+  "description": "The open-source 3D modeling application that Astra drove to create a kakapo parrot scene.",
+  "first_seen": "2026-12-13",
+  "id": "s_6fdbdeb9cde8",
+  "keys": [
+   "name:blender"
+  ],
+  "last_seen": "2026-12-13",
+  "mentions": [
+   {
+    "article_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "article_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "category": "media",
+    "date": "2026-12-13",
+    "description": "The open-source 3D modeling application that Astra drove to create a kakapo parrot scene.",
+    "is_primary": false,
+    "name": "Blender",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Blender",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_70757c5e65ce": {
   "description": "A robotics model highlighted for transfer across robot tasks.",
@@ -2992,6 +4396,36 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/pi05"
   ]
  },
+ "s_74517031fb6b": {
+  "description": "Anthropic's open-source sandbox runtime for Claude, which inspired Netflix's isolation design.",
+  "first_seen": "2026-12-15",
+  "id": "s_74517031fb6b",
+  "keys": [
+   "gh:anthropics/sandbox-runtime",
+   "name:anthropic sandbox-runtime"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Isolating, observing and controlling AI agents",
+    "article_url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "Anthropic's open-source sandbox runtime for Claude, which inspired Netflix's isolation design.",
+    "is_primary": false,
+    "name": "Anthropic sandbox-runtime",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://github.com/anthropics/sandbox-runtime"
+   }
+  ],
+  "name": "Anthropic sandbox-runtime",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/anthropics/sandbox-runtime"
+  ]
+ },
  "s_7471118e8619": {
   "description": "DeepMind resource that uses AlphaFold 3D protein structures to map cell signaling across six species.",
   "first_seen": "2026-12-10",
@@ -3080,6 +4514,63 @@
   "urls": [
    "https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"
   ]
+ },
+ "s_773464957219": {
+  "description": "A dense 65B model from Ricursive AI trained on 12T tokens using the Olmo 3 recipe.",
+  "first_seen": "2026-12-14",
+  "id": "s_773464957219",
+  "keys": [
+   "name:ripple-65b-preview",
+   "url:https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A dense 65B model from Ricursive AI trained on 12T tokens using the Olmo 3 recipe.",
+    "is_primary": false,
+    "name": "Ripple-65B-Preview",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+   }
+  ],
+  "name": "Ripple-65B-Preview",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+  ]
+ },
+ "s_77f395e4275c": {
+  "description": "OpenAI models built and optimized a Kimi-K3 kernel on Etched chips, reaching 97% of its estimated performance ceiling.",
+  "first_seen": "2026-12-18",
+  "id": "s_77f395e4275c",
+  "keys": [
+   "name:kimi-k3"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "From better models to faster inference with Etched",
+    "article_url": "https://openai.com/index/faster-inference-with-etched",
+    "category": "lab",
+    "date": "2026-12-18",
+    "description": "OpenAI models built and optimized a Kimi-K3 kernel on Etched chips, reaching 97% of its estimated performance ceiling.",
+    "is_primary": false,
+    "name": "Kimi-K3",
+    "source_id": "openai",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Kimi-K3",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
  },
  "s_7829da1fb40f": {
   "description": "A Datasette plugin that automatically suggests charts such as maps, line charts, bar charts, calendar heatmaps and box charts based on the shape of the data.",
@@ -3186,6 +4677,63 @@
    "https://simonwillison.net/2026/Nov/24/datasette-charts/"
   ]
  },
+ "s_78345fc00876": {
+  "description": "Hugging Face's model library whose resolve_revision change reduced measured download counts.",
+  "first_seen": "2026-12-15",
+  "id": "s_78345fc00876",
+  "keys": [
+   "gh:huggingface/transformers",
+   "name:transformers"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "Hugging Face's model library whose resolve_revision change reduced measured download counts.",
+    "is_primary": false,
+    "name": "Transformers",
+    "source_id": "interconnects",
+    "type": "tool",
+    "url": "https://github.com/huggingface/transformers/pull/47611"
+   }
+  ],
+  "name": "Transformers",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/huggingface/transformers/pull/47611"
+  ]
+ },
+ "s_7b6e80629e02": {
+  "description": "Meesho built its code review system with the Codex SDK to auto-clear low-risk pull requests and flag risky ones.",
+  "first_seen": "2026-12-15",
+  "id": "s_7b6e80629e02",
+  "keys": [
+   "name:codex sdk"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Meesho lets AI clear low-risk pull requests",
+    "article_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "category": "lab",
+    "date": "2026-12-15",
+    "description": "Meesho built its code review system with the Codex SDK to auto-clear low-risk pull requests and flag risky ones.",
+    "is_primary": false,
+    "name": "Codex SDK",
+    "source_id": "openai",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Codex SDK",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_7c709a915fbe": {
   "description": "A proactive ChatGPT assistant feature that handles everyday tasks across apps, now rolled out to ChatGPT Plus users worldwide.",
   "first_seen": "2026-12-02",
@@ -3283,9 +4831,10 @@
   "first_seen": "2026-12-02",
   "id": "s_7d8d6174c53c",
   "keys": [
+   "name:daybreak",
    "name:openai daybreak"
   ],
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-16",
   "mentions": [
    {
     "article_title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -3295,6 +4844,18 @@
     "description": "An OpenAI security product that GoDaddy uses for code review, vulnerability triage and red teaming.",
     "is_primary": false,
     "name": "OpenAI Daybreak",
+    "source_id": "openai",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "How Brex is testing Daybreak to speed up security reviews",
+    "article_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "category": "lab",
+    "date": "2026-12-16",
+    "description": "Brex is testing Daybreak for application security reviews and alert prioritization.",
+    "is_primary": false,
+    "name": "Daybreak",
     "source_id": "openai",
     "type": "tool",
     "url": null
@@ -3363,6 +4924,36 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_7ff516ccf2e0": {
+  "description": "Platform for sharing eval tasks and comparing agent runs built on the Harbor framework.",
+  "first_seen": "2026-12-15",
+  "id": "s_7ff516ccf2e0",
+  "keys": [
+   "name:harbor hub",
+   "url:https://hub.harborframework.com"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "article_url": "https://latent.space/p/harbor/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "Platform for sharing eval tasks and comparing agent runs built on the Harbor framework.",
+    "is_primary": false,
+    "name": "Harbor Hub",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://hub.harborframework.com/"
+   }
+  ],
+  "name": "Harbor Hub",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://hub.harborframework.com/"
+  ]
  },
  "s_80889157a34a": {
   "description": "Google's agentic development environment, here extended with Scientific Literature customizations for turning papers into datasets and verifying citations.",
@@ -3504,14 +5095,15 @@
   "urls": []
  },
  "s_84a280aab53f": {
-  "description": "A version of Datasette that runs entirely in the browser via WebAssembly and Pyodide.",
+  "description": "Browser-based version of Datasette running on Pyodide where the plugins can be tried out.",
   "first_seen": "2026-12-04",
   "id": "s_84a280aab53f",
   "keys": [
    "name:datasette lite",
-   "url:https://lite.datasette.io"
+   "url:https://lite.datasette.io",
+   "url:https://lite.datasette.io?install=datasette-open-data-search&root=1&data=1"
   ],
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-18",
   "mentions": [
    {
     "article_title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
@@ -3524,13 +5116,26 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://lite.datasette.io/"
+   },
+   {
+    "article_title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "article_url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Browser-based version of Datasette running on Pyodide where the plugins can be tried out.",
+    "is_primary": false,
+    "name": "Datasette Lite",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://lite.datasette.io/?install=datasette-open-data-search&root=1&data=1"
    }
   ],
   "name": "Datasette Lite",
   "primary_urls": [],
   "type": "tool",
   "urls": [
-   "https://lite.datasette.io/"
+   "https://lite.datasette.io/",
+   "https://lite.datasette.io/?install=datasette-open-data-search&root=1&data=1"
   ]
  },
  "s_85593af90137": {
@@ -3601,6 +5206,33 @@
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/liquid_codec"
   ]
+ },
+ "s_87c576d58d8c": {
+  "description": "Algorithmic improvements that reduce the compute needed to train a model to a given capability level, which Anthropic says it is limiting Claude from advancing in.",
+  "first_seen": "2026-12-18",
+  "id": "s_87c576d58d8c",
+  "keys": [
+   "name:compute multipliers"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Expanding our safeguards on AI research",
+    "article_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "category": "lab",
+    "date": "2026-12-18",
+    "description": "Algorithmic improvements that reduce the compute needed to train a model to a given capability level, which Anthropic says it is limiting Claude from advancing in.",
+    "is_primary": false,
+    "name": "compute multipliers",
+    "source_id": "anthropic-news",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "compute multipliers",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
  },
  "s_882e92055ca9": {
   "description": "A benchmark aggregate that combines many capability benchmarks into one scale, used here alongside Anthropic's internal AECI to track model progress.",
@@ -3738,6 +5370,36 @@
    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
   ]
  },
+ "s_8f181b41b222": {
+  "description": "LangSmith feature that finds recurring agent failures and unanswered requests to improve agents toward goals.",
+  "first_seen": "2026-12-17",
+  "id": "s_8f181b41b222",
+  "keys": [
+   "name:langsmith engine",
+   "url:https://langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "article_url": "https://latent.space/p/langchain-agents/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "LangSmith feature that finds recurring agent failures and unanswered requests to improve agents toward goals.",
+    "is_primary": false,
+    "name": "LangSmith Engine",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
+   }
+  ],
+  "name": "LangSmith Engine",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
+  ]
+ },
  "s_8f229dd3d288": {
   "description": "Axiom Math's AI system that generates Lean proofs.",
   "first_seen": "2026-11-20",
@@ -3794,6 +5456,33 @@
   "urls": [
    "https://docs.parallel.ai/search/lookback?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
+ },
+ "s_91ae703d6fa1": {
+  "description": "A software development approach where background agents do most coding and humans selectively apply input and auditing to manage risk.",
+  "first_seen": "2026-12-17",
+  "id": "s_91ae703d6fa1",
+  "keys": [
+   "name:dim factory"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "A software development approach where background agents do most coding and humans selectively apply input and auditing to manage risk.",
+    "is_primary": false,
+    "name": "Dim Factory",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Dim Factory",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
  },
  "s_93ea32cd99ce": {
   "description": "The prior published cryptanalysis of AEGIS-128L that reached two rounds on the observable output, which the Meta work surpasses.",
@@ -3854,6 +5543,90 @@
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/dory"
   ]
+ },
+ "s_95aaeb355bc1": {
+  "description": "Databricks' open-source governance platform where the initial Unity Ontology implementation was released.",
+  "first_seen": "2026-12-18",
+  "id": "s_95aaeb355bc1",
+  "keys": [
+   "gh:unitycatalog/unitycatalog",
+   "name:unity catalog oss"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+    "article_url": "https://latent.space/p/databricks-unity-ontology/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Databricks' open-source governance platform where the initial Unity Ontology implementation was released.",
+    "is_primary": false,
+    "name": "Unity Catalog OSS",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://github.com/unitycatalog/unitycatalog/tree/ontology?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Unity Catalog OSS",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/unitycatalog/unitycatalog/tree/ontology?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_968182f8321b": {
+  "description": "AWS's open-source toolkit for building AI agents, which is adding MHS support so agents can connect to robots and factory machines.",
+  "first_seen": "2026-12-16",
+  "id": "s_968182f8321b",
+  "keys": [
+   "name:strands agents"
+  ],
+  "last_seen": "2026-12-16",
+  "mentions": [
+   {
+    "article_title": "Advancing the Model Hardware Standard with Arm",
+    "article_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "category": "lab",
+    "date": "2026-12-16",
+    "description": "AWS's open-source toolkit for building AI agents, which is adding MHS support so agents can connect to robots and factory machines.",
+    "is_primary": false,
+    "name": "Strands Agents",
+    "source_id": "anthropic-news",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Strands Agents",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_9ba3175a4255": {
+  "description": "A telemetry collector that tails the on-host capture file and exports records to DataMesh.",
+  "first_seen": "2026-12-15",
+  "id": "s_9ba3175a4255",
+  "keys": [
+   "name:opentelemetry collector"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Netflix Sees Inside GenAI Requests",
+    "article_url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "A telemetry collector that tails the on-host capture file and exports records to DataMesh.",
+    "is_primary": false,
+    "name": "OpenTelemetry Collector",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "OpenTelemetry Collector",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_9c103015e6dc": {
   "description": "The most widely used AEGIS library, where the investigation found secret state that is never erased and a hardening patch was proposed.",
@@ -4007,6 +5780,102 @@
   "type": "tool",
   "urls": [
    "https://observablehq.github.io/plot/"
+  ]
+ },
+ "s_9e9170f0f01e": {
+  "description": "A Datasette enrichment plugin that runs regular expression transformations on SQLite data using Google's re2 library, with new Datasette Agent hints and Pyodide support.",
+  "first_seen": "2026-12-17",
+  "id": "s_9e9170f0f01e",
+  "keys": [
+   "name:datasette-enrichments-re2",
+   "url:https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "datasette-enrichments-re2 0.2a0",
+    "article_url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "A Datasette enrichment plugin that runs regular expression transformations on SQLite data using Google's re2 library, with new Datasette Agent hints and Pyodide support.",
+    "is_primary": true,
+    "name": "datasette-enrichments-re2",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+   }
+  ],
+  "name": "datasette-enrichments-re2",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+  ]
+ },
+ "s_9eff94bf17bd": {
+  "description": "OpenAI used this technique with GPT-6 Cyber to assess whether an NGINX HTTP/2 vulnerability is more reliably exploitable than thought.",
+  "first_seen": "2026-12-15",
+  "id": "s_9eff94bf17bd",
+  "keys": [
+   "name:dynamic weird machine programming",
+   "url:https://openai.com/index/dynamic-weird-machine-programming"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Dynamic Weird Machine Programming",
+    "article_url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "category": "lab",
+    "date": "2026-12-15",
+    "description": "OpenAI used this technique with GPT-6 Cyber to assess whether an NGINX HTTP/2 vulnerability is more reliably exploitable than thought.",
+    "is_primary": true,
+    "name": "Dynamic Weird Machine Programming",
+    "source_id": "openai",
+    "type": "method",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming"
+   }
+  ],
+  "name": "Dynamic Weird Machine Programming",
+  "primary_urls": [
+   "https://openai.com/index/dynamic-weird-machine-programming"
+  ],
+  "type": "method",
+  "urls": [
+   "https://openai.com/index/dynamic-weird-machine-programming"
+  ]
+ },
+ "s_9fc77cab2792": {
+  "description": "Release of the PyTorch deep learning framework that removes deprecated TorchScript APIs, adds C++ FakeTensor and CUDA graphs for AOTInductor, and expands distributed and platform support.",
+  "first_seen": "2026-12-17",
+  "id": "s_9fc77cab2792",
+  "keys": [
+   "gh:pytorch/pytorch",
+   "name:pytorch 2.16"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "pytorch/pytorch v2.16.0: PyTorch 2.16.0 Release",
+    "article_url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "category": "adoption",
+    "date": "2026-12-17",
+    "description": "Release of the PyTorch deep learning framework that removes deprecated TorchScript APIs, adds C++ FakeTensor and CUDA graphs for AOTInductor, and expands distributed and platform support.",
+    "is_primary": true,
+    "name": "PyTorch 2.16",
+    "source_id": "pytorch",
+    "type": "tool",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+   }
+  ],
+  "name": "PyTorch 2.16",
+  "primary_urls": [
+   "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
   ]
  },
  "s_9fdf5ca04560": {
@@ -4189,6 +6058,70 @@
    "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
   ]
  },
+ "s_a39ea824ac6f": {
+  "description": "A Google DeepMind frontier decision model.",
+  "first_seen": "2026-12-15",
+  "id": "s_a39ea824ac6f",
+  "keys": [
+   "name:gemini decision 2",
+   "url:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Gemini Decision 2: A frontier decision model",
+    "article_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "category": "lab",
+    "date": "2026-12-15",
+    "description": "A Google DeepMind frontier decision model.",
+    "is_primary": true,
+    "name": "Gemini Decision 2",
+    "source_id": "deepmind",
+    "type": "model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+   }
+  ],
+  "name": "Gemini Decision 2",
+  "primary_urls": [
+   "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+  ],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+  ]
+ },
+ "s_a81721996d20": {
+  "description": "A model that adds full-duplex video to ChatGPT and the OpenAI API, letting it see shared video while listening and responding in real time.",
+  "first_seen": "2026-12-18",
+  "id": "s_a81721996d20",
+  "keys": [
+   "name:gpt-live-1.2",
+   "url:https://openai.com/index/introducing-gpt-live-1-2"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "article_url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "category": "lab",
+    "date": "2026-12-18",
+    "description": "A model that adds full-duplex video to ChatGPT and the OpenAI API, letting it see shared video while listening and responding in real time.",
+    "is_primary": true,
+    "name": "GPT-Live-1.2",
+    "source_id": "openai",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2"
+   }
+  ],
+  "name": "GPT-Live-1.2",
+  "primary_urls": [
+   "https://openai.com/index/introducing-gpt-live-1-2"
+  ],
+  "type": "model",
+  "urls": [
+   "https://openai.com/index/introducing-gpt-live-1-2"
+  ]
+ },
  "s_a8cc643698c3": {
   "description": "AT Protocol is the distributed social networking protocol underlying Bluesky, which here is used to store arbitrary files such as SQLite databases on users' PDS instances.",
   "first_seen": "2026-12-09",
@@ -4197,7 +6130,7 @@
    "name:at protocol",
    "url:https://atproto.com"
   ],
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "mentions": [
    {
     "article_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
@@ -4210,6 +6143,18 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://atproto.com"
+   },
+   {
+    "article_title": "datasette-auth-atproto 0.1",
+    "article_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "category": "media",
+    "date": "2026-12-12",
+    "description": "The identity protocol underlying Bluesky that lets Datasette sign in any compatible account.",
+    "is_primary": false,
+    "name": "AT Protocol",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "AT Protocol",
@@ -4217,6 +6162,38 @@
   "type": "tool",
   "urls": [
    "https://atproto.com"
+  ]
+ },
+ "s_a9056cc16a47": {
+  "description": "WebAssembly/Pyodide wheel for the ijson streaming JSON parser, published as a stopgap until ijson ships its own.",
+  "first_seen": "2026-12-18",
+  "id": "s_a9056cc16a47",
+  "keys": [
+   "name:ijson-pyodide",
+   "url:https://simonwillison.net/2026/Dec/18/ijson-pyodide"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "ijson-pyodide 3.6.0.post1",
+    "article_url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "WebAssembly/Pyodide wheel for the ijson streaming JSON parser, published as a stopgap until ijson ships its own.",
+    "is_primary": true,
+    "name": "ijson-pyodide",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+   }
+  ],
+  "name": "ijson-pyodide",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
   ]
  },
  "s_a96ec80cd3a3": {
@@ -4414,6 +6391,66 @@
   "type": "method",
   "urls": []
  },
+ "s_af89da605bb9": {
+  "description": "A metric the author uses to control for size effects when comparing Hugging Face model downloads.",
+  "first_seen": "2026-12-15",
+  "id": "s_af89da605bb9",
+  "keys": [
+   "name:relative adoption metric",
+   "url:https://atomproject.ai/relative-adoption-metric"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "A metric the author uses to control for size effects when comparing Hugging Face model downloads.",
+    "is_primary": false,
+    "name": "Relative Adoption Metric",
+    "source_id": "interconnects",
+    "type": "method",
+    "url": "https://atomproject.ai/relative-adoption-metric"
+   }
+  ],
+  "name": "Relative Adoption Metric",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://atomproject.ai/relative-adoption-metric"
+  ]
+ },
+ "s_b0e87f01e98e": {
+  "description": "LangChain's model whose demo and build process, including million-token trajectories, is discussed in the episode.",
+  "first_seen": "2026-12-17",
+  "id": "s_b0e87f01e98e",
+  "keys": [
+   "name:raven-1",
+   "url:https://langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "article_url": "https://latent.space/p/langchain-agents/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "LangChain's model whose demo and build process, including million-token trajectories, is discussed in the episode.",
+    "is_primary": false,
+    "name": "Raven-1",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+   }
+  ],
+  "name": "Raven-1",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+  ]
+ },
  "s_b152d9b8be1b": {
   "description": "A single-codebook audio codec that encodes 24 kHz mono audio into discrete tokens at 40 or 75 tokens per second.",
   "first_seen": "2026-11-21",
@@ -4450,9 +6487,10 @@
   "first_seen": "2026-11-23",
   "id": "s_b18ac5985053",
   "keys": [
-   "name:loop transformer"
+   "name:loop transformer",
+   "name:looped transformer"
   ],
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-14",
   "mentions": [
    {
     "article_title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
@@ -4463,6 +6501,18 @@
     "is_primary": false,
     "name": "Loop Transformer",
     "source_id": "simon-willison",
+    "type": "method",
+    "url": null
+   },
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "An architecture that reruns middle layers during inference to add effective depth, as used in Inkling-2-Mini.",
+    "is_primary": false,
+    "name": "Looped transformer",
+    "source_id": "interconnects",
     "type": "method",
     "url": null
    }
@@ -4631,6 +6681,38 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe"
   ]
  },
+ "s_b4dbc99053b1": {
+  "description": "A new ChatGPT plugin that turns customer research into campaign briefs, emails, ads, and videos.",
+  "first_seen": "2026-12-18",
+  "id": "s_b4dbc99053b1",
+  "keys": [
+   "name:marketing plugin",
+   "url:https://openai.com/index/market-beyond-your-means"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Market beyond your means",
+    "article_url": "https://openai.com/index/market-beyond-your-means",
+    "category": "lab",
+    "date": "2026-12-18",
+    "description": "A new ChatGPT plugin that turns customer research into campaign briefs, emails, ads, and videos.",
+    "is_primary": true,
+    "name": "Marketing plugin",
+    "source_id": "openai",
+    "type": "tool",
+    "url": "https://openai.com/index/market-beyond-your-means"
+   }
+  ],
+  "name": "Marketing plugin",
+  "primary_urls": [
+   "https://openai.com/index/market-beyond-your-means"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://openai.com/index/market-beyond-your-means"
+  ]
+ },
  "s_b65fd1431f75": {
   "description": "Measurement technique that compares exposed treatment members to control members who would have been exposed, implemented by Netflix in the live auction.",
   "first_seen": "2026-12-07",
@@ -4690,6 +6772,38 @@
    "https://simonwillison.net/2026/Dec/1/datasette-2/"
   ]
  },
+ "s_b8475747e285": {
+  "description": "A capture design that uses an Envoy external processor for GenAI request bodies and moves payload-sized work to a separate logging cluster.",
+  "first_seen": "2026-12-15",
+  "id": "s_b8475747e285",
+  "keys": [
+   "name:off-host genai data logging",
+   "url:https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Netflix Sees Inside GenAI Requests",
+    "article_url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "A capture design that uses an Envoy external processor for GenAI request bodies and moves payload-sized work to a separate logging cluster.",
+    "is_primary": true,
+    "name": "Off-host GenAI data logging",
+    "source_id": "netflix",
+    "type": "method",
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
+   }
+  ],
+  "name": "Off-host GenAI data logging",
+  "primary_urls": [
+   "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
+  ],
+  "type": "method",
+  "urls": [
+   "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
+  ]
+ },
  "s_b88354344401": {
   "description": "A WebAssembly compiler backend that Ladybird adopted to replace its C++ WebAssembly engine, yielding a 7x JetStream 3 gain.",
   "first_seen": "2026-11-23",
@@ -4717,15 +6831,76 @@
   "type": "tool",
   "urls": []
  },
+ "s_b947c4348a72": {
+  "description": "An Envoy filter that streams request and response headers and bodies to an external gRPC processor.",
+  "first_seen": "2026-12-15",
+  "id": "s_b947c4348a72",
+  "keys": [
+   "name:envoy external processing filter",
+   "url:https://envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/ext_proc_filter"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Netflix Sees Inside GenAI Requests",
+    "article_url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "An Envoy filter that streams request and response headers and bodies to an external gRPC processor.",
+    "is_primary": false,
+    "name": "Envoy external processing filter",
+    "source_id": "netflix",
+    "type": "method",
+    "url": "https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/ext_proc_filter"
+   }
+  ],
+  "name": "Envoy external processing filter",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/ext_proc_filter"
+  ]
+ },
+ "s_b9541cf2e7f7": {
+  "description": "An encoder-only multilingual language model used as the backbone of PriNER.",
+  "first_seen": "2026-12-17",
+  "id": "s_b9541cf2e7f7",
+  "keys": [
+   "arxiv:2509.06888",
+   "name:mmbert"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "A Framework for Anonymizing Unstructured Data",
+    "article_url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "category": "industry",
+    "date": "2026-12-17",
+    "description": "An encoder-only multilingual language model used as the backbone of PriNER.",
+    "is_primary": false,
+    "name": "mmBERT",
+    "source_id": "meta-engineering",
+    "type": "model",
+    "url": "https://arxiv.org/abs/2509.06888"
+   }
+  ],
+  "name": "mmBERT",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://arxiv.org/abs/2509.06888"
+  ]
+ },
  "s_b9dc9fedfd93": {
   "description": "Anthropic model announced as too dangerous to release due to its cybersecurity exploitation capabilities.",
   "first_seen": "2026-11-24",
   "id": "s_b9dc9fedfd93",
   "keys": [
    "name:claude mythos",
+   "name:claude mythos preview",
    "url:https://simonwillison.net/2026/Apr/7/project-glasswing"
   ],
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-17",
   "mentions": [
    {
     "article_title": "Three LLM inflection points in twelve months",
@@ -4738,6 +6913,18 @@
     "source_id": "simon-willison",
     "type": "model",
     "url": "https://simonwillison.net/2026/Apr/7/project-glasswing/"
+   },
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "Anthropic's cyber-focused model released to vetted organizations with restricted access.",
+    "is_primary": false,
+    "name": "Claude Mythos Preview",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
    }
   ],
   "name": "Claude Mythos",
@@ -4804,6 +6991,52 @@
   "type": "model",
   "urls": []
  },
+ "s_bcaa2ff51c9a": {
+  "description": "A new authentication plugin for Datasette that signs users in with Bluesky or other AT Protocol identifiers with no setup required.",
+  "first_seen": "2026-12-12",
+  "id": "s_bcaa2ff51c9a",
+  "keys": [
+   "gh:datasette/datasette-auth-atproto",
+   "name:datasette-auth-atproto",
+   "url:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+  ],
+  "last_seen": "2026-12-12",
+  "mentions": [
+   {
+    "article_title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "article_url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "category": "media",
+    "date": "2026-12-12",
+    "description": "A Datasette plugin that lets users sign in with Bluesky or any AT Protocol identity without OAuth setup.",
+    "is_primary": false,
+    "name": "datasette-auth-atproto",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-auth-atproto"
+   },
+   {
+    "article_title": "datasette-auth-atproto 0.1",
+    "article_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "category": "media",
+    "date": "2026-12-12",
+    "description": "A new authentication plugin for Datasette that signs users in with Bluesky or other AT Protocol identifiers with no setup required.",
+    "is_primary": true,
+    "name": "datasette-auth-atproto",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+   }
+  ],
+  "name": "datasette-auth-atproto",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-auth-atproto",
+   "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+  ]
+ },
  "s_bcc29b0da021": {
   "description": "Anthropic's update assessing catastrophic risk from misalignment as low but increased since August.",
   "first_seen": "2026-12-10",
@@ -4835,6 +7068,38 @@
    "https://www.anthropic.com/news/risk-report-updates"
   ]
  },
+ "s_bfdf0864aff9": {
+  "description": "An underlying abstraction for sandboxed code execution in Datasette Agent, currently powering the Sprites backend.",
+  "first_seen": "2026-12-15",
+  "id": "s_bfdf0864aff9",
+  "keys": [
+   "name:datasette-agent-sandbox",
+   "url:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "datasette-agent-sandbox 0.1a0",
+    "article_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "An underlying abstraction for sandboxed code execution in Datasette Agent, currently powering the Sprites backend.",
+    "is_primary": true,
+    "name": "datasette-agent-sandbox",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+   }
+  ],
+  "name": "datasette-agent-sandbox",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+  ]
+ },
  "s_c11484358c31": {
   "description": "Google DeepMind's model that learns to do real engineering work, discussed alongside the Gemini 4 Neon launch.",
   "first_seen": "2026-11-24",
@@ -4845,7 +7110,7 @@
    "url:https://deepmind.google/models/model-cards/gemini-4-neon",
    "url:https://static.simonwillison.net/static/2026/gemini-4-neon-yonkers/index.html"
   ],
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-15",
   "mentions": [
    {
     "article_title": "Three LLM inflection points in twelve months",
@@ -4880,6 +7145,18 @@
     "is_primary": false,
     "name": "Gemini 4",
     "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "How Gemini 4 is helping scientists accelerate their research",
+    "article_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "category": "lab",
+    "date": "2026-12-15",
+    "description": "Google's Gemini 4 model as applied to helping scientists accelerate their research.",
+    "is_primary": false,
+    "name": "Gemini 4",
+    "source_id": "deepmind",
     "type": "model",
     "url": null
    }
@@ -4981,6 +7258,36 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/exaone"
   ]
  },
+ "s_c367f06224d4": {
+  "description": "An open-source proxy that serves as the service mesh observation point for GenAI gateway traffic.",
+  "first_seen": "2026-12-15",
+  "id": "s_c367f06224d4",
+  "keys": [
+   "name:envoy",
+   "url:https://envoyproxy.io"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Netflix Sees Inside GenAI Requests",
+    "article_url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "An open-source proxy that serves as the service mesh observation point for GenAI gateway traffic.",
+    "is_primary": false,
+    "name": "Envoy",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://www.envoyproxy.io/"
+   }
+  ],
+  "name": "Envoy",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.envoyproxy.io/"
+  ]
+ },
  "s_c3e14d3e5ae7": {
   "description": "Molmo3 is an Ai2 family of open vision-language models focused on spatial, 3D understanding, pointing, and grounding across images and videos.",
   "first_seen": "2026-12-04",
@@ -5037,6 +7344,36 @@
   "primary_urls": [],
   "type": "model",
   "urls": []
+ },
+ "s_c497175d9a1d": {
+  "description": "A new MIT-licensed 550B parameter MoE model from DeepSeek that improves moderately across key benchmarks.",
+  "first_seen": "2026-12-14",
+  "id": "s_c497175d9a1d",
+  "keys": [
+   "name:deepseek-v4.1-flash-1214",
+   "url:https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A new MIT-licensed 550B parameter MoE model from DeepSeek that improves moderately across key benchmarks.",
+    "is_primary": false,
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   }
+  ],
+  "name": "DeepSeek-V4.1-Flash-1214",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  ]
  },
  "s_c6a40c6c60a8": {
   "description": "A bot that joins Slack threads and team meetings and can pick up work afterward in the tools a team already uses.",
@@ -5132,10 +7469,11 @@
   "keys": [
    "gh:vllm-project/vllm",
    "name:minicpm5-15b-a2.5b",
+   "name:vllm",
    "name:vllm v0.35.0",
    "url:https://huggingface.co/docs/transformers/main/en/model_doc/minicpm5_moe"
   ],
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-15",
   "mentions": [
    {
     "article_title": "huggingface/transformers v5.25.0: Release v5.25.0",
@@ -5172,6 +7510,18 @@
     "source_id": "vllm",
     "type": "model",
     "url": "https://github.com/vllm-project/vllm/pull/69127"
+   },
+   {
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "An inference library whose model loading change reduced measured Hugging Face download counts.",
+    "is_primary": false,
+    "name": "vLLM",
+    "source_id": "interconnects",
+    "type": "tool",
+    "url": "https://github.com/vllm-project/vllm/pull/49990"
    }
   ],
   "name": "vLLM v0.35.0",
@@ -5180,9 +7530,40 @@
   ],
   "type": "model",
   "urls": [
+   "https://github.com/vllm-project/vllm/pull/49990",
    "https://github.com/vllm-project/vllm/pull/69127",
    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
    "https://huggingface.co/docs/transformers/main/en/model_doc/minicpm5_moe"
+  ]
+ },
+ "s_cafdf066d9e4": {
+  "description": "Open-source framework for running isolated agent evals, with tasks, sandboxes and verifiers.",
+  "first_seen": "2026-12-15",
+  "id": "s_cafdf066d9e4",
+  "keys": [
+   "name:harbor",
+   "url:https://docs.harborframework.com"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "article_url": "https://latent.space/p/harbor/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "Open-source framework for running isolated agent evals, with tasks, sandboxes and verifiers.",
+    "is_primary": false,
+    "name": "Harbor",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://docs.harborframework.com/"
+   }
+  ],
+  "name": "Harbor",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://docs.harborframework.com/"
   ]
  },
  "s_ce617737a3c0": {
@@ -5367,7 +7748,7 @@
   ]
  },
  "s_d48ba096e212": {
-  "description": "Google's decision model, which the study found performed best overall for allow/block tool-call guardrails.",
+  "description": "Ollive AI uses the Decisions API to flag potential agent policy violations as part of an AI liability insurance layer.",
   "first_seen": "2026-12-01",
   "id": "s_d48ba096e212",
   "keys": [
@@ -5375,7 +7756,7 @@
    "name:gemini decisions api",
    "url:https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api"
   ],
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-14",
   "mentions": [
    {
     "article_title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
@@ -5400,6 +7781,18 @@
     "source_id": "latent-space",
     "type": "model",
     "url": "http://codelabs.developers.google.com/getting-started-with-gemini-decisions-api?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   },
+   {
+    "article_title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "article_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "category": "lab",
+    "date": "2026-12-14",
+    "description": "Ollive AI uses the Decisions API to flag potential agent policy violations as part of an AI liability insurance layer.",
+    "is_primary": false,
+    "name": "Decisions API",
+    "source_id": "openai",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "Decisions API",
@@ -5493,6 +7886,36 @@
    "https://arxiv.org/abs/2611.08834"
   ]
  },
+ "s_d6024f803841": {
+  "description": "Atlassian's context graph that selects relevant context for Jira issues and connects work across apps.",
+  "first_seen": "2026-12-18",
+  "id": "s_d6024f803841",
+  "keys": [
+   "name:teamwork graph",
+   "url:https://atlassian.com/platform/teamwork-graph"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+    "article_url": "https://latent.space/p/atlassian/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Atlassian's context graph that selects relevant context for Jira issues and connects work across apps.",
+    "is_primary": false,
+    "name": "Teamwork Graph",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.atlassian.com/platform/teamwork-graph"
+   }
+  ],
+  "name": "Teamwork Graph",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.atlassian.com/platform/teamwork-graph"
+  ]
+ },
  "s_d615d5405cca": {
   "description": "An open tool-call safety benchmark with 231 public items, used as the study's other leaderboard.",
   "first_seen": "2026-12-10",
@@ -5521,6 +7944,67 @@
   "type": "tool",
   "urls": [
    "https://github.com/fstandhartinger/jevbench?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_d7877d5fe35f": {
+  "description": "Databricks' open, governed context layer for enterprise data, now open-sourced on a branch of Unity Catalog OSS.",
+  "first_seen": "2026-12-18",
+  "id": "s_d7877d5fe35f",
+  "keys": [
+   "name:unity ontology",
+   "url:https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+    "article_url": "https://latent.space/p/databricks-unity-ontology/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Databricks' open, governed context layer for enterprise data, now open-sourced on a branch of Unity Catalog OSS.",
+    "is_primary": false,
+    "name": "Unity Ontology",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Unity Ontology",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_d84f29bc4e4c": {
+  "description": "A Google DeepMind model release focused on full-duplex natural conversation.",
+  "first_seen": "2026-12-16",
+  "id": "s_d84f29bc4e4c",
+  "keys": [
+   "name:gemini live duplex 1"
+  ],
+  "last_seen": "2026-12-16",
+  "mentions": [
+   {
+    "article_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "article_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "category": "lab",
+    "date": "2026-12-16",
+    "description": "A Google DeepMind model release focused on full-duplex natural conversation.",
+    "is_primary": true,
+    "name": "Gemini Live Duplex 1",
+    "source_id": "deepmind",
+    "type": "model",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+   }
+  ],
+  "name": "Gemini Live Duplex 1",
+  "primary_urls": [
+   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  ],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
   ]
  },
  "s_d8bdef80a47f": {
@@ -5559,10 +8043,12 @@
   "id": "s_d9b9e3287f69",
   "keys": [
    "name:inkling 2 mini",
+   "name:inkling-2-mini",
    "url:https://huggingface.co/docs/transformers/main/en/model_doc/inkling2_loop",
+   "url:https://huggingface.co/thinkingmachines/Inkling-2-Mini",
    "url:https://thinkingmachines.ai/news/inkling-2-mini"
   ],
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-14",
   "mentions": [
    {
     "article_title": "huggingface/transformers v5.24.0: Release v5.24.0",
@@ -5587,14 +8073,114 @@
     "source_id": "simon-willison",
     "type": "model",
     "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+   },
+   {
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "article_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "category": "media",
+    "date": "2026-12-14",
+    "description": "A tiny 26.4B-A3.4B looped transformer from Thinking Machines for on-device use, released with its base model.",
+    "is_primary": false,
+    "name": "Inkling-2-Mini",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
    }
   ],
   "name": "Inkling 2 Mini",
   "primary_urls": [],
   "type": "model",
   "urls": [
+   "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
    "https://thinkingmachines.ai/news/inkling-2-mini/"
   ]
+ },
+ "s_da0c066b0ae1": {
+  "description": "Atlassian's command-line interface for Teamwork Graph.",
+  "first_seen": "2026-12-18",
+  "id": "s_da0c066b0ae1",
+  "keys": [
+   "name:teamwork graph cli",
+   "url:https://support.atlassian.com/organization-administration/docs/what-is-twg-cli"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+    "article_url": "https://latent.space/p/atlassian/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Atlassian's command-line interface for Teamwork Graph.",
+    "is_primary": false,
+    "name": "Teamwork Graph CLI",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://support.atlassian.com/organization-administration/docs/what-is-twg-cli/"
+   }
+  ],
+  "name": "Teamwork Graph CLI",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://support.atlassian.com/organization-administration/docs/what-is-twg-cli/"
+  ]
+ },
+ "s_da4979796688": {
+  "description": "Atlassian and DX's report on how AI is changing the software development lifecycle, including AI share of merged code.",
+  "first_seen": "2026-12-18",
+  "id": "s_da4979796688",
+  "keys": [
+   "name:ai sdlc index",
+   "url:https://atlassian.com/ai-sdlc-index"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+    "article_url": "https://latent.space/p/atlassian/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Atlassian and DX's report on how AI is changing the software development lifecycle, including AI share of merged code.",
+    "is_primary": false,
+    "name": "AI SDLC Index",
+    "source_id": "latent-space",
+    "type": "paper",
+    "url": "https://www.atlassian.com/ai-sdlc-index"
+   }
+  ],
+  "name": "AI SDLC Index",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://www.atlassian.com/ai-sdlc-index"
+  ]
+ },
+ "s_dbaa3e3ccc31": {
+  "description": "An MCP server that lets any agent connect to Unity Ontology.",
+  "first_seen": "2026-12-18",
+  "id": "s_dbaa3e3ccc31",
+  "keys": [
+   "name:unity ontology mcp"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+    "article_url": "https://latent.space/p/databricks-unity-ontology/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "An MCP server that lets any agent connect to Unity Ontology.",
+    "is_primary": false,
+    "name": "Unity Ontology MCP",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Unity Ontology MCP",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_dbae68b16b5d": {
   "description": "NVIDIA's inference server that Netflix's unified inference service is built on.",
@@ -5680,6 +8266,36 @@
   "type": "tool",
   "urls": []
  },
+ "s_e0323585297a": {
+  "description": "A specification in research preview that lets AI agents safely operate physical devices, sensors, and robots through a single interface with per-device safety limits.",
+  "first_seen": "2026-12-16",
+  "id": "s_e0323585297a",
+  "keys": [
+   "name:model hardware standard mhs",
+   "url:https://anthropic.com/news/model-hardware-standard-research-preview"
+  ],
+  "last_seen": "2026-12-16",
+  "mentions": [
+   {
+    "article_title": "Advancing the Model Hardware Standard with Arm",
+    "article_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "category": "lab",
+    "date": "2026-12-16",
+    "description": "A specification in research preview that lets AI agents safely operate physical devices, sensors, and robots through a single interface with per-device safety limits.",
+    "is_primary": false,
+    "name": "Model Hardware Standard (MHS)",
+    "source_id": "anthropic-news",
+    "type": "tool",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+   }
+  ],
+  "name": "Model Hardware Standard (MHS)",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+  ]
+ },
  "s_e3149e68b812": {
   "description": "Open-source tracing system that Meta's team extended to provide coherent traces across a multi-device system.",
   "first_seen": "2026-12-09",
@@ -5708,6 +8324,38 @@
   "type": "tool",
   "urls": [
    "https://perfetto.dev/"
+  ]
+ },
+ "s_e53e52922067": {
+  "description": "A Datasette alpha release adding column extraction, an API explorer, and an improved permission-check debugging system.",
+  "first_seen": "2026-12-16",
+  "id": "s_e53e52922067",
+  "keys": [
+   "name:datasette 1.0a49",
+   "url:https://simonwillison.net/2026/Dec/16/datasette"
+  ],
+  "last_seen": "2026-12-16",
+  "mentions": [
+   {
+    "article_title": "datasette 1.0a49",
+    "article_url": "https://simonwillison.net/2026/Dec/16/datasette/",
+    "category": "media",
+    "date": "2026-12-16",
+    "description": "A Datasette alpha release adding column extraction, an API explorer, and an improved permission-check debugging system.",
+    "is_primary": true,
+    "name": "datasette 1.0a49",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+   }
+  ],
+  "name": "datasette 1.0a49",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/16/datasette/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/16/datasette/"
   ]
  },
  "s_e5e70f6f213e": {
@@ -5829,6 +8477,36 @@
    "https://www.openadmet.org/blindchallenges/"
   ]
  },
+ "s_e7f0924449ee": {
+  "description": "Hugging Face's diffusion model library that adopted the download counting change in version 0.41.0.",
+  "first_seen": "2026-12-15",
+  "id": "s_e7f0924449ee",
+  "keys": [
+   "gh:huggingface/diffusers",
+   "name:diffusers"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "Hugging Face's diffusion model library that adopted the download counting change in version 0.41.0.",
+    "is_primary": false,
+    "name": "Diffusers",
+    "source_id": "interconnects",
+    "type": "tool",
+    "url": "https://github.com/huggingface/diffusers/pull/14340"
+   }
+  ],
+  "name": "Diffusers",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/huggingface/diffusers/pull/14340"
+  ]
+ },
  "s_e918efe68672": {
   "description": "An open-source token router and gateway that routes requests to the lowest-cost model meeting a quality floor.",
   "first_seen": "2026-12-04",
@@ -5916,6 +8594,110 @@
    "https://www.rfc-editor.org/info/rfc10032/"
   ]
  },
+ "s_ed782d850f43": {
+  "description": "An approach that observes agent access patterns for days or weeks and turns them into a deny-by-default network policy baseline.",
+  "first_seen": "2026-12-15",
+  "id": "s_ed782d850f43",
+  "keys": [
+   "name:learn mode"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Isolating, observing and controlling AI agents",
+    "article_url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-15",
+    "description": "An approach that observes agent access patterns for days or weeks and turns them into a deny-by-default network policy baseline.",
+    "is_primary": true,
+    "name": "Learn mode",
+    "source_id": "netflix",
+    "type": "method",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+   }
+  ],
+  "name": "Learn mode",
+  "primary_urls": [
+   "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+  ],
+  "type": "method",
+  "urls": [
+   "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+  ]
+ },
+ "s_ed8860fb4828": {
+  "description": "LangChain's internal generalist agent that evolved from Open SWE and can handle tasks beyond coding.",
+  "first_seen": "2026-12-17",
+  "id": "s_ed8860fb4828",
+  "keys": [
+   "name:robin"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "article_url": "https://latent.space/p/langchain-agents/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "LangChain's internal generalist agent that evolved from Open SWE and can handle tasks beyond coding.",
+    "is_primary": false,
+    "name": "Robin",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Robin",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_ee74a9de80ad": {
+  "description": "Release 0.1a1 of a Datasette plugin that provides a UI for importing CSV, TSV, and JSON data from a URL.",
+  "first_seen": "2026-12-18",
+  "id": "s_ee74a9de80ad",
+  "keys": [
+   "name:datasette-import-from-url",
+   "url:https://simonwillison.net/2026/Dec/18/datasette-import-from-url"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "article_url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Datasette plugin providing a UI for importing CSV, TSV, and JSON data from a pasted URL into a table.",
+    "is_primary": true,
+    "name": "datasette-import-from-url",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+   },
+   {
+    "article_title": "datasette-import-from-url 0.1a1",
+    "article_url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Release 0.1a1 of a Datasette plugin that provides a UI for importing CSV, TSV, and JSON data from a URL.",
+    "is_primary": true,
+    "name": "datasette-import-from-url",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+   }
+  ],
+  "name": "datasette-import-from-url",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+  ]
+ },
  "s_efcffa8cd4e2": {
   "description": "A Datasette plugin release that adds a datasette llm sub-command exposing the standard LLM commands for API key configuration.",
   "first_seen": "2026-12-05",
@@ -5977,6 +8759,38 @@
    "https://simonwillison.net/2026/Dec/5/datasette-llm/"
   ]
  },
+ "s_f00c74c330c5": {
+  "description": "LLM plugin that provides access to OpenAI models through an existing Codex/ChatGPT session billed to a subscription.",
+  "first_seen": "2026-12-18",
+  "id": "s_f00c74c330c5",
+  "keys": [
+   "name:llm-openai-via-codex",
+   "url:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "llm-openai-via-codex 0.1a1",
+    "article_url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "LLM plugin that provides access to OpenAI models through an existing Codex/ChatGPT session billed to a subscription.",
+    "is_primary": true,
+    "name": "llm-openai-via-codex",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+   }
+  ],
+  "name": "llm-openai-via-codex",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  ]
+ },
  "s_f09c8213b4f9": {
   "description": "A system for optimizing agent skills discussed alongside blind comparisons and skill evals.",
   "first_seen": "2026-12-04",
@@ -6003,6 +8817,36 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_f09c8fccad34": {
+  "description": "Atlassian's AI browser, which the company uses internally.",
+  "first_seen": "2026-12-18",
+  "id": "s_f09c8fccad34",
+  "keys": [
+   "name:dia",
+   "url:https://diabrowser.com"
+  ],
+  "last_seen": "2026-12-18",
+  "mentions": [
+   {
+    "article_title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+    "article_url": "https://latent.space/p/atlassian/",
+    "category": "media",
+    "date": "2026-12-18",
+    "description": "Atlassian's AI browser, which the company uses internally.",
+    "is_primary": false,
+    "name": "Dia",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.diabrowser.com/"
+   }
+  ],
+  "name": "Dia",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.diabrowser.com/"
+  ]
  },
  "s_f1f3f04b44db": {
   "description": "Datasette alpha release adding many-to-many relationship display and editing across table and row pages.",
@@ -6066,6 +8910,36 @@
    "https://arxiv.org/abs/2411.15124"
   ]
  },
+ "s_f39970a20dd5": {
+  "description": "A software synthesizer used with a sound font to render the video's musical score.",
+  "first_seen": "2026-12-13",
+  "id": "s_f39970a20dd5",
+  "keys": [
+   "gh:fluidsynth/fluidsynth",
+   "name:fluidsynth"
+  ],
+  "last_seen": "2026-12-13",
+  "mentions": [
+   {
+    "article_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "article_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "category": "media",
+    "date": "2026-12-13",
+    "description": "A software synthesizer used with a sound font to render the video's musical score.",
+    "is_primary": false,
+    "name": "FluidSynth",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/fluidsynth/fluidsynth"
+   }
+  ],
+  "name": "FluidSynth",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/fluidsynth/fluidsynth"
+  ]
+ },
  "s_f467cb4def37": {
   "description": "LLaVA-OneVision-1.5 is a vision-language model pairing a native-resolution vision encoder with a Qwen3 backbone, trained from scratch at reduced cost.",
   "first_seen": "2026-12-01",
@@ -6096,6 +8970,33 @@
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/llava_onevision1_5"
   ]
+ },
+ "s_f567b5a4c537": {
+  "description": "Meta's stream processing platform on which the ads ranking pipelines were migrated to local state storage.",
+  "first_seen": "2026-12-14",
+  "id": "s_f567b5a4c537",
+  "keys": [
+   "name:xstream"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "article_url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "category": "industry",
+    "date": "2026-12-14",
+    "description": "Meta's stream processing platform on which the ads ranking pipelines were migrated to local state storage.",
+    "is_primary": false,
+    "name": "XStream",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "XStream",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_f669e7b7421a": {
   "description": "A Datasette plugin for building HTML and JavaScript apps that run in a sandbox and query attached databases.",
@@ -6188,14 +9089,47 @@
    "https://cvc5.github.io/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_f80161cb28ff": {
+  "description": "A PyPI wheel that provides Google's re2 regular expression library for the Emscripten/Pyodide WebAssembly platform.",
+  "first_seen": "2026-12-17",
+  "id": "s_f80161cb28ff",
+  "keys": [
+   "name:re2-pyodide",
+   "url:https://simonwillison.net/2026/Dec/17/re2-pyodide"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "re2-pyodide v1.1.20261208",
+    "article_url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "A PyPI wheel that provides Google's re2 regular expression library for the Emscripten/Pyodide WebAssembly platform.",
+    "is_primary": true,
+    "name": "re2-pyodide",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+   }
+  ],
+  "name": "re2-pyodide",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+  ]
+ },
  "s_f805707b13fa": {
-  "description": "OpenAI's coding agent, used with Astra to search public Kepler and TESS data for exoplanets.",
+  "description": "OpenAI's coding agent, whose experiment-design decisions in AI research are measured for human oversight.",
   "first_seen": "2026-11-24",
   "id": "s_f805707b13fa",
   "keys": [
-   "name:codex"
+   "name:codex",
+   "url:https://openai.com/index/introducing-codex"
   ],
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-18",
   "mentions": [
    {
     "article_title": "Searching for distant planets with Astra",
@@ -6208,12 +9142,81 @@
     "source_id": "openai",
     "type": "tool",
     "url": null
+   },
+   {
+    "article_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "article_url": "https://openai.com/index/human-oversight-of-ai-research",
+    "category": "lab",
+    "date": "2026-12-18",
+    "description": "OpenAI's coding agent, whose experiment-design decisions in AI research are measured for human oversight.",
+    "is_primary": false,
+    "name": "Codex",
+    "source_id": "openai",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "OpenAI's coding agent, which gained a cloud version in May 2025 that runs tasks on isolated machines.",
+    "is_primary": false,
+    "name": "Codex",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://openai.com/index/introducing-codex/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   },
+   {
+    "article_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "article_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "category": "media",
+    "date": "2026-12-13",
+    "description": "OpenAI's coding agent, used to run Astra on a Battle Drones game branch and a Blender 3D project.",
+    "is_primary": false,
+    "name": "Codex",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "Codex",
   "primary_urls": [],
   "type": "tool",
-  "urls": []
+  "urls": [
+   "https://openai.com/index/introducing-codex/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_f8e7e78b7da4": {
+  "description": "Meta's six-step framework that transforms and measures unstructured text so re-identification risk is very low.",
+  "first_seen": "2026-12-17",
+  "id": "s_f8e7e78b7da4",
+  "keys": [
+   "name:unstructured data anonymization framework"
+  ],
+  "last_seen": "2026-12-17",
+  "mentions": [
+   {
+    "article_title": "A Framework for Anonymizing Unstructured Data",
+    "article_url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "category": "industry",
+    "date": "2026-12-17",
+    "description": "Meta's six-step framework that transforms and measures unstructured text so re-identification risk is very low.",
+    "is_primary": true,
+    "name": "Unstructured Data Anonymization Framework",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+   }
+  ],
+  "name": "Unstructured Data Anonymization Framework",
+  "primary_urls": [
+   "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+  ],
+  "type": "method",
+  "urls": [
+   "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+  ]
  },
  "s_fa51d3f19700": {
   "description": "Parallel's grounded decision model that combines a decision model with web search.",
@@ -6309,14 +9312,45 @@
    "https://simonwillison.net/2026/Dec/2/datasette/"
   ]
  },
+ "s_fde440b61874": {
+  "description": "Meta's distributed key-value database that previously held the state of streaming pipelines.",
+  "first_seen": "2026-12-14",
+  "id": "s_fde440b61874",
+  "keys": [
+   "name:zippydb",
+   "url:https://engineering.fb.com/2021/08/06/core-infra/zippydb"
+  ],
+  "last_seen": "2026-12-14",
+  "mentions": [
+   {
+    "article_title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "article_url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "category": "industry",
+    "date": "2026-12-14",
+    "description": "Meta's distributed key-value database that previously held the state of streaming pipelines.",
+    "is_primary": false,
+    "name": "ZippyDB",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://engineering.fb.com/2021/08/06/core-infra/zippydb/"
+   }
+  ],
+  "name": "ZippyDB",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://engineering.fb.com/2021/08/06/core-infra/zippydb/"
+  ]
+ },
  "s_feb48e4729fc": {
   "description": "Claude Code is the coding agent that Clay customers point at Clay and that changed what Clay chose to build.",
   "first_seen": "2026-11-24",
   "id": "s_feb48e4729fc",
   "keys": [
-   "name:claude code"
+   "name:claude code",
+   "url:https://claude.com/resources/articles/claude-code-on-the-web"
   ],
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-17",
   "mentions": [
    {
     "article_title": "Three LLM inflection points in twelve months",
@@ -6365,12 +9399,58 @@
     "source_id": "latent-space",
     "type": "tool",
     "url": null
+   },
+   {
+    "article_title": "Top 5 AI Software Development Trends of 2026",
+    "article_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "category": "media",
+    "date": "2026-12-17",
+    "description": "Anthropic's agent harness that now runs coding work in the background, including on the web.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://claude.com/resources/articles/claude-code-on-the-web?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "Claude Code",
   "primary_urls": [],
   "type": "tool",
-  "urls": []
+  "urls": [
+   "https://claude.com/resources/articles/claude-code-on-the-web?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_febca1d867ba": {
+  "description": "Google DeepMind's music generation model designed for co-production with musicians.",
+  "first_seen": "2026-12-15",
+  "id": "s_febca1d867ba",
+  "keys": [
+   "name:lyria 4",
+   "url:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "Lyria 4: Evolving music generation into co-production",
+    "article_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "category": "lab",
+    "date": "2026-12-15",
+    "description": "Google DeepMind's music generation model designed for co-production with musicians.",
+    "is_primary": true,
+    "name": "Lyria 4",
+    "source_id": "deepmind",
+    "type": "model",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+   }
+  ],
+  "name": "Lyria 4",
+  "primary_urls": [
+   "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+  ],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+  ]
  },
  "s_ffc7d642c415": {
   "description": "A browser tool that uses Pyodide to run Sphinx and convert Datasette's reStructuredText changelog into Markdown.",
@@ -6402,6 +9482,38 @@
   "type": "tool",
   "urls": [
    "https://simonwillison.net/2026/Dec/7/datasette-release-notes/"
+  ]
+ },
+ "s_ffe4631f3469": {
+  "description": "A Datasette plugin that stores API keys and other secrets as encrypted values in an internal database, with a UI upgrade.",
+  "first_seen": "2026-12-15",
+  "id": "s_ffe4631f3469",
+  "keys": [
+   "name:datasette-secrets 0.3a1",
+   "url:https://simonwillison.net/2026/Dec/15/datasette-secrets"
+  ],
+  "last_seen": "2026-12-15",
+  "mentions": [
+   {
+    "article_title": "datasette-secrets 0.3a1",
+    "article_url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+    "category": "media",
+    "date": "2026-12-15",
+    "description": "A Datasette plugin that stores API keys and other secrets as encrypted values in an internal database, with a UI upgrade.",
+    "is_primary": true,
+    "name": "datasette-secrets 0.3a1",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+   }
+  ],
+  "name": "datasette-secrets 0.3a1",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
   ]
  }
 }
