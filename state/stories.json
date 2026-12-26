@@ -29,6 +29,38 @@
    "https://web-platform-tests.org/"
   ]
  },
+ "s_01a44cc22492": {
+  "description": "OpenAI's use of safety cases to decide when to start or pause a training run, assessing alignment, containment, and monitoring.",
+  "first_seen": "2026-12-22",
+  "id": "s_01a44cc22492",
+  "keys": [
+   "name:safety cases",
+   "url:https://openai.com/index/openai-safety-cases-update"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "An update on OpenAI’s approach to safety cases",
+    "article_url": "https://openai.com/index/openai-safety-cases-update",
+    "category": "lab",
+    "date": "2026-12-22",
+    "description": "OpenAI's use of safety cases to decide when to start or pause a training run, assessing alignment, containment, and monitoring.",
+    "is_primary": true,
+    "name": "Safety cases",
+    "source_id": "openai",
+    "type": "method",
+    "url": "https://openai.com/index/openai-safety-cases-update"
+   }
+  ],
+  "name": "Safety cases",
+  "primary_urls": [
+   "https://openai.com/index/openai-safety-cases-update"
+  ],
+  "type": "method",
+  "urls": [
+   "https://openai.com/index/openai-safety-cases-update"
+  ]
+ },
  "s_04d09ef1ff72": {
   "description": "Databricks' autonomous enterprise agent that uses Unity Ontology to reason over business data.",
   "first_seen": "2026-12-18",
@@ -89,6 +121,63 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/apertus1p5"
   ]
  },
+ "s_067b592e34f1": {
+  "description": "A technique meant to stop models that learn to cheat in training from misbehaving more broadly, which Anthropic has scaled back.",
+  "first_seen": "2026-12-21",
+  "id": "s_067b592e34f1",
+  "keys": [
+   "name:inoculation prompting",
+   "url:https://alignment.anthropic.com/2025/inoculation-prompting"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Sharing our current approach to aligning Claude",
+    "article_url": "https://www.anthropic.com/research/aligning-claude",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "A technique meant to stop models that learn to cheat in training from misbehaving more broadly, which Anthropic has scaled back.",
+    "is_primary": false,
+    "name": "Inoculation prompting",
+    "source_id": "anthropic-news",
+    "type": "method",
+    "url": "https://alignment.anthropic.com/2025/inoculation-prompting/"
+   }
+  ],
+  "name": "Inoculation prompting",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://alignment.anthropic.com/2025/inoculation-prompting/"
+  ]
+ },
+ "s_076f880c204c": {
+  "description": "An ASGI web framework whose gzip compression implementation asgi-gzip tracks and imitates.",
+  "first_seen": "2026-12-22",
+  "id": "s_076f880c204c",
+  "keys": [
+   "name:starlette"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "asgi-gzip 0.4",
+    "article_url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "An ASGI web framework whose gzip compression implementation asgi-gzip tracks and imitates.",
+    "is_primary": false,
+    "name": "Starlette",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Starlette",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_09cd4779f73b": {
   "description": "A new Datasette Agent plugin that executes agent session code in a sandbox powered by Fly Sprites 2.0.",
   "first_seen": "2026-12-15",
@@ -134,6 +223,38 @@
   "urls": [
    "https://github.com/datasette/datasette-agent-sandbox-sprites",
    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+  ]
+ },
+ "s_09eec775ff48": {
+  "description": "Netflix's entity-centric platform that provides a real-time, queryable graph mirror of its Ads entities for traversal and secure access.",
+  "first_seen": "2026-12-21",
+  "id": "s_09eec775ff48",
+  "keys": [
+   "name:ads entity graph",
+   "url:https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Building a Real-Time Ads Entity Graph",
+    "article_url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "Netflix's entity-centric platform that provides a real-time, queryable graph mirror of its Ads entities for traversal and secure access.",
+    "is_primary": true,
+    "name": "Ads Entity Graph",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+   }
+  ],
+  "name": "Ads Entity Graph",
+  "primary_urls": [
+   "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
   ]
  },
  "s_0a3c3e3ac877": {
@@ -284,6 +405,36 @@
    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
   ]
  },
+ "s_0d4a0815f9be": {
+  "description": "Netflix's approach of lifting service schemas into RDF domain models that are projected into GraphQL, Avro, and graph representations.",
+  "first_seen": "2026-12-21",
+  "id": "s_0d4a0815f9be",
+  "keys": [
+   "name:unified data architecture uda",
+   "url:https://netflixtechblog.com/uda-unified-data-architecture-6a6aee261d8d"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Building a Real-Time Ads Entity Graph",
+    "article_url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "Netflix's approach of lifting service schemas into RDF domain models that are projected into GraphQL, Avro, and graph representations.",
+    "is_primary": false,
+    "name": "Unified Data Architecture (UDA)",
+    "source_id": "netflix",
+    "type": "method",
+    "url": "https://netflixtechblog.com/uda-unified-data-architecture-6a6aee261d8d"
+   }
+  ],
+  "name": "Unified Data Architecture (UDA)",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://netflixtechblog.com/uda-unified-data-architecture-6a6aee261d8d"
+  ]
+ },
  "s_0dcec7c78bb1": {
   "description": "A human brain tissue imaging dataset that Google Research's neural mapping work builds on.",
   "first_seen": "2026-11-30",
@@ -414,6 +565,37 @@
   "urls": [
    "https://huggingface.co/thinkingmachines/Inkling-2-Small",
    "https://thinkingmachines.ai/news/inkling-2-small"
+  ]
+ },
+ "s_0f950520474f": {
+  "description": "An internal Anthropic model that triggered the first 14-day waiting period due to gains in ML research and kernel writing.",
+  "first_seen": "2026-12-21",
+  "id": "s_0f950520474f",
+  "keys": [
+   "name:model 8"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Piloting a speed limit on AI self-improvement",
+    "article_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "An internal Anthropic model that triggered the first 14-day waiting period due to gains in ML research and kernel writing.",
+    "is_primary": true,
+    "name": "Model 8",
+    "source_id": "anthropic-news",
+    "type": "model",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+   }
+  ],
+  "name": "Model 8",
+  "primary_urls": [
+   "https://www.anthropic.com/news/piloting-a-speed-limit"
+  ],
+  "type": "model",
+  "urls": [
+   "https://www.anthropic.com/news/piloting-a-speed-limit"
   ]
  },
  "s_0fb28373cb81": {
@@ -555,6 +737,36 @@
    "https://openai.com/index/how-we-built-intelligent-ui"
   ]
  },
+ "s_13b75880819d": {
+  "description": "A Datasette plugin that renders JSON arrays of numbers as inline sparkline charts.",
+  "first_seen": "2026-12-25",
+  "id": "s_13b75880819d",
+  "keys": [
+   "gh:datasette/datasette-sparklines",
+   "name:datasette-sparklines"
+  ],
+  "last_seen": "2026-12-25",
+  "mentions": [
+   {
+    "article_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "article_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "category": "media",
+    "date": "2026-12-25",
+    "description": "A Datasette plugin that renders JSON arrays of numbers as inline sparkline charts.",
+    "is_primary": false,
+    "name": "datasette-sparklines",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-sparklines"
+   }
+  ],
+  "name": "datasette-sparklines",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-sparklines"
+  ]
+ },
  "s_13bb6ca4b41d": {
   "description": "ByteDance's multimodal audio-video generation model that Canva pairs with for video generation via MCP.",
   "first_seen": "2026-11-30",
@@ -608,6 +820,66 @@
   "primary_urls": [],
   "type": "model",
   "urls": []
+ },
+ "s_13ee2ab4849a": {
+  "description": "Netflix's platform for data movement and processing pipelines that feeds the graph via CDC sources and sinks.",
+  "first_seen": "2026-12-21",
+  "id": "s_13ee2ab4849a",
+  "keys": [
+   "name:data mesh",
+   "url:https://netflixtechblog.com/data-mesh-a-data-movement-and-processing-platform-netflix-1288bcab2873"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Building a Real-Time Ads Entity Graph",
+    "article_url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "Netflix's platform for data movement and processing pipelines that feeds the graph via CDC sources and sinks.",
+    "is_primary": false,
+    "name": "Data Mesh",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://netflixtechblog.com/data-mesh-a-data-movement-and-processing-platform-netflix-1288bcab2873"
+   }
+  ],
+  "name": "Data Mesh",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://netflixtechblog.com/data-mesh-a-data-movement-and-processing-platform-netflix-1288bcab2873"
+  ]
+ },
+ "s_145def9eb6f6": {
+  "description": "A new artifact type where Claude creates and refines 3D models from user instructions.",
+  "first_seen": "2026-12-21",
+  "id": "s_145def9eb6f6",
+  "keys": [
+   "name:claude 3d builds",
+   "url:https://claude.com/resources/articles/claude-3d-builds"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "article_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "A new artifact type where Claude creates and refines 3D models from user instructions.",
+    "is_primary": false,
+    "name": "Claude 3D Builds",
+    "source_id": "anthropic-news",
+    "type": "tool",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   }
+  ],
+  "name": "Claude 3D Builds",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://claude.com/resources/articles/claude-3d-builds"
+  ]
  },
  "s_14eb62254f7f": {
   "description": "A time-gated sandbox from Epochal where agents can browse the internet as it existed on a past date.",
@@ -728,6 +1000,36 @@
   "type": "tool",
   "urls": []
  },
+ "s_17ee83d3ad96": {
+  "description": "A benchmark for evaluating code review tools on how many severe and critical bugs they catch.",
+  "first_seen": "2026-12-24",
+  "id": "s_17ee83d3ad96",
+  "keys": [
+   "name:validation bench",
+   "url:https://validationbench.com"
+  ],
+  "last_seen": "2026-12-24",
+  "mentions": [
+   {
+    "article_title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "article_url": "https://latent.space/p/greptile/",
+    "category": "media",
+    "date": "2026-12-24",
+    "description": "A benchmark for evaluating code review tools on how many severe and critical bugs they catch.",
+    "is_primary": false,
+    "name": "Validation Bench",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://validationbench.com/"
+   }
+  ],
+  "name": "Validation Bench",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://validationbench.com/"
+  ]
+ },
  "s_184d13fc3941": {
   "description": "A release adding CLI commands to create and update migration files.",
   "first_seen": "2026-12-10",
@@ -759,6 +1061,33 @@
   "urls": [
    "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
   ]
+ },
+ "s_197ac7571343": {
+  "description": "A loop where the Greptile reviewer flags bugs, a coding agent pushes fixes, and the reviewer checks again.",
+  "first_seen": "2026-12-24",
+  "id": "s_197ac7571343",
+  "keys": [
+   "name:grep loop"
+  ],
+  "last_seen": "2026-12-24",
+  "mentions": [
+   {
+    "article_title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "article_url": "https://latent.space/p/greptile/",
+    "category": "media",
+    "date": "2026-12-24",
+    "description": "A loop where the Greptile reviewer flags bugs, a coding agent pushes fixes, and the reviewer checks again.",
+    "is_primary": false,
+    "name": "Grep Loop",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Grep Loop",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
  },
  "s_19e9cc481e1b": {
   "description": "Clay's coding agent, rebuilt from a tool loop onto the Pi harness and running the Clay CLI in a cloud sandbox.",
@@ -874,6 +1203,33 @@
    "https://lean-lang.org/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_1ccc4fc04cce": {
+  "description": "FlashInfer Cake FMHA attention backend selectable via --attention-backend CAKE.",
+  "first_seen": "2026-12-25",
+  "id": "s_1ccc4fc04cce",
+  "keys": [
+   "name:cake attention backend"
+  ],
+  "last_seen": "2026-12-25",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.36.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "category": "adoption",
+    "date": "2026-12-25",
+    "description": "FlashInfer Cake FMHA attention backend selectable via --attention-backend CAKE.",
+    "is_primary": false,
+    "name": "CAKE attention backend",
+    "source_id": "vllm",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "CAKE attention backend",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
  "s_1e6f510e3134": {
   "description": "The article describes two amateur astronomers using the Astra model to search public Kepler and TESS data for potential exoplanets.",
   "first_seen": "2026-11-24",
@@ -912,7 +1268,7 @@
    "name:datasette agent",
    "url:https://agent.datasette.io"
   ],
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-23",
   "mentions": [
    {
     "article_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
@@ -932,6 +1288,18 @@
     "category": "media",
     "date": "2026-12-11",
     "description": "An AI agent for Datasette that helps construct and test queries.",
+    "is_primary": false,
+    "name": "Datasette Agent",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://agent.datasette.io/"
+   },
+   {
+    "article_title": "Datasette Edit (Datasette Advent Day 23)",
+    "article_url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "An AI backend that Datasette Edit can use for exploration and cleaning operations.",
     "is_primary": false,
     "name": "Datasette Agent",
     "source_id": "simon-willison",
@@ -1126,6 +1494,33 @@
   "urls": [
    "https://github.com/harfbuzz/harfbuzz"
   ]
+ },
+ "s_2106b7af1b34": {
+  "description": "An AI avatar of a YC partner that founders can talk to on a video call, built on an open model.",
+  "first_seen": "2026-12-21",
+  "id": "s_2106b7af1b34",
+  "keys": [
+   "name:office hours simulator"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "article_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "An AI avatar of a YC partner that founders can talk to on a video call, built on an open model.",
+    "is_primary": false,
+    "name": "Office Hours Simulator",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Office Hours Simulator",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
  },
  "s_210947de083b": {
   "description": "Named sets of policy boundaries that let an agent escalate a specific CLI command to run with elevated privileges.",
@@ -1329,6 +1724,66 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_2861e3e6322b": {
+  "description": "A Datasette plugin that exports OpenTelemetry traces to JSON or Parquet files locally or in S3.",
+  "first_seen": "2026-12-22",
+  "id": "s_2861e3e6322b",
+  "keys": [
+   "gh:datasette/datasette-otel-file-exporter",
+   "name:datasette-otel-file-exporter"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "article_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "A Datasette plugin that exports OpenTelemetry traces to JSON or Parquet files locally or in S3.",
+    "is_primary": false,
+    "name": "datasette-otel-file-exporter",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-otel-file-exporter"
+   }
+  ],
+  "name": "datasette-otel-file-exporter",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-otel-file-exporter"
+  ]
+ },
+ "s_2c2ec622543e": {
+  "description": "A model routing service whose existing account can power Datasette Edit's AI features.",
+  "first_seen": "2026-12-23",
+  "id": "s_2c2ec622543e",
+  "keys": [
+   "name:openrouter",
+   "url:https://openrouter.ai"
+  ],
+  "last_seen": "2026-12-23",
+  "mentions": [
+   {
+    "article_title": "Datasette Edit (Datasette Advent Day 23)",
+    "article_url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "A model routing service whose existing account can power Datasette Edit's AI features.",
+    "is_primary": false,
+    "name": "OpenRouter",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://openrouter.ai/"
+   }
+  ],
+  "name": "OpenRouter",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://openrouter.ai/"
+  ]
  },
  "s_2d2918556069": {
   "description": "Hybrid public key encryption scheme used to encrypt requests in OHTTP.",
@@ -1638,6 +2093,33 @@
    "https://pyodide.org/"
   ]
  },
+ "s_32d735244fde": {
+  "description": "ZAYA1.5-8B-Diffusion model with single- and double-forward self-speculative decoding support.",
+  "first_seen": "2026-12-25",
+  "id": "s_32d735244fde",
+  "keys": [
+   "name:zaya1.5-8b-diffusion"
+  ],
+  "last_seen": "2026-12-25",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.36.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "category": "adoption",
+    "date": "2026-12-25",
+    "description": "ZAYA1.5-8B-Diffusion model with single- and double-forward self-speculative decoding support.",
+    "is_primary": false,
+    "name": "ZAYA1.5-8B-Diffusion",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "ZAYA1.5-8B-Diffusion",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_341fd871d868": {
   "description": "Kimi K3.1 Pro is now servable end-to-end on NVIDIA Blackwell and AMD MI355X with specialized decode and DSpark drafts.",
   "first_seen": "2026-12-08",
@@ -1719,7 +2201,7 @@
    "name:gpt-6.3 astra",
    "url:https://openai.com/index/introducing-gpt-6-3-astra"
   ],
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "mentions": [
    {
     "article_title": "Introducing GPT‑6.3 Astra",
@@ -1768,6 +2250,30 @@
     "source_id": "simon-willison",
     "type": "model",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "article_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "article_url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "category": "lab",
+    "date": "2026-12-22",
+    "description": "OpenAI model powering the updated ChatGPT for Financial Services with stronger financial reasoning.",
+    "is_primary": false,
+    "name": "GPT-6.3 Astra",
+    "source_id": "openai",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "article_url": "https://latent.space/p/openai-agentic-modes/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "OpenAI's newest model release, which introduced persistent mode for long-running agentic tasks.",
+    "is_primary": false,
+    "name": "GPT-6.3 Astra",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "GPT-6.3 Astra",
@@ -1777,7 +2283,8 @@
   "type": "model",
   "urls": [
    "https://openai.com/index/introducing-gpt-6-3-astra",
-   "https://openai.com/index/introducing-gpt-6-3-astra/"
+   "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
  "s_34e642311601": {
@@ -1809,6 +2316,33 @@
   "urls": [
    "https://en.wikipedia.org/wiki/Kingman%27s_formula?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
+ },
+ "s_36d9669d948d": {
+  "description": "An open model that powers the Office Hours Simulator and is post-trained for specific tasks.",
+  "first_seen": "2026-12-21",
+  "id": "s_36d9669d948d",
+  "keys": [
+   "name:glm"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "article_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "An open model that powers the Office Hours Simulator and is post-trained for specific tasks.",
+    "is_primary": false,
+    "name": "GLM",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GLM",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
  },
  "s_37ea35a8af05": {
   "description": "Param2Moe is BharatGen's mixture-of-experts architecture behind Param-2-17B-MoE-A2.4B, reusing the GLM-4-MoE implementation.",
@@ -1878,7 +2412,7 @@
    "name:dbshare.town",
    "url:https://dbshare.town"
   ],
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-24",
   "mentions": [
    {
     "article_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
@@ -1886,6 +2420,18 @@
     "category": "media",
     "date": "2026-12-09",
     "description": "dbshare.town is a platform by Alex Garcia for publishing SQLite database files to users' AT Protocol Personal Data Servers and sharing them via Datasette Lite.",
+    "is_primary": false,
+    "name": "dbshare.town",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://dbshare.town/"
+   },
+   {
+    "article_title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "article_url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "category": "media",
+    "date": "2026-12-24",
+    "description": "A service for publishing SQLite databases over the AT Protocol and opening them in Datasette Lite.",
     "is_primary": false,
     "name": "dbshare.town",
     "source_id": "simon-willison",
@@ -2017,6 +2563,68 @@
    "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
   ]
  },
+ "s_3cd1213c919b": {
+  "description": "Anthropic's approach to training models to behave safely across pretraining, supervised fine-tuning, and reinforcement learning.",
+  "first_seen": "2026-12-21",
+  "id": "s_3cd1213c919b",
+  "keys": [
+   "name:alignment training pipeline",
+   "url:https://anthropic.com/research/aligning-claude"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Sharing our current approach to aligning Claude",
+    "article_url": "https://www.anthropic.com/research/aligning-claude",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "Anthropic's approach to training models to behave safely across pretraining, supervised fine-tuning, and reinforcement learning.",
+    "is_primary": true,
+    "name": "Alignment training pipeline",
+    "source_id": "anthropic-news",
+    "type": "method",
+    "url": "https://www.anthropic.com/research/aligning-claude"
+   }
+  ],
+  "name": "Alignment training pipeline",
+  "primary_urls": [
+   "https://www.anthropic.com/research/aligning-claude"
+  ],
+  "type": "method",
+  "urls": [
+   "https://www.anthropic.com/research/aligning-claude"
+  ]
+ },
+ "s_3d7fae65af9e": {
+  "description": "A project file convention for giving coding agents guidance and guardrails.",
+  "first_seen": "2026-12-23",
+  "id": "s_3d7fae65af9e",
+  "keys": [
+   "name:agents.md",
+   "url:https://agents.md"
+  ],
+  "last_seen": "2026-12-23",
+  "mentions": [
+   {
+    "article_title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "article_url": "https://latent.space/p/openai-agentic-modes/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "A project file convention for giving coding agents guidance and guardrails.",
+    "is_primary": false,
+    "name": "AGENTS.md",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://agents.md/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "AGENTS.md",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://agents.md/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
  "s_3d879a30196e": {
   "description": "Standard inference protocol that Netflix's unified inference service uses.",
   "first_seen": "2026-12-11",
@@ -2043,6 +2651,36 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_3ddf5872c5bd": {
+  "description": "The graph database that stores the Ads Entity Graph as a labeled property graph.",
+  "first_seen": "2026-12-21",
+  "id": "s_3ddf5872c5bd",
+  "keys": [
+   "name:amazon neptune",
+   "url:https://aws.amazon.com/neptune"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Building a Real-Time Ads Entity Graph",
+    "article_url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "The graph database that stores the Ads Entity Graph as a labeled property graph.",
+    "is_primary": false,
+    "name": "Amazon Neptune",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://aws.amazon.com/neptune/"
+   }
+  ],
+  "name": "Amazon Neptune",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://aws.amazon.com/neptune/"
+  ]
  },
  "s_3e09161b8742": {
   "description": "Opt-in C++ implementation of FakeTensor that speeds up the tracing work behind torch.compile and torch.export.",
@@ -2253,6 +2891,36 @@
   "type": "tool",
   "urls": [
    "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_41e6e39db550": {
+  "description": "Greptile's sixth release of its AI code review product, which reports a 69.8% catch rate on severe and critical bugs in Validation Bench.",
+  "first_seen": "2026-12-24",
+  "id": "s_41e6e39db550",
+  "keys": [
+   "name:greptile v6",
+   "url:https://greptile.com/blog/greptile-v6"
+  ],
+  "last_seen": "2026-12-24",
+  "mentions": [
+   {
+    "article_title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "article_url": "https://latent.space/p/greptile/",
+    "category": "media",
+    "date": "2026-12-24",
+    "description": "Greptile's sixth release of its AI code review product, which reports a 69.8% catch rate on severe and critical bugs in Validation Bench.",
+    "is_primary": false,
+    "name": "Greptile v6",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://www.greptile.com/blog/greptile-v6"
+   }
+  ],
+  "name": "Greptile v6",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.greptile.com/blog/greptile-v6"
   ]
  },
  "s_41f93c9163b3": {
@@ -2665,6 +3333,74 @@
    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
   ]
  },
+ "s_4a8e97a1e2a8": {
+  "description": "Anthropic's updated Sonnet model with greatly improved intelligence, more dependable high-volume work, and new default status on the Free plan.",
+  "first_seen": "2026-12-21",
+  "id": "s_4a8e97a1e2a8",
+  "keys": [
+   "name:claude sonnet 5.6",
+   "name:claude-sonnet-5.6"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "article_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "Anthropic's updated Sonnet model with greatly improved intelligence, more dependable high-volume work, and new default status on the Free plan.",
+    "is_primary": true,
+    "name": "Claude Sonnet 5.6",
+    "source_id": "anthropic-news",
+    "type": "model",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "article_title": "Quoting Artificial Analysis",
+    "article_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "An Anthropic model released alongside Opus 5.6.",
+    "is_primary": false,
+    "name": "Claude Sonnet 5.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "article_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "Anthropic's new Sonnet-tier model, now the free tier in the consumer Claude product.",
+    "is_primary": false,
+    "name": "Claude Sonnet 5.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "article_title": "llm-anthropic 0.32",
+    "article_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "An Anthropic model newly supported by the llm-anthropic plugin.",
+    "is_primary": false,
+    "name": "claude-sonnet-5.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Claude Sonnet 5.6",
+  "primary_urls": [
+   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ],
+  "type": "model",
+  "urls": [
+   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ]
+ },
  "s_4b913d5b868a": {
   "description": "PyTorch attention mechanism that gains support for out-of-tree accelerators in this release.",
   "first_seen": "2026-12-17",
@@ -2736,6 +3472,35 @@
   "urls": [
    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
    "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+  ]
+ },
+ "s_4c83acef173b": {
+  "description": "A NIST-standardized post-quantum digital signature algorithm that Meta uses in reviewed hybrid implementations.",
+  "first_seen": "2026-12-21",
+  "id": "s_4c83acef173b",
+  "keys": [
+   "name:ml-dsa"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "article_url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "A NIST-standardized post-quantum digital signature algorithm that Meta uses in reviewed hybrid implementations.",
+    "is_primary": false,
+    "name": "ML-DSA",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+   }
+  ],
+  "name": "ML-DSA",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://csrc.nist.gov/projects/post-quantum-cryptography"
   ]
  },
  "s_4ce80d573b78": {
@@ -2969,11 +3734,12 @@
   "id": "s_551d611435b3",
   "keys": [
    "name:amazon ergo",
+   "name:amazon-fmr ergo",
    "name:ergo",
    "url:https://aboutamazon.com/amazon-ergo",
    "url:https://huggingface.co/Amazon-FMR/Ergo"
   ],
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-25",
   "mentions": [
    {
     "article_title": "huggingface/transformers v5.25.0: Release v5.25.0",
@@ -2998,6 +3764,18 @@
     "source_id": "interconnects",
     "type": "model",
     "url": "https://www.aboutamazon.com/amazon-ergo"
+   },
+   {
+    "article_title": "vllm-project/vllm v0.36.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "category": "adoption",
+    "date": "2026-12-25",
+    "description": "Amazon-FMR Ergo model support on NVIDIA and AMD MI350X/MI355X with specialized decode kernels.",
+    "is_primary": false,
+    "name": "Amazon-FMR Ergo",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
    }
   ],
   "name": "Ergo",
@@ -3461,6 +4239,65 @@
    "https://github.com/containers/bubblewrap"
   ]
  },
+ "s_60c8f172bb96": {
+  "description": "A non-lattice key-establishment scheme selected by NIST for ongoing standardization, which Meta is considering for migration.",
+  "first_seen": "2026-12-21",
+  "id": "s_60c8f172bb96",
+  "keys": [
+   "name:hqc"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "article_url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "A non-lattice key-establishment scheme selected by NIST for ongoing standardization, which Meta is considering for migration.",
+    "is_primary": false,
+    "name": "HQC",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+   }
+  ],
+  "name": "HQC",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://csrc.nist.gov/projects/post-quantum-cryptography"
+  ]
+ },
+ "s_6161e5e2e691": {
+  "description": "A Datasette plugin for viewing OpenTelemetry traces locally while debugging.",
+  "first_seen": "2026-12-22",
+  "id": "s_6161e5e2e691",
+  "keys": [
+   "gh:datasette/datasette-otel-viewer",
+   "name:datasette-otel-viewer"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "article_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "A Datasette plugin for viewing OpenTelemetry traces locally while debugging.",
+    "is_primary": false,
+    "name": "datasette-otel-viewer",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-otel-viewer"
+   }
+  ],
+  "name": "datasette-otel-viewer",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-otel-viewer"
+  ]
+ },
  "s_62c6a640730b": {
   "description": "Liquid AI's LFM3-Omni model is added to vLLM.",
   "first_seen": "2026-12-08",
@@ -3857,6 +4694,33 @@
   "type": "model",
   "urls": []
  },
+ "s_68c87011b595": {
+  "description": "A general-knowledge benchmark used to check that the recommendation model retained ordinary language capabilities.",
+  "first_seen": "2026-12-19",
+  "id": "s_68c87011b595",
+  "keys": [
+   "name:mmlu"
+  ],
+  "last_seen": "2026-12-19",
+  "mentions": [
+   {
+    "article_title": "Generative Recommendation at Netflix with Semantic IDs",
+    "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-19",
+    "description": "A general-knowledge benchmark used to check that the recommendation model retained ordinary language capabilities.",
+    "is_primary": false,
+    "name": "MMLU",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "MMLU",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_696e69e71381": {
   "description": "A Mac app that lets ChatGPT see and operate the user's screen in real time under typed or voice guidance.",
   "first_seen": "2026-12-14",
@@ -3865,7 +4729,7 @@
    "name:skydive",
    "url:https://openai.com/index/meet-skydive"
   ],
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-23",
   "mentions": [
    {
     "article_title": "Meet Skydive",
@@ -3878,6 +4742,18 @@
     "source_id": "openai",
     "type": "tool",
     "url": "https://openai.com/index/meet-skydive"
+   },
+   {
+    "article_title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "article_url": "https://latent.space/p/openai-agentic-modes/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "A voice-first, faster computer-use product that streams desktop video and audio instead of screenshots.",
+    "is_primary": false,
+    "name": "Skydive",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://openai.com/index/meet-skydive/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "Skydive",
@@ -3886,7 +4762,38 @@
   ],
   "type": "tool",
   "urls": [
-   "https://openai.com/index/meet-skydive"
+   "https://openai.com/index/meet-skydive",
+   "https://openai.com/index/meet-skydive/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_69a574270ad3": {
+  "description": "A browser-based tool for creating, modifying and cleaning SQLite files with optional AI-assisted operations.",
+  "first_seen": "2026-12-23",
+  "id": "s_69a574270ad3",
+  "keys": [
+   "name:datasette edit",
+   "url:https://edit.datasette.io"
+  ],
+  "last_seen": "2026-12-23",
+  "mentions": [
+   {
+    "article_title": "Datasette Edit (Datasette Advent Day 23)",
+    "article_url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "A browser-based tool for creating, modifying and cleaning SQLite files with optional AI-assisted operations.",
+    "is_primary": false,
+    "name": "Datasette Edit",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://edit.datasette.io/"
+   }
+  ],
+  "name": "Datasette Edit",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://edit.datasette.io/"
   ]
  },
  "s_69dacd28ea27": {
@@ -4365,6 +5272,38 @@
   "type": "model",
   "urls": []
  },
+ "s_7435b1bdab79": {
+  "description": "A library that mirrors Starlette's gzip compression support, released as version 0.4 with threaded compression for large responses.",
+  "first_seen": "2026-12-22",
+  "id": "s_7435b1bdab79",
+  "keys": [
+   "name:asgi-gzip",
+   "url:https://simonwillison.net/2026/Dec/22/asgi-gzip"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "asgi-gzip 0.4",
+    "article_url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "A library that mirrors Starlette's gzip compression support, released as version 0.4 with threaded compression for large responses.",
+    "is_primary": true,
+    "name": "asgi-gzip",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
+   }
+  ],
+  "name": "asgi-gzip",
+  "primary_urls": [
+   "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
+  ]
+ },
  "s_744b2fcd144c": {
   "description": "PI0.5 is Physical Intelligence's vision-language-action robot model that discretizes robot state into the prompt and uses adaptive RMS norms for flow-matching action prediction.",
   "first_seen": "2026-12-01",
@@ -4456,6 +5395,36 @@
   "type": "model",
   "urls": [
    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  ]
+ },
+ "s_74845a462d36": {
+  "description": "A Datasette plugin that sends OpenTelemetry traces to OTLP endpoints.",
+  "first_seen": "2026-12-22",
+  "id": "s_74845a462d36",
+  "keys": [
+   "gh:datasette/datasette-otel-otlp-exporter",
+   "name:datasette-otel-otlp-exporter"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "article_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "A Datasette plugin that sends OpenTelemetry traces to OTLP endpoints.",
+    "is_primary": false,
+    "name": "datasette-otel-otlp-exporter",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-otel-otlp-exporter"
+   }
+  ],
+  "name": "datasette-otel-otlp-exporter",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-otel-otlp-exporter"
   ]
  },
  "s_74ff83828414": {
@@ -4707,6 +5676,33 @@
    "https://github.com/huggingface/transformers/pull/47611"
   ]
  },
+ "s_78749368fb3a": {
+  "description": "A Codex and Responses API mode that lets a single task run autonomously for hours by spanning the work into one long turn.",
+  "first_seen": "2026-12-23",
+  "id": "s_78749368fb3a",
+  "keys": [
+   "name:persistent mode"
+  ],
+  "last_seen": "2026-12-23",
+  "mentions": [
+   {
+    "article_title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "article_url": "https://latent.space/p/openai-agentic-modes/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "A Codex and Responses API mode that lets a single task run autonomously for hours by spanning the work into one long turn.",
+    "is_primary": false,
+    "name": "Persistent mode",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Persistent mode",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
  "s_7b6e80629e02": {
   "description": "Meesho built its code review system with the Codex SDK to auto-clear low-risk pull requests and flag risky ones.",
   "first_seen": "2026-12-15",
@@ -4801,10 +5797,11 @@
   "first_seen": "2026-12-04",
   "id": "s_7d6c01c0d037",
   "keys": [
+   "name:artificial analysis intelligence index",
    "name:intelligence index v5",
    "url:https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5"
   ],
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-21",
   "mentions": [
    {
     "article_title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
@@ -4817,6 +5814,18 @@
     "source_id": "latent-space",
     "type": "tool",
     "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5"
+   },
+   {
+    "article_title": "Quoting Artificial Analysis",
+    "article_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "A benchmark index that scores models on overall intelligence and cost per task.",
+    "is_primary": false,
+    "name": "Artificial Analysis Intelligence Index",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "Intelligence Index v5",
@@ -5095,7 +6104,7 @@
   "urls": []
  },
  "s_84a280aab53f": {
-  "description": "Browser-based version of Datasette running on Pyodide where the plugins can be tried out.",
+  "description": "Datasette running in the browser via WebAssembly and Pyodide, which Datasette Edit evolved from.",
   "first_seen": "2026-12-04",
   "id": "s_84a280aab53f",
   "keys": [
@@ -5103,7 +6112,7 @@
    "url:https://lite.datasette.io",
    "url:https://lite.datasette.io?install=datasette-open-data-search&root=1&data=1"
   ],
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-23",
   "mentions": [
    {
     "article_title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
@@ -5128,6 +6137,18 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://lite.datasette.io/?install=datasette-open-data-search&root=1&data=1"
+   },
+   {
+    "article_title": "Datasette Edit (Datasette Advent Day 23)",
+    "article_url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "Datasette running in the browser via WebAssembly and Pyodide, which Datasette Edit evolved from.",
+    "is_primary": false,
+    "name": "Datasette Lite",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://lite.datasette.io/"
    }
   ],
   "name": "Datasette Lite",
@@ -5205,6 +6226,36 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/liquid_codec"
+  ]
+ },
+ "s_87bbc6da973b": {
+  "description": "The graph traversal language used to query the Ads Entity Graph in Neptune.",
+  "first_seen": "2026-12-21",
+  "id": "s_87bbc6da973b",
+  "keys": [
+   "name:gremlin",
+   "url:https://tinkerpop.apache.org/gremlin.html"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Building a Real-Time Ads Entity Graph",
+    "article_url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "The graph traversal language used to query the Ads Entity Graph in Neptune.",
+    "is_primary": false,
+    "name": "Gremlin",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://tinkerpop.apache.org/gremlin.html"
+   }
+  ],
+  "name": "Gremlin",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://tinkerpop.apache.org/gremlin.html"
   ]
  },
  "s_87c576d58d8c": {
@@ -5427,6 +6478,33 @@
   "type": "model",
   "urls": []
  },
+ "s_8ff022403f0c": {
+  "description": "A model built for fast computer use that powers Skydive.",
+  "first_seen": "2026-12-23",
+  "id": "s_8ff022403f0c",
+  "keys": [
+   "name:gpt-6.1 terra"
+  ],
+  "last_seen": "2026-12-23",
+  "mentions": [
+   {
+    "article_title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "article_url": "https://latent.space/p/openai-agentic-modes/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "A model built for fast computer use that powers Skydive.",
+    "is_primary": false,
+    "name": "GPT-6.1 Terra",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GPT-6.1 Terra",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_913947ee1231": {
   "description": "A point-in-time web search API from Parallel that returns search and extract results from a past date.",
   "first_seen": "2026-12-08",
@@ -5600,6 +6678,38 @@
   "primary_urls": [],
   "type": "tool",
   "urls": []
+ },
+ "s_9856c817b017": {
+  "description": "Learned multi-token codes derived from title content that let an LLM recommend titles, including new ones without viewing history.",
+  "first_seen": "2026-12-19",
+  "id": "s_9856c817b017",
+  "keys": [
+   "name:semantic ids",
+   "url:https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4"
+  ],
+  "last_seen": "2026-12-19",
+  "mentions": [
+   {
+    "article_title": "Generative Recommendation at Netflix with Semantic IDs",
+    "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-19",
+    "description": "Learned multi-token codes derived from title content that let an LLM recommend titles, including new ones without viewing history.",
+    "is_primary": true,
+    "name": "Semantic IDs",
+    "source_id": "netflix",
+    "type": "method",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
+   }
+  ],
+  "name": "Semantic IDs",
+  "primary_urls": [
+   "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
+  ],
+  "type": "method",
+  "urls": [
+   "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
+  ]
  },
  "s_9ba3175a4255": {
   "description": "A telemetry collector that tails the on-host capture file and exports records to DataMesh.",
@@ -5908,6 +7018,33 @@
    "https://www.anthropic.com/aug-2026-risk-report"
   ]
  },
+ "s_9ff43de343c9": {
+  "description": "An open-weight 8-billion-parameter LLM used as the backbone for the semantic ID recommendation experiments.",
+  "first_seen": "2026-12-19",
+  "id": "s_9ff43de343c9",
+  "keys": [
+   "name:qwen3-8b"
+  ],
+  "last_seen": "2026-12-19",
+  "mentions": [
+   {
+    "article_title": "Generative Recommendation at Netflix with Semantic IDs",
+    "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-19",
+    "description": "An open-weight 8-billion-parameter LLM used as the backbone for the semantic ID recommendation experiments.",
+    "is_primary": false,
+    "name": "Qwen3-8B",
+    "source_id": "netflix",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Qwen3-8B",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_a033e6271fd0": {
   "description": "Z.ai's model that is their first to use a looped transformer architecture, not yet released as open weights.",
   "first_seen": "2026-11-23",
@@ -6011,6 +7148,36 @@
    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
   ]
  },
+ "s_a16085027ba6": {
+  "description": "A template used to scaffold new Datasette plugins with a standard project structure.",
+  "first_seen": "2026-12-25",
+  "id": "s_a16085027ba6",
+  "keys": [
+   "gh:simonw/datasette-plugin",
+   "name:datasette-plugin cookiecutter template"
+  ],
+  "last_seen": "2026-12-25",
+  "mentions": [
+   {
+    "article_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "article_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "category": "media",
+    "date": "2026-12-25",
+    "description": "A template used to scaffold new Datasette plugins with a standard project structure.",
+    "is_primary": false,
+    "name": "datasette-plugin cookiecutter template",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/simonw/datasette-plugin"
+   }
+  ],
+  "name": "datasette-plugin cookiecutter template",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/simonw/datasette-plugin"
+  ]
+ },
  "s_a2ce994bfcc5": {
   "description": "A first release of a Datasette plugin for managing a llama-server subprocess and installing Hugging Face models.",
   "first_seen": "2026-12-09",
@@ -6090,6 +7257,38 @@
    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
   ]
  },
+ "s_a5663755e47b": {
+  "description": "An updated ChatGPT product for finance with improved financial search, company screening tools, and expanded financial data.",
+  "first_seen": "2026-12-22",
+  "id": "s_a5663755e47b",
+  "keys": [
+   "name:chatgpt for financial services",
+   "url:https://openai.com/index/chatgpt-financial-services-updates"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "article_url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "category": "lab",
+    "date": "2026-12-22",
+    "description": "An updated ChatGPT product for finance with improved financial search, company screening tools, and expanded financial data.",
+    "is_primary": true,
+    "name": "ChatGPT for Financial Services",
+    "source_id": "openai",
+    "type": "tool",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates"
+   }
+  ],
+  "name": "ChatGPT for Financial Services",
+  "primary_urls": [
+   "https://openai.com/index/chatgpt-financial-services-updates"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://openai.com/index/chatgpt-financial-services-updates"
+  ]
+ },
  "s_a81721996d20": {
   "description": "A model that adds full-duplex video to ChatGPT and the OpenAI API, letting it see shared video while listening and responding in real time.",
   "first_seen": "2026-12-18",
@@ -6130,7 +7329,7 @@
    "name:at protocol",
    "url:https://atproto.com"
   ],
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-24",
   "mentions": [
    {
     "article_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
@@ -6155,13 +7354,26 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": null
+   },
+   {
+    "article_title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "article_url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "category": "media",
+    "date": "2026-12-24",
+    "description": "The decentralized protocol behind Bluesky that dbshare.town uses to host shared database files.",
+    "is_primary": false,
+    "name": "AT Protocol",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://atproto.com/"
    }
   ],
   "name": "AT Protocol",
   "primary_urls": [],
   "type": "tool",
   "urls": [
-   "https://atproto.com"
+   "https://atproto.com",
+   "https://atproto.com/"
   ]
  },
  "s_a9056cc16a47": {
@@ -6288,6 +7500,48 @@
    "https://simonwillison.net/2026/Nov/30/week-progress/"
   ]
  },
+ "s_abaae6bd0467": {
+  "description": "An OpenAI model that physicists used to model an accelerating universe and to move closer to simulating the Standard Model in real time.",
+  "first_seen": "2026-12-21",
+  "id": "s_abaae6bd0467",
+  "keys": [
+   "name:gpt-ada",
+   "url:https://openai.com/index/gpt-ada-physics"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "article_url": "https://openai.com/index/gpt-ada-physics",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "An OpenAI model that physicists used to model an accelerating universe and to move closer to simulating the Standard Model in real time.",
+    "is_primary": false,
+    "name": "GPT-Ada",
+    "source_id": "openai",
+    "type": "model",
+    "url": "https://openai.com/index/gpt-ada-physics"
+   },
+   {
+    "article_title": "The next generation of game development",
+    "article_url": "https://openai.com/index/next-generation-game-development",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "An OpenAI model that was used to build two games in two weeks, including the adapted CRITTERZ and Bite Size Town.",
+    "is_primary": false,
+    "name": "GPT-Ada",
+    "source_id": "openai",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GPT-Ada",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://openai.com/index/gpt-ada-physics"
+  ]
+ },
  "s_abca8e0f6532": {
   "description": "A Conformer encoder-decoder speech recognition model from Cohere, available in 2.15B and 0.45B nano sizes, transcribing 14 languages with word-level timestamps.",
   "first_seen": "2026-12-07",
@@ -6389,6 +7643,45 @@
   "name": "Gemma 3n per-layer embeddings",
   "primary_urls": [],
   "type": "method",
+  "urls": []
+ },
+ "s_af2669eb7a54": {
+  "description": "YC's private software platform that founders use to run sales, marketing, fundraising, hiring and legal work.",
+  "first_seen": "2026-12-21",
+  "id": "s_af2669eb7a54",
+  "keys": [
+   "name:bookface"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "article_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "YC's private software platform that founders use to run sales, marketing, fundraising, hiring and legal work.",
+    "is_primary": false,
+    "name": "Bookface",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+    "article_url": "https://latent.space/p/yc-ai/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "YC's private software platform that has evolved into a suite of tools for founders.",
+    "is_primary": false,
+    "name": "Bookface",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Bookface",
+  "primary_urls": [],
+  "type": "tool",
   "urls": []
  },
  "s_af89da605bb9": {
@@ -6552,6 +7845,33 @@
    "https://xyangzhou.github.io/WorldLeague/"
   ]
  },
+ "s_b1c2503c596b": {
+  "description": "Native FP8-KV attention on Hopper SM90 implemented via FlashAttention 4.",
+  "first_seen": "2026-12-25",
+  "id": "s_b1c2503c596b",
+  "keys": [
+   "name:flashattention 4"
+  ],
+  "last_seen": "2026-12-25",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.36.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "category": "adoption",
+    "date": "2026-12-25",
+    "description": "Native FP8-KV attention on Hopper SM90 implemented via FlashAttention 4.",
+    "is_primary": false,
+    "name": "FlashAttention 4",
+    "source_id": "vllm",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "FlashAttention 4",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_b25aa071bc95": {
   "description": "The MCP protocol through which Canva exposes its AI products to AI assistants, now generally available.",
   "first_seen": "2026-11-30",
@@ -6659,7 +7979,7 @@
    "name:qwen4 moe",
    "url:https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe"
   ],
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-25",
   "mentions": [
    {
     "article_title": "huggingface/transformers v5.26.0: Release v5.26.0",
@@ -6672,6 +7992,18 @@
     "source_id": "transformers",
     "type": "model",
     "url": "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe"
+   },
+   {
+    "article_title": "vllm-project/vllm v0.36.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "category": "adoption",
+    "date": "2026-12-25",
+    "description": "Qwen4 mixture-of-experts models added to vLLM across CUDA, XPU and ROCm with NVFP4 and DGX Spark presets.",
+    "is_primary": false,
+    "name": "Qwen4 MoE",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
    }
   ],
   "name": "Qwen4 MoE",
@@ -6679,6 +8011,36 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe"
+  ]
+ },
+ "s_b43266fcb398": {
+  "description": "Behavioral tests such as replaying real internal traffic and using another model to elicit misaligned behavior in a target model.",
+  "first_seen": "2026-12-21",
+  "id": "s_b43266fcb398",
+  "keys": [
+   "name:alignment evaluations",
+   "url:https://alignment.anthropic.com/training/evaluations"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Sharing our current approach to aligning Claude",
+    "article_url": "https://www.anthropic.com/research/aligning-claude",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "Behavioral tests such as replaying real internal traffic and using another model to elicit misaligned behavior in a target model.",
+    "is_primary": false,
+    "name": "Alignment evaluations",
+    "source_id": "anthropic-news",
+    "type": "method",
+    "url": "https://alignment.anthropic.com/training/evaluations/"
+   }
+  ],
+  "name": "Alignment evaluations",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://alignment.anthropic.com/training/evaluations/"
   ]
  },
  "s_b4dbc99053b1": {
@@ -6712,6 +8074,33 @@
   "urls": [
    "https://openai.com/index/market-beyond-your-means"
   ]
+ },
+ "s_b5fd9d4fd2d5": {
+  "description": "An approach that predicts all semantic ID tokens in parallel using separate output layers, compared against autoregressive generation.",
+  "first_seen": "2026-12-19",
+  "id": "s_b5fd9d4fd2d5",
+  "keys": [
+   "name:multi-token prediction"
+  ],
+  "last_seen": "2026-12-19",
+  "mentions": [
+   {
+    "article_title": "Generative Recommendation at Netflix with Semantic IDs",
+    "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-19",
+    "description": "An approach that predicts all semantic ID tokens in parallel using separate output layers, compared against autoregressive generation.",
+    "is_primary": false,
+    "name": "Multi-token prediction",
+    "source_id": "netflix",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Multi-token prediction",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
  },
  "s_b65fd1431f75": {
   "description": "Measurement technique that compares exposed treatment members to control members who would have been exposed, implemented by Netflix in the live auction.",
@@ -6934,6 +8323,35 @@
    "https://simonwillison.net/2026/Apr/7/project-glasswing/"
   ]
  },
+ "s_bb984e81bf3b": {
+  "description": "A standardized hash-based signature scheme that Meta is considering for migration.",
+  "first_seen": "2026-12-21",
+  "id": "s_bb984e81bf3b",
+  "keys": [
+   "name:slh-dsa"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "article_url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "A standardized hash-based signature scheme that Meta is considering for migration.",
+    "is_primary": false,
+    "name": "SLH-DSA",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+   }
+  ],
+  "name": "SLH-DSA",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://csrc.nist.gov/projects/post-quantum-cryptography"
+  ]
+ },
  "s_bbb94dfe2fb4": {
   "description": "Earshot is a browser-based real-time speech-to-text app that runs a 4-bit quantized ONNX version of Cohere Transcribe 2 Nano via WebAssembly.",
   "first_seen": "2026-12-08",
@@ -7066,6 +8484,36 @@
   "type": "paper",
   "urls": [
    "https://www.anthropic.com/news/risk-report-updates"
+  ]
+ },
+ "s_be5dcb6f3df9": {
+  "description": "Netflix's GraphQL framework that each team uses to expose its service data through the federated gateway.",
+  "first_seen": "2026-12-21",
+  "id": "s_be5dcb6f3df9",
+  "keys": [
+   "name:domain graph service dgs",
+   "url:https://netflix.github.io/dgs"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Building a Real-Time Ads Entity Graph",
+    "article_url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "Netflix's GraphQL framework that each team uses to expose its service data through the federated gateway.",
+    "is_primary": false,
+    "name": "Domain Graph Service (DGS)",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://netflix.github.io/dgs/"
+   }
+  ],
+  "name": "Domain Graph Service (DGS)",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://netflix.github.io/dgs/"
   ]
  },
  "s_bfdf0864aff9": {
@@ -7288,6 +8736,37 @@
    "https://www.envoyproxy.io/"
   ]
  },
+ "s_c383df09dc5a": {
+  "description": "A pilot policy that pauses use of a new frontier model for capabilities research for 14 days while allowing safety work, to keep humans in the loop on recursive self-improvement.",
+  "first_seen": "2026-12-21",
+  "id": "s_c383df09dc5a",
+  "keys": [
+   "name:14-day waiting period policy"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Piloting a speed limit on AI self-improvement",
+    "article_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "A pilot policy that pauses use of a new frontier model for capabilities research for 14 days while allowing safety work, to keep humans in the loop on recursive self-improvement.",
+    "is_primary": true,
+    "name": "14-day waiting period policy",
+    "source_id": "anthropic-news",
+    "type": "method",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+   }
+  ],
+  "name": "14-day waiting period policy",
+  "primary_urls": [
+   "https://www.anthropic.com/news/piloting-a-speed-limit"
+  ],
+  "type": "method",
+  "urls": [
+   "https://www.anthropic.com/news/piloting-a-speed-limit"
+  ]
+ },
  "s_c3e14d3e5ae7": {
   "description": "Molmo3 is an Ai2 family of open vision-language models focused on spatial, 3D understanding, pointing, and grounding across images and videos.",
   "first_seen": "2026-12-04",
@@ -7296,7 +8775,7 @@
    "name:molmo3",
    "url:https://allenai.org/papers/molmo3"
   ],
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-25",
   "mentions": [
    {
     "article_title": "huggingface/transformers v5.26.0: Release v5.26.0",
@@ -7309,6 +8788,18 @@
     "source_id": "transformers",
     "type": "model",
     "url": "https://allenai.org/papers/molmo3"
+   },
+   {
+    "article_title": "vllm-project/vllm v0.36.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "category": "adoption",
+    "date": "2026-12-25",
+    "description": "Molmo3 multimodal model support added in this release.",
+    "is_primary": false,
+    "name": "Molmo3",
+    "source_id": "vllm",
+    "type": "model",
+    "url": null
    }
   ],
   "name": "Molmo3",
@@ -7345,6 +8836,33 @@
   "type": "model",
   "urls": []
  },
+ "s_c46a89288ebd": {
+  "description": "A transcription tool used to generate the video transcript pages on datasette.io.",
+  "first_seen": "2026-12-19",
+  "id": "s_c46a89288ebd",
+  "keys": [
+   "name:macwhisper"
+  ],
+  "last_seen": "2026-12-19",
+  "mentions": [
+   {
+    "article_title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "article_url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "category": "media",
+    "date": "2026-12-19",
+    "description": "A transcription tool used to generate the video transcript pages on datasette.io.",
+    "is_primary": false,
+    "name": "MacWhisper",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "MacWhisper",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_c497175d9a1d": {
   "description": "A new MIT-licensed 550B parameter MoE model from DeepSeek that improves moderately across key benchmarks.",
   "first_seen": "2026-12-14",
@@ -7373,6 +8891,68 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  ]
+ },
+ "s_c49c6edf37b0": {
+  "description": "OpenAI's cybersecurity model for vulnerability research and binary reverse engineering, offered with early access through Daybreak Red.",
+  "first_seen": "2026-12-21",
+  "id": "s_c49c6edf37b0",
+  "keys": [
+   "name:gpt-6.2 cyber",
+   "url:https://openai.com/index/introducing-gpt-6-2-cyber"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "article_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "OpenAI's cybersecurity model for vulnerability research and binary reverse engineering, offered with early access through Daybreak Red.",
+    "is_primary": true,
+    "name": "GPT-6.2 Cyber",
+    "source_id": "openai",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+   }
+  ],
+  "name": "GPT-6.2 Cyber",
+  "primary_urls": [
+   "https://openai.com/index/introducing-gpt-6-2-cyber"
+  ],
+  "type": "model",
+  "urls": [
+   "https://openai.com/index/introducing-gpt-6-2-cyber"
+  ]
+ },
+ "s_c637f22a1e41": {
+  "description": "A Datasette plugin that adds file storage and management, storing files in BLOB tables, on the filesystem, or in object storage.",
+  "first_seen": "2026-12-21",
+  "id": "s_c637f22a1e41",
+  "keys": [
+   "gh:datasette/datasette-files",
+   "name:datasette-files"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Datasette Files (Datasette Advent Day 21)",
+    "article_url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "A Datasette plugin that adds file storage and management, storing files in BLOB tables, on the filesystem, or in object storage.",
+    "is_primary": false,
+    "name": "datasette-files",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-files"
+   }
+  ],
+  "name": "datasette-files",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/datasette/datasette-files"
   ]
  },
  "s_c6a40c6c60a8": {
@@ -7747,6 +9327,36 @@
    "https://huggingface.co/Qwen/Qwen3.5-4B"
   ]
  },
+ "s_d4368523be9e": {
+  "description": "Report of the prerelease safety and alignment tests for the two new models.",
+  "first_seen": "2026-12-21",
+  "id": "s_d4368523be9e",
+  "keys": [
+   "name:claude opus 5.6 and sonnet 5.6 system card",
+   "url:https://anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "article_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "Report of the prerelease safety and alignment tests for the two new models.",
+    "is_primary": false,
+    "name": "Claude Opus 5.6 and Sonnet 5.6 System Card",
+    "source_id": "anthropic-news",
+    "type": "paper",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+   }
+  ],
+  "name": "Claude Opus 5.6 and Sonnet 5.6 System Card",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+  ]
+ },
  "s_d48ba096e212": {
   "description": "Ollive AI uses the Decisions API to flag potential agent policy violations as part of an AI liability insurance layer.",
   "first_seen": "2026-12-01",
@@ -7884,6 +9494,36 @@
   "type": "paper",
   "urls": [
    "https://arxiv.org/abs/2611.08834"
+  ]
+ },
+ "s_d5979c313be0": {
+  "description": "An architectural pattern in which data is pre-rendered into static pages, used to build datasette.io.",
+  "first_seen": "2026-12-19",
+  "id": "s_d5979c313be0",
+  "keys": [
+   "name:baked data",
+   "url:https://simonwillison.net/2021/Jul/28/baked-data"
+  ],
+  "last_seen": "2026-12-19",
+  "mentions": [
+   {
+    "article_title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "article_url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "category": "media",
+    "date": "2026-12-19",
+    "description": "An architectural pattern in which data is pre-rendered into static pages, used to build datasette.io.",
+    "is_primary": false,
+    "name": "Baked Data",
+    "source_id": "simon-willison",
+    "type": "method",
+    "url": "https://simonwillison.net/2021/Jul/28/baked-data/"
+   }
+  ],
+  "name": "Baked Data",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://simonwillison.net/2021/Jul/28/baked-data/"
   ]
  },
  "s_d6024f803841": {
@@ -8035,6 +9675,65 @@
   "type": "tool",
   "urls": [
    "https://arxiv.org/abs/2611.23398"
+  ]
+ },
+ "s_d977e19147f4": {
+  "description": "A NIST-standardized post-quantum key-establishment algorithm that Meta uses in reviewed hybrid implementations.",
+  "first_seen": "2026-12-21",
+  "id": "s_d977e19147f4",
+  "keys": [
+   "name:ml-kem"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "article_url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "category": "industry",
+    "date": "2026-12-21",
+    "description": "A NIST-standardized post-quantum key-establishment algorithm that Meta uses in reviewed hybrid implementations.",
+    "is_primary": false,
+    "name": "ML-KEM",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+   }
+  ],
+  "name": "ML-KEM",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://csrc.nist.gov/projects/post-quantum-cryptography"
+  ]
+ },
+ "s_d9882a5d6dc7": {
+  "description": "An npm package that turns Datasette Lite into a reusable Web Component that can be self-hosted or loaded from a CDN.",
+  "first_seen": "2026-12-20",
+  "id": "s_d9882a5d6dc7",
+  "keys": [
+   "name:datasette-lite web component",
+   "url:https://npmjs.com/package/datasette-lite"
+  ],
+  "last_seen": "2026-12-20",
+  "mentions": [
+   {
+    "article_title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "article_url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "category": "media",
+    "date": "2026-12-20",
+    "description": "An npm package that turns Datasette Lite into a reusable Web Component that can be self-hosted or loaded from a CDN.",
+    "is_primary": false,
+    "name": "datasette-lite Web Component",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://www.npmjs.com/package/datasette-lite"
+   }
+  ],
+  "name": "datasette-lite Web Component",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.npmjs.com/package/datasette-lite"
   ]
  },
  "s_d9b9e3287f69": {
@@ -8209,6 +9908,33 @@
   "type": "tool",
   "urls": []
  },
+ "s_dd3fe349aeac": {
+  "description": "Humming WNA16 linear kernel replacing per-forward dequantization, giving 1.1–3.4x end-to-end throughput on NVIDIA.",
+  "first_seen": "2026-12-25",
+  "id": "s_dd3fe349aeac",
+  "keys": [
+   "name:humming wna16"
+  ],
+  "last_seen": "2026-12-25",
+  "mentions": [
+   {
+    "article_title": "vllm-project/vllm v0.36.0",
+    "article_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "category": "adoption",
+    "date": "2026-12-25",
+    "description": "Humming WNA16 linear kernel replacing per-forward dequantization, giving 1.1–3.4x end-to-end throughput on NVIDIA.",
+    "is_primary": false,
+    "name": "Humming WNA16",
+    "source_id": "vllm",
+    "type": "method",
+    "url": null
+   }
+  ],
+  "name": "Humming WNA16",
+  "primary_urls": [],
+  "type": "method",
+  "urls": []
+ },
  "s_dd8a3e810045": {
   "description": "NVIDIA's public tool-calling benchmark, used as one of the study's two leaderboards.",
   "first_seen": "2026-12-10",
@@ -8266,6 +9992,86 @@
   "type": "tool",
   "urls": []
  },
+ "s_de250fe0f8b6": {
+  "description": "Anthropic's new flagship model with improved coding, vision, spatial reasoning, and 3D model creation, priced the same as Opus 5.5.",
+  "first_seen": "2026-12-21",
+  "id": "s_de250fe0f8b6",
+  "keys": [
+   "name:claude opus 5.6",
+   "name:claude-opus-5.6"
+  ],
+  "last_seen": "2026-12-26",
+  "mentions": [
+   {
+    "article_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "article_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "Anthropic's new flagship model with improved coding, vision, spatial reasoning, and 3D model creation, priced the same as Opus 5.5.",
+    "is_primary": true,
+    "name": "Claude Opus 5.6",
+    "source_id": "anthropic-news",
+    "type": "model",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "article_title": "Quoting Sholto Douglas, Anthropic",
+    "article_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "category": "media",
+    "date": "2026-12-26",
+    "description": "An Anthropic model that Sholto Douglas describes as the smartest available but overly cautious about rules.",
+    "is_primary": false,
+    "name": "Claude Opus 5.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "Quoting Artificial Analysis",
+    "article_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "An Anthropic model that tops the Artificial Analysis Intelligence Index at a lower cost per task.",
+    "is_primary": false,
+    "name": "Claude Opus 5.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "article_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "Anthropic's new Opus-tier model, priced the same as its predecessor and described as a major capability upgrade.",
+    "is_primary": false,
+    "name": "Claude Opus 5.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "article_title": "llm-anthropic 0.32",
+    "article_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "An Anthropic model newly supported by the llm-anthropic plugin.",
+    "is_primary": false,
+    "name": "claude-opus-5.6",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Claude Opus 5.6",
+  "primary_urls": [
+   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ],
+  "type": "model",
+  "urls": [
+   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ]
+ },
  "s_e0323585297a": {
   "description": "A specification in research preview that lets AI agents safely operate physical devices, sensors, and robots through a single interface with per-device safety limits.",
   "first_seen": "2026-12-16",
@@ -8294,6 +10100,38 @@
   "type": "tool",
   "urls": [
    "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+  ]
+ },
+ "s_e083008b6470": {
+  "description": "Anthropic's updated document defining the character and behavior that Claude's training aims to produce, released under CC0.",
+  "first_seen": "2026-12-21",
+  "id": "s_e083008b6470",
+  "keys": [
+   "name:claude s constitution v2",
+   "url:https://anthropic.com/news/updating-claudes-constitution"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Updating Claude’s constitution",
+    "article_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "Anthropic's updated document defining the character and behavior that Claude's training aims to produce, released under CC0.",
+    "is_primary": true,
+    "name": "Claude's constitution (v2)",
+    "source_id": "anthropic-news",
+    "type": "method",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+   }
+  ],
+  "name": "Claude's constitution (v2)",
+  "primary_urls": [
+   "https://www.anthropic.com/news/updating-claudes-constitution"
+  ],
+  "type": "method",
+  "urls": [
+   "https://www.anthropic.com/news/updating-claudes-constitution"
   ]
  },
  "s_e3149e68b812": {
@@ -8560,6 +10398,33 @@
    }
   ],
   "name": "Neuroglancer",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_ec3ebec6a26c": {
+  "description": "An observability standard whose traces Datasette uses to find slow SQL queries.",
+  "first_seen": "2026-12-22",
+  "id": "s_ec3ebec6a26c",
+  "keys": [
+   "name:opentelemetry"
+  ],
+  "last_seen": "2026-12-22",
+  "mentions": [
+   {
+    "article_title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "article_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "category": "media",
+    "date": "2026-12-22",
+    "description": "An observability standard whose traces Datasette uses to find slow SQL queries.",
+    "is_primary": false,
+    "name": "OpenTelemetry",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "OpenTelemetry",
   "primary_urls": [],
   "type": "tool",
   "urls": []
@@ -8848,6 +10713,36 @@
    "https://www.diabrowser.com/"
   ]
  },
+ "s_f16bfd88a676": {
+  "description": "A Python library, reworked by Gradio on top of httpx2, for safely fetching user-provided URLs while guarding against SSRF, large responses, tarpits and DNS rebinding.",
+  "first_seen": "2026-12-21",
+  "id": "s_f16bfd88a676",
+  "keys": [
+   "gh:gradio-app/safehttpx",
+   "name:safehttpx"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Fetching and streaming user-provided URLs with safehttpx",
+    "article_url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "A Python library, reworked by Gradio on top of httpx2, for safely fetching user-provided URLs while guarding against SSRF, large responses, tarpits and DNS rebinding.",
+    "is_primary": false,
+    "name": "safehttpx",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/gradio-app/safehttpx"
+   }
+  ],
+  "name": "safehttpx",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/gradio-app/safehttpx"
+  ]
+ },
  "s_f1f3f04b44db": {
   "description": "Datasette alpha release adding many-to-many relationship display and editing across table and row pages.",
   "first_seen": "2026-12-01",
@@ -8938,6 +10833,36 @@
   "type": "tool",
   "urls": [
    "https://github.com/fluidsynth/fluidsynth"
+  ]
+ },
+ "s_f3ef05893194": {
+  "description": "Anthropic's proactive agent for everyday work, in which both new models are rolling out.",
+  "first_seen": "2026-12-21",
+  "id": "s_f3ef05893194",
+  "keys": [
+   "name:claude duet",
+   "url:https://claude.com/product/claude-duet"
+  ],
+  "last_seen": "2026-12-21",
+  "mentions": [
+   {
+    "article_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "article_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "category": "lab",
+    "date": "2026-12-21",
+    "description": "Anthropic's proactive agent for everyday work, in which both new models are rolling out.",
+    "is_primary": false,
+    "name": "Claude Duet",
+    "source_id": "anthropic-news",
+    "type": "tool",
+    "url": "https://claude.com/product/claude-duet"
+   }
+  ],
+  "name": "Claude Duet",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://claude.com/product/claude-duet"
   ]
  },
  "s_f467cb4def37": {
@@ -9350,7 +11275,7 @@
    "name:claude code",
    "url:https://claude.com/resources/articles/claude-code-on-the-web"
   ],
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-25",
   "mentions": [
    {
     "article_title": "Three LLM inflection points in twelve months",
@@ -9411,6 +11336,54 @@
     "source_id": "latent-space",
     "type": "tool",
     "url": "https://claude.com/resources/articles/claude-code-on-the-web?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   },
+   {
+    "article_title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "article_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "Anthropic's coding agent that YC partners and founders use to write most of their software.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+    "article_url": "https://latent.space/p/yc-ai/",
+    "category": "media",
+    "date": "2026-12-21",
+    "description": "Anthropic's coding agent that has led YC partners to start writing code again.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "article_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "category": "media",
+    "date": "2026-12-25",
+    "description": "Anthropic's coding agent used to help build the Datasette plugin.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   },
+   {
+    "article_title": "Quoting Boris Cherny",
+    "article_url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "category": "media",
+    "date": "2026-12-23",
+    "description": "Anthropic's coding agent that Boris Cherny says now writes nearly all code merged at Anthropic.",
+    "is_primary": false,
+    "name": "Claude Code",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "Claude Code",

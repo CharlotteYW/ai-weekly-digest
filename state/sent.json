@@ -147,6 +147,25 @@
   "name": "Gemini Decision 2",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
  },
+ "s_b42a73e47f9c": {
+  "date": "2026-12-26",
+  "keys": [
+   "name:qwen4 moe",
+   "url:https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe"
+  ],
+  "name": "Qwen4 MoE",
+  "url": "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4_moe"
+ },
+ "s_b43266fcb398": {
+  "date": "2026-12-26",
+  "keys": [
+   "name:alignment evaluations",
+   "url:https://alignment.anthropic.com/training/evaluations",
+   "url:https://alignment.anthropic.com/training/evaluations/"
+  ],
+  "name": "Alignment evaluations",
+  "url": "https://alignment.anthropic.com/training/evaluations/"
+ },
  "s_c11484358c31": {
   "date": "2026-12-19",
   "keys": [
@@ -220,6 +239,16 @@
   ],
   "name": "Inkling 2 Mini",
   "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+ },
+ "s_de250fe0f8b6": {
+  "date": "2026-12-26",
+  "keys": [
+   "name:claude opus 5.6",
+   "name:claude-opus-5.6",
+   "url:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ],
+  "name": "Claude Opus 5.6",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
  },
  "s_e71385a56cb8": {
   "date": "2026-12-12",
