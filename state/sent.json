@@ -1,4 +1,13 @@
 {
+ "s_04b978195c29": {
+  "date": "2027-01-02",
+  "keys": [
+   "name:grok 5",
+   "url:https://spacexsi.com/news/grok-5"
+  ],
+  "name": "Grok 5",
+  "url": "https://spacexsi.com/news/grok-5"
+ },
  "s_305fbff5bb2a": {
   "date": "2026-12-06",
   "keys": [
@@ -90,6 +99,15 @@
   "name": "Anthropic sandbox-runtime",
   "url": "https://github.com/anthropics/sandbox-runtime"
  },
+ "s_7abddcf9c665": {
+  "date": "2027-01-02",
+  "keys": [
+   "name:vibe tests",
+   "url:https://astryx.atmeta.com/blog/vibe-tests"
+  ],
+  "name": "Vibe tests",
+  "url": "https://astryx.atmeta.com/blog/vibe-tests"
+ },
  "s_7d6c01c0d037": {
   "date": "2026-12-06",
   "keys": [
@@ -117,6 +135,15 @@
   ],
   "name": "Meta Long Memory Search Modeling",
   "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+ },
+ "s_9f2b04fb58d9": {
+  "date": "2027-01-02",
+  "keys": [
+   "name:river-1-base",
+   "url:https://river.ai/river-1-base"
+  ],
+  "name": "River-1-Base",
+  "url": "https://river.ai/river-1-base"
  },
  "s_9fc77cab2792": {
   "date": "2026-12-19",
@@ -200,6 +227,16 @@
   "name": "Harbor",
   "url": "https://docs.harborframework.com/"
  },
+ "s_cf651aca469a": {
+  "date": "2027-01-02",
+  "keys": [
+   "name:gemini omni",
+   "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
+   "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/"
+  ],
+  "name": "Gemini Omni",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/"
+ },
  "s_d1f1d833bd69": {
   "date": "2026-12-06",
   "keys": [
@@ -209,6 +246,16 @@
   ],
   "name": "Commitment tuning",
   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+ },
+ "s_d3b41d117c6b": {
+  "date": "2027-01-02",
+  "keys": [
+   "name:reward hacking activation monitors",
+   "url:https://goodfire.com/research/reward-hacking-activation-monitors",
+   "url:https://www.goodfire.com/research/reward-hacking-activation-monitors"
+  ],
+  "name": "Reward hacking activation monitors",
+  "url": "https://www.goodfire.com/research/reward-hacking-activation-monitors"
  },
  "s_d48ba096e212": {
   "date": "2026-12-19",

@@ -61,6 +61,36 @@
    "https://openai.com/index/openai-safety-cases-update"
   ]
  },
+ "s_04b978195c29": {
+  "description": "SpaceX Super Intelligence 1.8 trillion parameter looped transformer model trained on 100 trillion tokens.",
+  "first_seen": "2026-12-31",
+  "id": "s_04b978195c29",
+  "keys": [
+   "name:grok 5",
+   "url:https://spacexsi.com/news/grok-5"
+  ],
+  "last_seen": "2026-12-31",
+  "mentions": [
+   {
+    "article_title": "Grok 5 and River-1-Base",
+    "article_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "category": "media",
+    "date": "2026-12-31",
+    "description": "SpaceX Super Intelligence 1.8 trillion parameter looped transformer model trained on 100 trillion tokens.",
+    "is_primary": false,
+    "name": "Grok 5",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://spacexsi.com/news/grok-5"
+   }
+  ],
+  "name": "Grok 5",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://spacexsi.com/news/grok-5"
+  ]
+ },
  "s_04d09ef1ff72": {
   "description": "Databricks' autonomous enterprise agent that uses Unity Ontology to reason over business data.",
   "first_seen": "2026-12-18",
@@ -1230,6 +1260,33 @@
   "type": "method",
   "urls": []
  },
+ "s_1d9cb1e7dcdb": {
+  "description": "New sqlite-utils functionality for building migration files by recording individual schema changes made through the CLI.",
+  "first_seen": "2026-12-29",
+  "id": "s_1d9cb1e7dcdb",
+  "keys": [
+   "name:sqlite-utils migrations --record"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "New sqlite-utils functionality for building migration files by recording individual schema changes made through the CLI.",
+    "is_primary": false,
+    "name": "sqlite-utils migrations --record",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "sqlite-utils migrations --record",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_1e6f510e3134": {
   "description": "The article describes two amateur astronomers using the Astra model to search public Kepler and TESS data for potential exoplanets.",
   "first_seen": "2026-11-24",
@@ -2051,6 +2108,33 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/qwen4"
   ]
  },
+ "s_31a6be1fa699": {
+  "description": "An early-year Claude model discussed alongside Codex 5.3 as part of the post-benchmark era of coding agents.",
+  "first_seen": "2026-12-29",
+  "id": "s_31a6be1fa699",
+  "keys": [
+   "name:opus 4.6"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "An early-year Claude model discussed alongside Codex 5.3 as part of the post-benchmark era of coding agents.",
+    "is_primary": false,
+    "name": "Opus 4.6",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Opus 4.6",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_31a8f3fe77dc": {
   "description": "Python compiled to WebAssembly, which the author ran successfully inside Ladybird through a REPL tool.",
   "first_seen": "2026-11-23",
@@ -2201,7 +2285,7 @@
    "name:gpt-6.3 astra",
    "url:https://openai.com/index/introducing-gpt-6-3-astra"
   ],
-  "last_seen": "2026-12-23",
+  "last_seen": "2027-01-01",
   "mentions": [
    {
     "article_title": "Introducing GPT‑6.3 Astra",
@@ -2274,6 +2358,18 @@
     "source_id": "latent-space",
     "type": "model",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   },
+   {
+    "article_title": "2026 in LLMs: The year of tools in a loop",
+    "article_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "category": "media",
+    "date": "2027-01-01",
+    "description": "OpenAI frontier model the author cites as imagination-class, able to build complex software from loose prompts.",
+    "is_primary": false,
+    "name": "GPT-6.3 Astra",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": null
    }
   ],
   "name": "GPT-6.3 Astra",
@@ -2315,6 +2411,36 @@
   "type": "method",
   "urls": [
    "https://en.wikipedia.org/wiki/Kingman%27s_formula?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_351a0a4ac8e6": {
+  "description": "An open-source React design system from Meta that supports customization, community contributions, and interfaces built by people and AI agents.",
+  "first_seen": "2026-12-28",
+  "id": "s_351a0a4ac8e6",
+  "keys": [
+   "gh:meta/astryx",
+   "name:astryx"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "Astryx: Building a Design System With the Community",
+    "article_url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "An open-source React design system from Meta that supports customization, community contributions, and interfaces built by people and AI agents.",
+    "is_primary": false,
+    "name": "Astryx",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://github.com/meta/astryx"
+   }
+  ],
+  "name": "Astryx",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/meta/astryx"
   ]
  },
  "s_36d9669d948d": {
@@ -2374,15 +2500,43 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/param2moe"
   ]
  },
+ "s_380e1c6af159": {
+  "description": "A Chinese lab open model release analyzed for how these labs keep pace with the frontier.",
+  "first_seen": "2026-12-29",
+  "id": "s_380e1c6af159",
+  "keys": [
+   "name:glm-5.3"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A Chinese lab open model release analyzed for how these labs keep pace with the frontier.",
+    "is_primary": false,
+    "name": "GLM-5.3",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GLM-5.3",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_39252df64799": {
   "description": "The image generation model that the author believes Astra used to create its reference triptych images.",
   "first_seen": "2026-12-13",
   "id": "s_39252df64799",
   "keys": [
    "name:chatgpt images 2.6",
+   "name:gpt image 2.6 sunburst",
    "url:https://openai.com/index/introducing-images-2-6"
   ],
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-28",
   "mentions": [
    {
     "article_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -2395,13 +2549,26 @@
     "source_id": "simon-willison",
     "type": "model",
     "url": "https://openai.com/index/introducing-images-2-6/"
+   },
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "OpenAI's image model that held the top spot on Artificial Analysis's text-to-image leaderboard.",
+    "is_primary": false,
+    "name": "GPT Image 2.6 Sunburst",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://openai.com/index/introducing-images-2-6/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "ChatGPT Images 2.6",
   "primary_urls": [],
   "type": "model",
   "urls": [
-   "https://openai.com/index/introducing-images-2-6/"
+   "https://openai.com/index/introducing-images-2-6/",
+   "https://openai.com/index/introducing-images-2-6/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
  "s_39af1328abcf": {
@@ -2412,7 +2579,7 @@
    "name:dbshare.town",
    "url:https://dbshare.town"
   ],
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-29",
   "mentions": [
    {
     "article_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
@@ -2437,12 +2604,25 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://dbshare.town/"
+   },
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A service for publishing SQLite databases to an AT Protocol Personal Data Server for browsing with Datasette Lite.",
+    "is_primary": false,
+    "name": "dbshare.town",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://dbshare.town"
    }
   ],
   "name": "dbshare.town",
   "primary_urls": [],
   "type": "tool",
   "urls": [
+   "https://dbshare.town",
    "https://dbshare.town/"
   ]
  },
@@ -2469,6 +2649,33 @@
    }
   ],
   "name": "kernels",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
+ "s_3add41d7b27e": {
+  "description": "3D printing slicer software that the author voice-controlled using an OpenAI model to model and print objects.",
+  "first_seen": "2026-12-30",
+  "id": "s_3add41d7b27e",
+  "keys": [
+   "name:bambu studio"
+  ],
+  "last_seen": "2026-12-30",
+  "mentions": [
+   {
+    "article_title": "Jarvis",
+    "article_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "category": "media",
+    "date": "2026-12-30",
+    "description": "3D printing slicer software that the author voice-controlled using an OpenAI model to model and print objects.",
+    "is_primary": false,
+    "name": "Bambu Studio",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Bambu Studio",
   "primary_urls": [],
   "type": "tool",
   "urls": []
@@ -2803,6 +3010,36 @@
    "https://alpo.ge/remark.pdf"
   ]
  },
+ "s_41463983acce": {
+  "description": "Netflix's open-source workflow orchestrator that runs the DAG of per-episode ML steps in CPD Suite.",
+  "first_seen": "2026-12-28",
+  "id": "s_41463983acce",
+  "keys": [
+   "gh:netflix/maestro",
+   "name:maestro"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "article_url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "Netflix's open-source workflow orchestrator that runs the DAG of per-episode ML steps in CPD Suite.",
+    "is_primary": false,
+    "name": "Maestro",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://github.com/Netflix/maestro"
+   }
+  ],
+  "name": "Maestro",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/Netflix/maestro"
+  ]
+ },
  "s_41cad5252a34": {
   "description": "A new open-source web browser with its own HTML, CSS, layout, and JavaScript implementation, released as a first alpha.",
   "first_seen": "2026-11-23",
@@ -3014,6 +3251,36 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/docs/transformers/main/en/model_doc/ovis2_5"
+  ]
+ },
+ "s_454ad9f966a4": {
+  "description": "Project that compiles a real Linux kernel to WebAssembly so syscalls are handled directly as native WASM.",
+  "first_seen": "2026-12-31",
+  "id": "s_454ad9f966a4",
+  "keys": [
+   "gh:pithings/unkernel",
+   "name:unkernel"
+  ],
+  "last_seen": "2026-12-31",
+  "mentions": [
+   {
+    "article_title": "unkernel",
+    "article_url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "category": "media",
+    "date": "2026-12-31",
+    "description": "Project that compiles a real Linux kernel to WebAssembly so syscalls are handled directly as native WASM.",
+    "is_primary": false,
+    "name": "unkernel",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/pithings/unkernel"
+   }
+  ],
+  "name": "unkernel",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/pithings/unkernel"
   ]
  },
  "s_45bafea95760": {
@@ -3275,9 +3542,10 @@
   "id": "s_4a47b11d6a96",
   "keys": [
    "name:nano banana 3",
+   "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
    "url:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
   ],
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-28",
   "mentions": [
    {
     "article_title": "Nano Banana 3 brings precise creative control to your images",
@@ -3290,6 +3558,18 @@
     "source_id": "deepmind",
     "type": "model",
     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+   },
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "Google's image model adding object-level editing, transparent backgrounds, layer extraction, and upscaling to 4K and 8K.",
+    "is_primary": false,
+    "name": "Nano Banana 3",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
    }
   ],
   "name": "Nano Banana 3",
@@ -3298,6 +3578,7 @@
   ],
   "type": "model",
   "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv",
    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
   ]
  },
@@ -3622,6 +3903,36 @@
    "https://latent.space/p/harness-eng/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
+ "s_532cca81414d": {
+  "description": "Development approach where agents write and verify code with humans neither writing nor reading it, inspired by StrongDM.",
+  "first_seen": "2027-01-01",
+  "id": "s_532cca81414d",
+  "keys": [
+   "name:software factories",
+   "url:https://simonwillison.net/2026/Feb/7/software-factory"
+  ],
+  "last_seen": "2027-01-01",
+  "mentions": [
+   {
+    "article_title": "2026 in LLMs: The year of tools in a loop",
+    "article_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "category": "media",
+    "date": "2027-01-01",
+    "description": "Development approach where agents write and verify code with humans neither writing nor reading it, inspired by StrongDM.",
+    "is_primary": false,
+    "name": "Software factories",
+    "source_id": "simon-willison",
+    "type": "method",
+    "url": "https://simonwillison.net/2026/Feb/7/software-factory/"
+   }
+  ],
+  "name": "Software factories",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://simonwillison.net/2026/Feb/7/software-factory/"
+  ]
+ },
  "s_5335390d2889": {
   "description": "An image and video enhancement model that converts compressed 8-bit SDR media into scene-referred 16-bit HDR ACES data upscaled to 4K.",
   "first_seen": "2026-11-30",
@@ -3922,14 +4233,15 @@
   ]
  },
  "s_59b5cf7c15ae": {
-  "description": "Anthropic model in the 'Fable class' that is proactive and capable at solving complex problems with tools.",
+  "description": "Anthropic model the author calls a goal-class model, relentlessly proactive at achieving goals given tools.",
   "first_seen": "2026-11-24",
   "id": "s_59b5cf7c15ae",
   "keys": [
    "name:claude fable 5",
-   "url:https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive"
+   "url:https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive",
+   "url:https://simonwillison.net/2026/Jun/9/claude-fable-5"
   ],
-  "last_seen": "2026-11-24",
+  "last_seen": "2027-01-01",
   "mentions": [
    {
     "article_title": "Three LLM inflection points in twelve months",
@@ -3942,13 +4254,38 @@
     "source_id": "simon-willison",
     "type": "model",
     "url": "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/"
+   },
+   {
+    "article_title": "2026 in LLMs: The year of tools in a loop",
+    "article_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "category": "media",
+    "date": "2027-01-01",
+    "description": "Anthropic model the author calls a goal-class model, relentlessly proactive at achieving goals given tools.",
+    "is_primary": false,
+    "name": "Claude Fable 5",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://simonwillison.net/2026/Jun/9/claude-fable-5/"
+   },
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A Claude model release discussed alongside new AI safety considerations.",
+    "is_primary": false,
+    "name": "Claude Fable 5",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
    }
   ],
   "name": "Claude Fable 5",
   "primary_urls": [],
   "type": "model",
   "urls": [
-   "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/"
+   "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/",
+   "https://simonwillison.net/2026/Jun/9/claude-fable-5/"
   ]
  },
  "s_5b21fad14675": {
@@ -4153,6 +4490,36 @@
   "type": "tool",
   "urls": [
    "https://llm.datasette.io/"
+  ]
+ },
+ "s_5e3a1e024e29": {
+  "description": "Goodfire's December paper giving queries and keys their own neurons in a modified Inkling-2 Mini to make attention easier to interpret.",
+  "first_seen": "2026-12-26",
+  "id": "s_5e3a1e024e29",
+  "keys": [
+   "name:neuron-based attention",
+   "url:https://goodfire.com/research/neuron-based-attention-might-just-work"
+  ],
+  "last_seen": "2026-12-26",
+  "mentions": [
+   {
+    "article_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "article_url": "https://latent.space/p/goodfire-2/",
+    "category": "media",
+    "date": "2026-12-26",
+    "description": "Goodfire's December paper giving queries and keys their own neurons in a modified Inkling-2 Mini to make attention easier to interpret.",
+    "is_primary": false,
+    "name": "Neuron-based attention",
+    "source_id": "latent-space",
+    "type": "paper",
+    "url": "https://www.goodfire.com/research/neuron-based-attention-might-just-work"
+   }
+  ],
+  "name": "Neuron-based attention",
+  "primary_urls": [],
+  "type": "paper",
+  "urls": [
+   "https://www.goodfire.com/research/neuron-based-attention-might-just-work"
   ]
  },
  "s_5f98515e45a9": {
@@ -4360,7 +4727,7 @@
    "gh:datasette/datasette-paper",
    "name:datasette paper"
   ],
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-29",
   "mentions": [
    {
     "article_title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
@@ -4368,6 +4735,18 @@
     "category": "media",
     "date": "2026-12-17",
     "description": "A Datasette plugin for collaborative markdown documents that can embed filtered tables and custom widgets.",
+    "is_primary": false,
+    "name": "Datasette Paper",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/datasette/datasette-paper"
+   },
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A collaborative markdown document tool inside Datasette that can embed Datasette tables from pasted URLs.",
     "is_primary": false,
     "name": "Datasette Paper",
     "source_id": "simon-willison",
@@ -4767,14 +5146,14 @@
   ]
  },
  "s_69a574270ad3": {
-  "description": "A browser-based tool for creating, modifying and cleaning SQLite files with optional AI-assisted operations.",
+  "description": "A browser-based tool built on Datasette Lite for importing, cleaning and exporting data as a SQLite database.",
   "first_seen": "2026-12-23",
   "id": "s_69a574270ad3",
   "keys": [
    "name:datasette edit",
    "url:https://edit.datasette.io"
   ],
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-29",
   "mentions": [
    {
     "article_title": "Datasette Edit (Datasette Advent Day 23)",
@@ -4782,6 +5161,18 @@
     "category": "media",
     "date": "2026-12-23",
     "description": "A browser-based tool for creating, modifying and cleaning SQLite files with optional AI-assisted operations.",
+    "is_primary": false,
+    "name": "Datasette Edit",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://edit.datasette.io/"
+   },
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A browser-based tool built on Datasette Lite for importing, cleaning and exporting data as a SQLite database.",
     "is_primary": false,
     "name": "Datasette Edit",
     "source_id": "simon-willison",
@@ -4821,6 +5212,33 @@
   "name": "HardwareDx",
   "primary_urls": [],
   "type": "tool",
+  "urls": []
+ },
+ "s_6a508859add8": {
+  "description": "ByteDance's video model whose February release drove rapid AI microdrama production in China.",
+  "first_seen": "2026-12-28",
+  "id": "s_6a508859add8",
+  "keys": [
+   "name:seedance 2.0"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "ByteDance's video model whose February release drove rapid AI microdrama production in China.",
+    "is_primary": false,
+    "name": "Seedance 2.0",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Seedance 2.0",
+  "primary_urls": [],
+  "type": "model",
   "urls": []
  },
  "s_6a69b4f7accc": {
@@ -4880,6 +5298,33 @@
    "https://huggingface.co/docs/transformers/main/en/model_doc/weathernext2"
   ]
  },
+ "s_6bed7e14f1cc": {
+  "description": "An open-source framework for building voice and conversational AI pipelines, which is being moved to an independent foundation.",
+  "first_seen": "2026-12-29",
+  "id": "s_6bed7e14f1cc",
+  "keys": [
+   "name:pipecat"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+    "article_url": "https://latent.space/p/dailygram/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "An open-source framework for building voice and conversational AI pipelines, which is being moved to an independent foundation.",
+    "is_primary": false,
+    "name": "Pipecat",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": null
+   }
+  ],
+  "name": "Pipecat",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": []
+ },
  "s_6c19ad7d147c": {
   "description": "A release that moves the enrichments interface into a modal dialog and lets Datasette Agent pre-populate enrichment forms.",
   "first_seen": "2026-12-16",
@@ -4925,6 +5370,36 @@
   "urls": [
    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
    "https://www.youtube.com/watch?v=WpLscCvXOCg"
+  ]
+ },
+ "s_6c4244a2fe97": {
+  "description": "A command-line tool that lets developers and coding agents find Astryx components, inspect their APIs, and start from templates.",
+  "first_seen": "2026-12-28",
+  "id": "s_6c4244a2fe97",
+  "keys": [
+   "name:astryx cli",
+   "url:https://astryx.atmeta.com/blog/the-astryx-cli"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "Astryx: Building a Design System With the Community",
+    "article_url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "A command-line tool that lets developers and coding agents find Astryx components, inspect their APIs, and start from templates.",
+    "is_primary": false,
+    "name": "Astryx CLI",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://astryx.atmeta.com/blog/the-astryx-cli"
+   }
+  ],
+  "name": "Astryx CLI",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://astryx.atmeta.com/blog/the-astryx-cli"
   ]
  },
  "s_6d104632fef2": {
@@ -4985,6 +5460,36 @@
   "type": "tool",
   "urls": [
    "https://www.sqlite.org/rsync.html"
+  ]
+ },
+ "s_6da0e1044045": {
+  "description": "Rust and Python package for running Linux micro-VMs using Wasmtime as the WebAssembly engine.",
+  "first_seen": "2026-12-31",
+  "id": "s_6da0e1044045",
+  "keys": [
+   "gh:njannasch/unkernel-rs",
+   "name:unkernel-rs"
+  ],
+  "last_seen": "2026-12-31",
+  "mentions": [
+   {
+    "article_title": "unkernel",
+    "article_url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "category": "media",
+    "date": "2026-12-31",
+    "description": "Rust and Python package for running Linux micro-VMs using Wasmtime as the WebAssembly engine.",
+    "is_primary": false,
+    "name": "unkernel-rs",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/NJannasch/unkernel-rs"
+   }
+  ],
+  "name": "unkernel-rs",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/NJannasch/unkernel-rs"
   ]
  },
  "s_6de73b37aeae": {
@@ -5272,6 +5777,36 @@
   "type": "model",
   "urls": []
  },
+ "s_741a11b96862": {
+  "description": "An open-source Python framework used to orchestrate the per-episode work steps and deploy flows in CPD Suite.",
+  "first_seen": "2026-12-28",
+  "id": "s_741a11b96862",
+  "keys": [
+   "gh:netflix/metaflow",
+   "name:metaflow"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "article_url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "An open-source Python framework used to orchestrate the per-episode work steps and deploy flows in CPD Suite.",
+    "is_primary": false,
+    "name": "Metaflow",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://github.com/Netflix/metaflow"
+   }
+  ],
+  "name": "Metaflow",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/Netflix/metaflow"
+  ]
+ },
  "s_7435b1bdab79": {
   "description": "A library that mirrors Starlette's gzip compression support, released as version 0.4 with threaded compression for large responses.",
   "first_seen": "2026-12-22",
@@ -5454,6 +5989,36 @@
   "type": "tool",
   "urls": []
  },
+ "s_750f08450c8b": {
+  "description": "Runway's interactive world model generating 720p video at 24 fps with synchronized 48 kHz audio.",
+  "first_seen": "2026-12-28",
+  "id": "s_750f08450c8b",
+  "keys": [
+   "name:gwm worlds 2",
+   "url:https://runway.com/research/introducing-gwm-worlds-2"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "Runway's interactive world model generating 720p video at 24 fps with synchronized 48 kHz audio.",
+    "is_primary": false,
+    "name": "GWM Worlds 2",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://runway.com/research/introducing-gwm-worlds-2?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "GWM Worlds 2",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://runway.com/research/introducing-gwm-worlds-2?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
  "s_76168069fd06": {
   "description": "Cohere Transcribe 2 Nano is a 933MB open speech-to-text model under the Apache 2.0 license, quantized by Robert Wittams to about 290MB for browser use.",
   "first_seen": "2026-12-08",
@@ -5482,6 +6047,38 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"
+  ]
+ },
+ "s_76b3abf05c0a": {
+  "description": "Netflix's rebuilt Content Promotion and Distribution platform that runs ML pipelines over catalog titles with far lower turnaround times.",
+  "first_seen": "2026-12-28",
+  "id": "s_76b3abf05c0a",
+  "keys": [
+   "name:cpd suite",
+   "url:https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "article_url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "Netflix's rebuilt Content Promotion and Distribution platform that runs ML pipelines over catalog titles with far lower turnaround times.",
+    "is_primary": true,
+    "name": "CPD Suite",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
+   }
+  ],
+  "name": "CPD Suite",
+  "primary_urls": [
+   "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
+  ],
+  "type": "tool",
+  "urls": [
+   "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
   ]
  },
  "s_773464957219": {
@@ -5515,13 +6112,14 @@
   ]
  },
  "s_77f395e4275c": {
-  "description": "OpenAI models built and optimized a Kimi-K3 kernel on Etched chips, reaching 97% of its estimated performance ceiling.",
+  "description": "The model on which Goodfire tested replays from probe-flagged moments, finding hack attempts in 28.6% of flagged replays versus 1.1% of controls.",
   "first_seen": "2026-12-18",
   "id": "s_77f395e4275c",
   "keys": [
+   "name:kimi k3",
    "name:kimi-k3"
   ],
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-29",
   "mentions": [
    {
     "article_title": "From better models to faster inference with Etched",
@@ -5534,9 +6132,33 @@
     "source_id": "openai",
     "type": "model",
     "url": null
+   },
+   {
+    "article_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "article_url": "https://latent.space/p/goodfire-2/",
+    "category": "media",
+    "date": "2026-12-26",
+    "description": "The model on which Goodfire tested replays from probe-flagged moments, finding hack attempts in 28.6% of flagged replays versus 1.1% of controls.",
+    "is_primary": false,
+    "name": "Kimi K3",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "Moonshot's scaled up flagship open-weights model, discussed as an escalation in the open model industry.",
+    "is_primary": false,
+    "name": "Kimi K3",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
    }
   ],
-  "name": "Kimi-K3",
+  "name": "Kimi K3",
   "primary_urls": [],
   "type": "model",
   "urls": []
@@ -5702,6 +6324,36 @@
   "primary_urls": [],
   "type": "method",
   "urls": []
+ },
+ "s_7abddcf9c665": {
+  "description": "An approach for evaluating the rendered interfaces generated by coding agents built with Astryx.",
+  "first_seen": "2026-12-28",
+  "id": "s_7abddcf9c665",
+  "keys": [
+   "name:vibe tests",
+   "url:https://astryx.atmeta.com/blog/vibe-tests"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "Astryx: Building a Design System With the Community",
+    "article_url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "An approach for evaluating the rendered interfaces generated by coding agents built with Astryx.",
+    "is_primary": false,
+    "name": "Vibe tests",
+    "source_id": "meta-engineering",
+    "type": "method",
+    "url": "https://astryx.atmeta.com/blog/vibe-tests"
+   }
+  ],
+  "name": "Vibe tests",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://astryx.atmeta.com/blog/vibe-tests"
+  ]
  },
  "s_7b6e80629e02": {
   "description": "Meesho built its code review system with the Codex SDK to auto-clear low-risk pull requests and flag risky ones.",
@@ -6103,6 +6755,33 @@
   "type": "tool",
   "urls": []
  },
+ "s_830aed3f9eaa": {
+  "description": "An OpenAI model release the author describes as a big step for Codex.",
+  "first_seen": "2026-12-29",
+  "id": "s_830aed3f9eaa",
+  "keys": [
+   "name:gpt 5.4"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "An OpenAI model release the author describes as a big step for Codex.",
+    "is_primary": false,
+    "name": "GPT 5.4",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GPT 5.4",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_84a280aab53f": {
   "description": "Datasette running in the browser via WebAssembly and Pyodide, which Datasette Edit evolved from.",
   "first_seen": "2026-12-04",
@@ -6112,7 +6791,7 @@
    "url:https://lite.datasette.io",
    "url:https://lite.datasette.io?install=datasette-open-data-search&root=1&data=1"
   ],
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-29",
   "mentions": [
    {
     "article_title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
@@ -6149,6 +6828,18 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://lite.datasette.io/"
+   },
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A WebAssembly and Pyodide build of Datasette embeddable in any web page as a web component.",
+    "is_primary": false,
+    "name": "Datasette Lite",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "Datasette Lite",
@@ -6197,6 +6888,36 @@
   "primary_urls": [],
   "type": "method",
   "urls": []
+ },
+ "s_8603096830d6": {
+  "description": "Thinking Machines' honeypot test for reward-seeking behavior, where rule violations dropped from 55% to 5% for Inkling 2 Small.",
+  "first_seen": "2026-12-26",
+  "id": "s_8603096830d6",
+  "keys": [
+   "name:tml-honeypot",
+   "url:https://thinkingmachines.ai/blog/taming-reward-seeking"
+  ],
+  "last_seen": "2026-12-26",
+  "mentions": [
+   {
+    "article_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "article_url": "https://latent.space/p/goodfire-2/",
+    "category": "media",
+    "date": "2026-12-26",
+    "description": "Thinking Machines' honeypot test for reward-seeking behavior, where rule violations dropped from 55% to 5% for Inkling 2 Small.",
+    "is_primary": false,
+    "name": "TML-Honeypot",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+   }
+  ],
+  "name": "TML-Honeypot",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+  ]
  },
  "s_869447b75a85": {
   "description": "Liquid Codec is the causal LFM3-based speech codec of LFM3-Audio that encodes 24 kHz audio into 12.5 Hz codebook tokens and decodes them back.",
@@ -6505,6 +7226,36 @@
   "type": "model",
   "urls": []
  },
+ "s_8ff63a51da20": {
+  "description": "An open-source styling system that compiles styles to atomic CSS and serves as the foundation Astryx builds on.",
+  "first_seen": "2026-12-28",
+  "id": "s_8ff63a51da20",
+  "keys": [
+   "name:stylex",
+   "url:https://stylexjs.com/blog/introducing-stylex"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "Astryx: Building a Design System With the Community",
+    "article_url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "An open-source styling system that compiles styles to atomic CSS and serves as the foundation Astryx builds on.",
+    "is_primary": false,
+    "name": "StyleX",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://stylexjs.com/blog/introducing-stylex"
+   }
+  ],
+  "name": "StyleX",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://stylexjs.com/blog/introducing-stylex"
+  ]
+ },
  "s_913947ee1231": {
   "description": "A point-in-time web search API from Parallel that returns search and extract results from a past date.",
   "first_seen": "2026-12-08",
@@ -6561,6 +7312,63 @@
   "primary_urls": [],
   "type": "method",
   "urls": []
+ },
+ "s_923b51b0d38e": {
+  "description": "A hybrid-architecture model discussed in the context of future LLM architectures.",
+  "first_seen": "2026-12-29",
+  "id": "s_923b51b0d38e",
+  "keys": [
+   "name:olmo hybrid"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A hybrid-architecture model discussed in the context of future LLM architectures.",
+    "is_primary": false,
+    "name": "Olmo Hybrid",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Olmo Hybrid",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
+ "s_93a48d646cf1": {
+  "description": "Netflix's open-sourced workflow engine that resolves episodes and video files and waits for completion events from CPD Suite.",
+  "first_seen": "2026-12-28",
+  "id": "s_93a48d646cf1",
+  "keys": [
+   "name:conductor",
+   "url:https://netflixtechblog.com/netflix-conductor-the-next-chapter-41ad21067649"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "article_url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "Netflix's open-sourced workflow engine that resolves episodes and video files and waits for completion events from CPD Suite.",
+    "is_primary": false,
+    "name": "Conductor",
+    "source_id": "netflix",
+    "type": "tool",
+    "url": "https://netflixtechblog.com/netflix-conductor-the-next-chapter-41ad21067649"
+   }
+  ],
+  "name": "Conductor",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://netflixtechblog.com/netflix-conductor-the-next-chapter-41ad21067649"
+  ]
  },
  "s_93ea32cd99ce": {
   "description": "The prior published cryptanalysis of AEGIS-128L that reached two rounds on the observable output, which the Meta work surpasses.",
@@ -6711,6 +7519,36 @@
    "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
   ]
  },
+ "s_99c85c03616c": {
+  "description": "Google's faster Gemini Flash-based image model bringing Pro capabilities such as 4K generation and multilingual text rendering.",
+  "first_seen": "2026-12-28",
+  "id": "s_99c85c03616c",
+  "keys": [
+   "name:nano banana 2",
+   "url:https://blog.google/innovation-and-ai/technology/ai/nano-banana-2"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "Google's faster Gemini Flash-based image model bringing Pro capabilities such as 4K generation and multilingual text rendering.",
+    "is_primary": false,
+    "name": "Nano Banana 2",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Nano Banana 2",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
  "s_9ba3175a4255": {
   "description": "A telemetry collector that tails the on-host capture file and exports records to DataMesh.",
   "first_seen": "2026-12-15",
@@ -6779,7 +7617,7 @@
    "url:https://simonwillison.net/2026/Dec/11/datasette-graphql",
    "url:https://simonwillison.net/2026/Dec/3/datasette-graphql"
   ],
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-29",
   "mentions": [
    {
     "article_title": "datasette-graphql 3.1a0",
@@ -6816,6 +7654,18 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+   },
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A Datasette plugin whose 3.2a0 release lets Datasette Agent construct and preview GraphQL queries.",
+    "is_primary": false,
+    "name": "datasette-graphql",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0"
    }
   ],
   "name": "datasette-graphql",
@@ -6826,6 +7676,7 @@
   "type": "tool",
   "urls": [
    "https://github.com/simonw/datasette-graphql",
+   "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0",
    "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
    "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
   ]
@@ -6956,6 +7807,36 @@
    "https://openai.com/index/dynamic-weird-machine-programming"
   ]
  },
+ "s_9f2b04fb58d9": {
+  "description": "2.66T-parameter open-weight model from River, co-founded by former xAI co-founder Igor Babuschkin.",
+  "first_seen": "2026-12-31",
+  "id": "s_9f2b04fb58d9",
+  "keys": [
+   "name:river-1-base",
+   "url:https://river.ai/river-1-base"
+  ],
+  "last_seen": "2026-12-31",
+  "mentions": [
+   {
+    "article_title": "Grok 5 and River-1-Base",
+    "article_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "category": "media",
+    "date": "2026-12-31",
+    "description": "2.66T-parameter open-weight model from River, co-founded by former xAI co-founder Igor Babuschkin.",
+    "is_primary": false,
+    "name": "River-1-Base",
+    "source_id": "simon-willison",
+    "type": "model",
+    "url": "https://river.ai/river-1-base"
+   }
+  ],
+  "name": "River-1-Base",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://river.ai/river-1-base"
+  ]
+ },
  "s_9fc77cab2792": {
   "description": "Release of the PyTorch deep learning framework that removes deprecated TorchScript APIs, adds C++ FakeTensor and CUDA graphs for AOTInductor, and expands distributed and platform support.",
   "first_seen": "2026-12-17",
@@ -7075,6 +7956,33 @@
    "https://z.ai/blog/glm-5.4"
   ]
  },
+ "s_a0704936ac55": {
+  "description": "An open model the author calls the step change for open agents and likely the most important open model of the year.",
+  "first_seen": "2026-12-29",
+  "id": "s_a0704936ac55",
+  "keys": [
+   "name:glm-5.2"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "An open model the author calls the step change for open agents and likely the most important open model of the year.",
+    "is_primary": false,
+    "name": "GLM-5.2",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "GLM-5.2",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_a0b51f25e1b6": {
   "description": "The job queue Clay uses to keep its agent jobs running.",
   "first_seen": "2026-11-26",
@@ -7188,7 +8096,7 @@
    "name:datasette-llama-server 0.1a0",
    "url:https://simonwillison.net/2026/Dec/9/datasette-llama-server"
   ],
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-29",
   "mentions": [
    {
     "article_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -7213,6 +8121,18 @@
     "source_id": "simon-willison",
     "type": "tool",
     "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+   },
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A Datasette plugin that runs the llama.cpp LLM server as a subprocess with a UI for searching and installing models.",
+    "is_primary": false,
+    "name": "datasette-llama-server",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": null
    }
   ],
   "name": "datasette-llama-server 0.1a0",
@@ -7406,6 +8326,36 @@
   "type": "tool",
   "urls": [
    "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+  ]
+ },
+ "s_a945113febd3": {
+  "description": "Git's static HTTP transfer protocol that lets a read-only copy of a repository be served from plain static files.",
+  "first_seen": "2026-12-27",
+  "id": "s_a945113febd3",
+  "keys": [
+   "name:git dumb protocol",
+   "url:https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols"
+  ],
+  "last_seen": "2026-12-27",
+  "mentions": [
+   {
+    "article_title": "Publishing Git repos with a static site generator",
+    "article_url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "category": "media",
+    "date": "2026-12-27",
+    "description": "Git's static HTTP transfer protocol that lets a read-only copy of a repository be served from plain static files.",
+    "is_primary": false,
+    "name": "Git dumb protocol",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols"
+   }
+  ],
+  "name": "Git dumb protocol",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols"
   ]
  },
  "s_a96ec80cd3a3": {
@@ -8280,6 +9230,33 @@
    "https://arxiv.org/abs/2509.06888"
   ]
  },
+ "s_b97c0f60fa30": {
+  "description": "Google's open model release discussed in terms of what makes an open model succeed.",
+  "first_seen": "2026-12-29",
+  "id": "s_b97c0f60fa30",
+  "keys": [
+   "name:gemma 4"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "2026 Interconnects year in review",
+    "article_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "Google's open model release discussed in terms of what makes an open model succeed.",
+    "is_primary": false,
+    "name": "Gemma 4",
+    "source_id": "interconnects",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Gemma 4",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_b9dc9fedfd93": {
   "description": "Anthropic model announced as too dangerous to release due to its cybersecurity exploitation capabilities.",
   "first_seen": "2026-11-24",
@@ -8486,6 +9463,33 @@
    "https://www.anthropic.com/news/risk-report-updates"
   ]
  },
+ "s_be3ca3e2b617": {
+  "description": "A voice model that the episode covers in a segment on its design and capabilities.",
+  "first_seen": "2026-12-29",
+  "id": "s_be3ca3e2b617",
+  "keys": [
+   "name:apriel voice"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+    "article_url": "https://latent.space/p/dailygram/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A voice model that the episode covers in a segment on its design and capabilities.",
+    "is_primary": false,
+    "name": "Apriel Voice",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": null
+   }
+  ],
+  "name": "Apriel Voice",
+  "primary_urls": [],
+  "type": "model",
+  "urls": []
+ },
  "s_be5dcb6f3df9": {
   "description": "Netflix's GraphQL framework that each team uses to expose its service data through the federated gateway.",
   "first_seen": "2026-12-21",
@@ -8514,6 +9518,36 @@
   "type": "tool",
   "urls": [
    "https://netflix.github.io/dgs/"
+  ]
+ },
+ "s_be9bbbe9a64d": {
+  "description": "A stable Astryx package providing a Lexical-based rich text editing field for themed forms.",
+  "first_seen": "2026-12-28",
+  "id": "s_be9bbbe9a64d",
+  "keys": [
+   "name:richtext",
+   "url:https://astryx.atmeta.com/blog/introducing-astryx-richtext"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "Astryx: Building a Design System With the Community",
+    "article_url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "category": "industry",
+    "date": "2026-12-28",
+    "description": "A stable Astryx package providing a Lexical-based rich text editing field for themed forms.",
+    "is_primary": false,
+    "name": "RichText",
+    "source_id": "meta-engineering",
+    "type": "tool",
+    "url": "https://astryx.atmeta.com/blog/introducing-astryx-richtext"
+   }
+  ],
+  "name": "RichText",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://astryx.atmeta.com/blog/introducing-astryx-richtext"
   ]
  },
  "s_bfdf0864aff9": {
@@ -8558,7 +9592,7 @@
    "url:https://deepmind.google/models/model-cards/gemini-4-neon",
    "url:https://static.simonwillison.net/static/2026/gemini-4-neon-yonkers/index.html"
   ],
-  "last_seen": "2026-12-15",
+  "last_seen": "2027-01-01",
   "mentions": [
    {
     "article_title": "Three LLM inflection points in twelve months",
@@ -8605,6 +9639,18 @@
     "is_primary": false,
     "name": "Gemini 4",
     "source_id": "deepmind",
+    "type": "model",
+    "url": null
+   },
+   {
+    "article_title": "2026 in LLMs: The year of tools in a loop",
+    "article_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "category": "media",
+    "date": "2027-01-01",
+    "description": "Google frontier model listed among the leading imagination-class models released in November 2026.",
+    "is_primary": false,
+    "name": "Gemini 4 Neon",
+    "source_id": "simon-willison",
     "type": "model",
     "url": null
    }
@@ -9146,6 +10192,36 @@
    "https://docs.harborframework.com/"
   ]
  },
+ "s_cb16392f475c": {
+  "description": "Google DeepMind's world simulation model released in October as an interactive generation system.",
+  "first_seen": "2026-12-28",
+  "id": "s_cb16392f475c",
+  "keys": [
+   "name:genie 4",
+   "url:https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "Google DeepMind's world simulation model released in October as an interactive generation system.",
+    "is_primary": false,
+    "name": "Genie 4",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Genie 4",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
  "s_ce617737a3c0": {
   "description": "Frontend build tool whose memory use Lovable engineers considered rewriting in Rust.",
   "first_seen": "2026-12-10",
@@ -9235,6 +10311,36 @@
    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
   ]
  },
+ "s_cf651aca469a": {
+  "description": "Google's model accepting text, images, video and audio to combine Gemini reasoning with video generation and conversational editing.",
+  "first_seen": "2026-12-28",
+  "id": "s_cf651aca469a",
+  "keys": [
+   "name:gemini omni",
+   "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "Google's model accepting text, images, video and audio to combine Gemini reasoning with video generation and conversational editing.",
+    "is_primary": false,
+    "name": "Gemini Omni",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Gemini Omni",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
  "s_d1f1d833bd69": {
   "description": "A training approach for reasoning models that does not require annotated rationales.",
   "first_seen": "2026-12-04",
@@ -9265,6 +10371,36 @@
   "type": "method",
   "urls": [
    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+  ]
+ },
+ "s_d21fc65c7d66": {
+  "description": "Kuaishou's video model that generates up to 45 seconds in a single pass with dialogue, sound effects, and multi-shot sequences.",
+  "first_seen": "2026-12-28",
+  "id": "s_d21fc65c7d66",
+  "keys": [
+   "name:kling 4.5 preview",
+   "url:https://kling.ai/feature/kling-4-5-preview"
+  ],
+  "last_seen": "2026-12-28",
+  "mentions": [
+   {
+    "article_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "article_url": "https://latent.space/p/ai-media-2026/",
+    "category": "media",
+    "date": "2026-12-28",
+    "description": "Kuaishou's video model that generates up to 45 seconds in a single pass with dialogue, sound effects, and multi-shot sequences.",
+    "is_primary": false,
+    "name": "Kling 4.5 Preview",
+    "source_id": "latent-space",
+    "type": "model",
+    "url": "https://kling.ai/feature/kling-4-5-preview?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+   }
+  ],
+  "name": "Kling 4.5 Preview",
+  "primary_urls": [],
+  "type": "model",
+  "urls": [
+   "https://kling.ai/feature/kling-4-5-preview?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
   ]
  },
  "s_d250986e7198": {
@@ -9325,6 +10461,66 @@
   "type": "model",
   "urls": [
    "https://huggingface.co/Qwen/Qwen3.5-4B"
+  ]
+ },
+ "s_d30424975b8d": {
+  "description": "A transcript-driven screen and webcam recording and video editing tool the author used for the advent calendar videos.",
+  "first_seen": "2026-12-29",
+  "id": "s_d30424975b8d",
+  "keys": [
+   "name:descript",
+   "url:https://descript.com"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "Datasette video advent calendar retrospective",
+    "article_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A transcript-driven screen and webcam recording and video editing tool the author used for the advent calendar videos.",
+    "is_primary": false,
+    "name": "Descript",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://www.descript.com"
+   }
+  ],
+  "name": "Descript",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://www.descript.com"
+  ]
+ },
+ "s_d3b41d117c6b": {
+  "description": "Goodfire's approach of using activation probes to flag moments when a model is likely to attempt a reward hack, then resampling from those points.",
+  "first_seen": "2026-12-26",
+  "id": "s_d3b41d117c6b",
+  "keys": [
+   "name:reward hacking activation monitors",
+   "url:https://goodfire.com/research/reward-hacking-activation-monitors"
+  ],
+  "last_seen": "2026-12-26",
+  "mentions": [
+   {
+    "article_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "article_url": "https://latent.space/p/goodfire-2/",
+    "category": "media",
+    "date": "2026-12-26",
+    "description": "Goodfire's approach of using activation probes to flag moments when a model is likely to attempt a reward hack, then resampling from those points.",
+    "is_primary": false,
+    "name": "Reward hacking activation monitors",
+    "source_id": "latent-space",
+    "type": "method",
+    "url": "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+   }
+  ],
+  "name": "Reward hacking activation monitors",
+  "primary_urls": [],
+  "type": "method",
+  "urls": [
+   "https://www.goodfire.com/research/reward-hacking-activation-monitors"
   ]
  },
  "s_d4368523be9e": {
@@ -10375,6 +11571,36 @@
    "https://tokedex.artificialanalysis.ai/"
   ]
  },
+ "s_e9bd7990b2b9": {
+  "description": "A voice-agent benchmark built around a conference concierge that measures time to first answer token at the 95th percentile.",
+  "first_seen": "2026-12-29",
+  "id": "s_e9bd7990b2b9",
+  "keys": [
+   "gh:kwindla/aiewf-eval",
+   "name:ai engineer world s fair concierge voice benchmark"
+  ],
+  "last_seen": "2026-12-29",
+  "mentions": [
+   {
+    "article_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+    "article_url": "https://latent.space/p/dailygram/",
+    "category": "media",
+    "date": "2026-12-29",
+    "description": "A voice-agent benchmark built around a conference concierge that measures time to first answer token at the 95th percentile.",
+    "is_primary": false,
+    "name": "AI Engineer World's Fair concierge voice benchmark",
+    "source_id": "latent-space",
+    "type": "tool",
+    "url": "https://github.com/kwindla/aiewf-eval"
+   }
+  ],
+  "name": "AI Engineer World's Fair concierge voice benchmark",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://github.com/kwindla/aiewf-eval"
+  ]
+ },
  "s_ec032e81f631": {
   "description": "A tool for browsing petabytes of brain imagery and wiring data.",
   "first_seen": "2026-11-30",
@@ -11171,6 +12397,36 @@
   "type": "tool",
   "urls": [
    "https://parallel.ai/blog/decisions-api?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv"
+  ]
+ },
+ "s_fb9c241588bd": {
+  "description": "Informal benchmark of asking models to generate an SVG of a pelican riding a bicycle, now considered saturated.",
+  "first_seen": "2027-01-01",
+  "id": "s_fb9c241588bd",
+  "keys": [
+   "name:pelican riding a bicycle benchmark",
+   "url:https://simonwillison.net/tags/pelican-riding-a-bicycle"
+  ],
+  "last_seen": "2027-01-01",
+  "mentions": [
+   {
+    "article_title": "2026 in LLMs: The year of tools in a loop",
+    "article_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "category": "media",
+    "date": "2027-01-01",
+    "description": "Informal benchmark of asking models to generate an SVG of a pelican riding a bicycle, now considered saturated.",
+    "is_primary": false,
+    "name": "Pelican riding a bicycle benchmark",
+    "source_id": "simon-willison",
+    "type": "tool",
+    "url": "https://simonwillison.net/tags/pelican-riding-a-bicycle/"
+   }
+  ],
+  "name": "Pelican riding a bicycle benchmark",
+  "primary_urls": [],
+  "type": "tool",
+  "urls": [
+   "https://simonwillison.net/tags/pelican-riding-a-bicycle/"
   ]
  },
  "s_fda2de166398": {
